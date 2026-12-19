@@ -1,0 +1,22 @@
+[2026-12-19T14:59:36] model=hybrid seed=44
+device=cuda params=1,055,619 class_weights=[1.0, 1.0]
+train=3609 val=774 test=774
+epoch=01 train_loss=0.2703 val_loss=0.0787 val_f1@0.5=0.9040 val_f1@tuned=0.9290 thr=0.285 val_auc=0.9881 lr=1.00e-03
+epoch=02 train_loss=0.1027 val_loss=0.0759 val_f1@0.5=0.9162 val_f1@tuned=0.9290 thr=0.285 val_auc=0.9831 lr=1.00e-03
+epoch=03 train_loss=0.0820 val_loss=0.0696 val_f1@0.5=0.9222 val_f1@tuned=0.9457 thr=0.380 val_auc=0.9887 lr=1.00e-03
+epoch=04 train_loss=0.0669 val_loss=0.0683 val_f1@0.5=0.9424 val_f1@tuned=0.9462 thr=0.625 val_auc=0.9904 lr=1.00e-03
+epoch=05 train_loss=0.0588 val_loss=0.0648 val_f1@0.5=0.9399 val_f1@tuned=0.9399 thr=0.500 val_auc=0.9892 lr=1.00e-03
+epoch=06 train_loss=0.0391 val_loss=0.0748 val_f1@0.5=0.9341 val_f1@tuned=0.9570 thr=0.100 val_auc=0.9916 lr=1.00e-03
+epoch=07 train_loss=0.0342 val_loss=0.0586 val_f1@0.5=0.9514 val_f1@tuned=0.9519 thr=0.235 val_auc=0.9929 lr=1.00e-03
+epoch=08 train_loss=0.0213 val_loss=0.0570 val_f1@0.5=0.9368 val_f1@tuned=0.9570 thr=0.710 val_auc=0.9938 lr=1.00e-03
+epoch=09 train_loss=0.0223 val_loss=0.0646 val_f1@0.5=0.9457 val_f1@tuned=0.9519 thr=0.270 val_auc=0.9928 lr=5.00e-04
+epoch=10 train_loss=0.0153 val_loss=0.0824 val_f1@0.5=0.9457 val_f1@tuned=0.9519 thr=0.080 val_auc=0.9937 lr=5.00e-04
+epoch=11 train_loss=0.0118 val_loss=0.0758 val_f1@0.5=0.9514 val_f1@tuned=0.9514 thr=0.500 val_auc=0.9942 lr=5.00e-04
+epoch=12 train_loss=0.0083 val_loss=0.0728 val_f1@0.5=0.9462 val_f1@tuned=0.9574 thr=0.175 val_auc=0.9942 lr=5.00e-04
+epoch=13 train_loss=0.0108 val_loss=0.0679 val_f1@0.5=0.9405 val_f1@tuned=0.9574 thr=0.310 val_auc=0.9941 lr=5.00e-04
+epoch=14 train_loss=0.0081 val_loss=0.0639 val_f1@0.5=0.9519 val_f1@tuned=0.9524 thr=0.470 val_auc=0.9935 lr=5.00e-04
+epoch=15 train_loss=0.0058 val_loss=0.1004 val_f1@0.5=0.9457 val_f1@tuned=0.9519 thr=0.110 val_auc=0.9918 lr=2.50e-04
+epoch=16 train_loss=0.0046 val_loss=0.0816 val_f1@0.5=0.9519 val_f1@tuned=0.9519 thr=0.500 val_auc=0.9927 lr=2.50e-04
+epoch=17 train_loss=0.0064 val_loss=0.0733 val_f1@0.5=0.9519 val_f1@tuned=0.9519 thr=0.500 val_auc=0.9929 lr=2.50e-04
+epoch=18 train_loss=0.0060 val_loss=0.0794 val_f1@0.5=0.9519 val_f1@tuned=0.9519 thr=0.500 val_auc=0.9930 lr=1.25e-04
+Early stopping at epoch 18; best epoch 12

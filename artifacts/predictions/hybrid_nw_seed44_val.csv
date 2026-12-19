@@ -1,0 +1,775 @@
+message_id,label,label_id,text,prob_spam,pred_spam,threshold,model,seed
+6,ham,0,Even my brother is not like to speak with me. They treat me like aids patent.,2.4492696e-05,0,0.175,hybrid_nw,44
+7,ham,0,As per your request 'Melle Melle (Oru Minnaminunginte Nurungu Vettam)' has been set as your callertune for all Callers. Press *9 to copy your friends Callertune,0.006233002,0,0.175,hybrid_nw,44
+32,ham,0,K tell me anything about you.,6.483932e-08,0,0.175,hybrid_nw,44
+36,ham,0,"Oops, I'll let you know when my roommate's done",5.523959e-08,0,0.175,hybrid_nw,44
+44,ham,0,Great! I hope you like your man well endowed. I am &lt;#&gt; inches...,1.8421484e-09,0,0.175,hybrid_nw,44
+50,ham,0,What you thinked about me. First time you saw me in class.,1.8905783e-07,0,0.175,hybrid_nw,44
+52,ham,0,K fyi x has a ride early tomorrow morning but he's crashing at our place tonight,5.794616e-06,0,0.175,hybrid_nw,44
+59,ham,0,Yes..gauti and sehwag out of odi series.,1.8756864e-05,0,0.175,hybrid_nw,44
+69,ham,0,I plane to give on this month end.,7.765476e-07,0,0.175,hybrid_nw,44
+77,ham,0,I like you peoples very much:) but am very shy pa.,8.687984e-07,0,0.175,hybrid_nw,44
+81,ham,0,K. Did you call me just now ah?,1.9286276e-06,0,0.175,hybrid_nw,44
+92,ham,0,Smile in Pleasure Smile in Pain Smile when trouble pours like Rain Smile when sum1 Hurts U Smile becoz SOMEONE still Loves to see u Smiling!!,8.2825445e-06,0,0.175,hybrid_nw,44
+96,ham,0,Watching telugu movie..wat abt u?,6.900426e-08,0,0.175,hybrid_nw,44
+98,ham,0,"Hi. Wk been ok - on hols now! Yes on for a bit of a run. Forgot that i have hairdressers appointment at four so need to get home n shower beforehand. Does that cause prob for u?""",9.973382e-05,0,0.175,hybrid_nw,44
+99,ham,0,I see a cup of coffee animation,2.6199115e-07,0,0.175,hybrid_nw,44
+107,ham,0,"Aight, I'll hit you up when I get some cash",5.7903396e-08,0,0.175,hybrid_nw,44
+110,ham,0,Dont worry. I guess he's busy.,1.963282e-08,0,0.175,hybrid_nw,44
+118,ham,0,Goodo! Yes we must speak friday - egg-potato ratio for tortilla needed!,0.03245843,0,0.175,hybrid_nw,44
+133,ham,0,First answer my question.,1.8103465e-07,0,0.175,hybrid_nw,44
+137,ham,0,He is there. You call and meet him,7.351778e-07,0,0.175,hybrid_nw,44
+139,spam,1,You'll not rcv any more msgs from the chat svc. For FREE Hardcore services text GO to: 69988 If u get nothing u must Age Verify with yr network & try again,0.9993907,1,0.175,hybrid_nw,44
+140,ham,0,Got c... I lazy to type... I forgot ü in lect... I saw a pouch but like not v nice...,1.930544e-09,0,0.175,hybrid_nw,44
+152,ham,0,Yup i thk cine is better cos no need 2 go down 2 plaza mah.,1.5646876e-05,0,0.175,hybrid_nw,44
+159,spam,1,Customer service annoncement. You have a New Years delivery waiting for you. Please call 07046744435 now to arrange delivery,0.99981743,1,0.175,hybrid_nw,44
+161,ham,0,Keep yourself safe for me because I need you and I miss you already and I envy everyone that see's you in real life,3.3016524e-06,0,0.175,hybrid_nw,44
+163,ham,0,I'm so in love with you. I'm excited each day i spend with you. You make me so happy.,6.627978e-07,0,0.175,hybrid_nw,44
+164,spam,1,-PLS STOP bootydelious (32/F) is inviting you to be her friend. Reply YES-434 or NO-434 See her: www.SMS.ac/u/bootydelious STOP? Send STOP FRND to 62468,0.99986875,1,0.175,hybrid_nw,44
+170,ham,0,Yes :)it completely in out of form:)clark also utter waste.,1.3723923e-06,0,0.175,hybrid_nw,44
+171,ham,0,"Sir, I need AXIS BANK account no and bank address.",4.0348414e-07,0,0.175,hybrid_nw,44
+179,ham,0,Text her. If she doesnt reply let me know so i can have her log in,1.0352052e-05,0,0.175,hybrid_nw,44
+180,ham,0,Hi! You just spoke to MANEESHA V. We'd like to know if you were satisfied with the experience. Reply Toll Free with Yes or No.,0.01682774,0,0.175,hybrid_nw,44
+195,ham,0,How are you doing? Hope you've settled in for the new school year. Just wishin you a gr8 day,6.519072e-05,0,0.175,hybrid_nw,44
+196,ham,0,Gud mrng dear hav a nice day,7.0738515e-06,0,0.175,hybrid_nw,44
+199,ham,0,Hi its Kate how is your evening? I hope i can see you tomorrow for a bit but i have to bloody babyjontet! Txt back if u can. :) xxx,6.9108955e-07,0,0.175,hybrid_nw,44
+200,ham,0,"Found it, ENC &lt;#&gt; , where you at?",1.0573379e-10,0,0.175,hybrid_nw,44
+217,ham,0,Tired. I haven't slept well the past few nights.,6.548511e-08,0,0.175,hybrid_nw,44
+229,ham,0,"Life is more strict than teacher... Bcoz Teacher teaches lesson &amp; then conducts exam, But Life first conducts Exam &amp; then teaches Lessons. Happy morning. . .",1.8647518e-07,0,0.175,hybrid_nw,44
+237,ham,0,Or ill be a little closer like at the bus stop on the same street,0.00018186978,0,0.175,hybrid_nw,44
+242,ham,0,PLEASSSSSSSEEEEEE TEL ME V AVENT DONE SPORTSx,4.238904e-06,0,0.175,hybrid_nw,44
+243,ham,0,"Okay. No no, just shining on. That was meant to be signing, but that sounds better.",2.100637e-08,0,0.175,hybrid_nw,44
+264,spam,1,Hey I am really horny want to chat or see me naked text hot to 69698 text charged at 150pm to unsubscribe text stop 69698,0.99979097,1,0.175,hybrid_nw,44
+281,ham,0,You got called a tool?,6.8673116e-06,0,0.175,hybrid_nw,44
+282,ham,0,"Wen u miss someone, the person is definitely special for u..... But if the person is so special, why to miss them, just Keep-in-touch gdeve..",6.8169115e-08,0,0.175,hybrid_nw,44
+296,spam,1,T-Mobile customer you may now claim your FREE CAMERA PHONE upgrade & a pay & go sim card for your loyalty. Call on 0845 021 3680.Offer ends 28thFeb.T&C's apply,0.9999825,1,0.175,hybrid_nw,44
+297,ham,0,Unless it's a situation where YOU GO GURL would be more appropriate,0.00080369145,0,0.175,hybrid_nw,44
+301,ham,0,"Awesome, I remember the last time we got somebody high for the first time with diesel :V",1.1286744e-06,0,0.175,hybrid_nw,44
+303,ham,0,Oh and by the way you do have more food in your fridge! Want to go out for a meal tonight?,0.006236278,0,0.175,hybrid_nw,44
+310,ham,0,Where are the garage keys? They aren't on the bookshelf,3.9108068e-07,0,0.175,hybrid_nw,44
+313,ham,0,He says he'll give me a call when his friend's got the money but that he's definitely buying before the end of the week,5.3539097e-06,0,0.175,hybrid_nw,44
+319,spam,1,December only! Had your mobile 11mths+? You are entitled to update to the latest colour camera mobile for Free! Call The Mobile Update Co FREE on 08002986906,0.9999752,1,0.175,hybrid_nw,44
+334,ham,0,Any chance you might have had with me evaporated as soon as you violated my privacy by stealing my phone number from your employer's paperwork. Not cool at all. Please do not contact me again or I will report you to your supervisor.,0.0022296559,0,0.175,hybrid_nw,44
+335,spam,1,Valentines Day Special! Win over £1000 in our quiz and take your partner on the trip of a lifetime! Send GO to 83600 now. 150p/msg rcvd. CustCare:08718720201.,0.99999523,1,0.175,hybrid_nw,44
+341,ham,0,Ok that's great thanx a lot.,7.2877283e-06,0,0.175,hybrid_nw,44
+349,spam,1,Fancy a shag? I do.Interested? sextextuk.com txt XXUK SUZY to 69876. Txts cost 1.50 per msg. TnCs on website. X,0.9889691,1,0.175,hybrid_nw,44
+361,ham,0,Ha ha cool cool chikku chikku:-):-DB-),9.398921e-06,0,0.175,hybrid_nw,44
+373,ham,0,I'm going for bath will msg you next &lt;#&gt; min..,5.7580213e-10,0,0.175,hybrid_nw,44
+375,spam,1,"Thanks for your Ringtone Order, Reference T91. You will be charged GBP 4 per week. You can unsubscribe at anytime by calling customer services on 09057039994",0.9986438,1,0.175,hybrid_nw,44
+385,spam,1,"Double mins and txts 4 6months FREE Bluetooth on Orange. Available on Sony, Nokia Motorola phones. Call MobileUpd8 on 08000839402 or call2optout/N9DX",0.9998877,1,0.175,hybrid_nw,44
+397,ham,0,Was actually sleeping and still might when u call back. So a text is gr8. You rock sis. Will send u a text wen i wake.,0.00033274415,0,0.175,hybrid_nw,44
+400,ham,0,Hmmm...k...but i want to change the field quickly da:-)i wanna get system administrator or network administrator..,1.0162362e-07,0,0.175,hybrid_nw,44
+402,ham,0,Dear how is chechi. Did you talk to her,8.7165165e-07,0,0.175,hybrid_nw,44
+406,ham,0,"Haha get used to driving to usf man, I know a lot of stoners",8.135084e-06,0,0.175,hybrid_nw,44
+410,ham,0,Message:some text missing* Sender:Name Missing* *Number Missing *Sent:Date missing *Missing U a lot thats y everything is missing sent via fullonsms.com,0.5187156,1,0.175,hybrid_nw,44
+415,spam,1,100 dating service cal;l 09064012103 box334sk38ch,0.87194675,1,0.175,hybrid_nw,44
+420,spam,1,Send a logo 2 ur lover - 2 names joined by a heart. Txt LOVE NAME1 NAME2 MOBNO eg LOVE ADAM EVE 07123456789 to 87077 Yahoo! POBox36504W45WQ TxtNO 4 no ads 150p,0.9999933,1,0.175,hybrid_nw,44
+425,ham,0,Send this to ur friends and receive something about ur voice..... How is my speaking expression? 1.childish 2.naughty 3.Sentiment 4.rowdy 5.ful of attitude 6.romantic 7.shy 8.Attractive 9.funny &lt;#&gt; .irritating &lt;#&gt; .lovable. reply me..,1.7048138e-06,0,0.175,hybrid_nw,44
+427,ham,0,aathi..where are you dear..,5.831042e-10,0,0.175,hybrid_nw,44
+435,ham,0,You available now? I'm like right around hillsborough &amp; &lt;#&gt; th,4.1988887e-08,0,0.175,hybrid_nw,44
+443,ham,0,Oic... I saw him too but i tot he din c me... I found a group liao...,2.8718219e-08,0,0.175,hybrid_nw,44
+451,ham,0,hanks lotsly!,2.5894878e-05,0,0.175,hybrid_nw,44
+457,ham,0,"LOOK AT AMY URE A BEAUTIFUL, INTELLIGENT WOMAN AND I LIKE U A LOT. I KNOW U DONT LIKE ME LIKE THAT SO DONT WORRY.",1.7349586e-07,0,0.175,hybrid_nw,44
+461,ham,0,Where did u go? My phone is gonna die you have to stay in here,5.8833416e-07,0,0.175,hybrid_nw,44
+462,ham,0,Great. Never been better. Each day gives even more reasons to thank God,4.7796307e-06,0,0.175,hybrid_nw,44
+465,ham,0,Ok i am on the way to railway,1.1043409e-06,0,0.175,hybrid_nw,44
+495,ham,0,Are you free now?can i call now?,0.021871572,0,0.175,hybrid_nw,44
+497,ham,0,Nope... Think i will go for it on monday... Sorry i replied so late,1.44305154e-08,0,0.175,hybrid_nw,44
+505,spam,1,+123 Congratulations - in this week's competition draw u have won the £1450 prize to claim just call 09050002311 b4280703. T&Cs/stop SMS 08718727868. Over 18 only 150ppm,0.9999974,1,0.175,hybrid_nw,44
+513,ham,0,Lol ok your forgiven :),0.000105036415,0,0.175,hybrid_nw,44
+519,ham,0,"That way transport is less problematic than on sat night. By the way, if u want to ask n to join my bday, feel free. But need to know definite nos as booking on fri.",0.00041547907,0,0.175,hybrid_nw,44
+523,ham,0,Were gonna go get some tacos,1.5840917e-05,0,0.175,hybrid_nw,44
+525,spam,1,"URGENT!: Your Mobile No. was awarded a £2,000 Bonus Caller Prize on 02/09/03! This is our 2nd attempt to contact YOU! Call 0871-872-9755 BOX95QU",0.9999931,1,0.175,hybrid_nw,44
+527,spam,1,"Today's Offer! Claim ur £150 worth of discount vouchers! Text YES to 85023 now! SavaMob, member offers mobile! T Cs 08717898035. £3.00 Sub. 16 . Unsub reply X",0.99999714,1,0.175,hybrid_nw,44
+535,ham,0,"I've not called you in a while. This is hoping it was l8r malaria and that you know that we miss you guys. I miss Bani big, so pls give her my love especially. Have a great day.",2.7312321e-08,0,0.175,hybrid_nw,44
+538,ham,0,Or maybe my fat fingers just press all these buttons and it doesn't know what to do.,6.681465e-07,0,0.175,hybrid_nw,44
+543,ham,0,But am going to college pa. What to do. are else ill come there it self. Pa.,6.16663e-08,0,0.175,hybrid_nw,44
+554,ham,0,Ok. Every night take a warm bath drink a cup of milk and you'll see a work of magic. You still need to loose weight. Just so that you know,0.00017518425,0,0.175,hybrid_nw,44
+558,ham,0,I know that my friend already told that.,4.5754454e-08,0,0.175,hybrid_nw,44
+562,ham,0,Thanx 4 e brownie it's v nice...,1.6719194e-06,0,0.175,hybrid_nw,44
+563,ham,0,Geeeee ... I love you so much I can barely stand it,1.2787586e-07,0,0.175,hybrid_nw,44
+566,ham,0,"Ill call u 2mrw at ninish, with my address that icky American freek wont stop callin me 2 bad Jen k eh?",0.00055706204,0,0.175,hybrid_nw,44
+573,ham,0,Can you open the door?,2.223232e-06,0,0.175,hybrid_nw,44
+577,ham,0,"I'm tired of arguing with you about this week after week. Do what you want and from now on, i'll do the same.",0.0023213595,0,0.175,hybrid_nw,44
+578,ham,0,Ü wait 4 me in sch i finish ard 5..,3.960902e-09,0,0.175,hybrid_nw,44
+584,ham,0,my ex-wife was not able to have kids. Do you want kids one day?,1.2673624e-06,0,0.175,hybrid_nw,44
+594,ham,0,You still at grand prix?,2.9389494e-06,0,0.175,hybrid_nw,44
+597,ham,0,Gud mrng dear have a nice day,0.0001421491,0,0.175,hybrid_nw,44
+600,ham,0,I'm going out to buy mum's present ar.,4.7846476e-07,0,0.175,hybrid_nw,44
+606,ham,0,TaKe CaRE n gET WeLL sOOn,9.988736e-05,0,0.175,hybrid_nw,44
+609,ham,0,Neva mind it's ok..,8.183618e-08,0,0.175,hybrid_nw,44
+614,ham,0,THANX4 TODAY CER IT WAS NICE 2 CATCH UP BUT WE AVE 2 FIND MORE TIME MORE OFTEN OH WELL TAKE CARE C U SOON.C,0.00010204371,0,0.175,hybrid_nw,44
+622,ham,0,Good words.... But words may leave u in dismay many times.,2.2647624e-09,0,0.175,hybrid_nw,44
+631,ham,0,Please dont say like that. Hi hi hi,4.395077e-06,0,0.175,hybrid_nw,44
+638,ham,0,When ü login dat time... Dad fetching ü home now?,5.4074194e-09,0,0.175,hybrid_nw,44
+642,ham,0,"said kiss, kiss, i can't do the sound effects! He is a gorgeous man isn't he! Kind of person who needs a smile to brighten his day!",2.9203878e-07,0,0.175,hybrid_nw,44
+650,spam,1,"You have won ?1,000 cash or a ?2,000 prize! To claim, call09050000327. T&C: RSTM, SW7 3SS. 150ppm",0.99992526,1,0.175,hybrid_nw,44
+665,ham,0,Yes baby! We can study all the positions of the kama sutra ;),3.3588964e-08,0,0.175,hybrid_nw,44
+677,ham,0,Maybe?! Say hi to and find out if got his card. Great escape or wetherspoons?,1.7151893e-05,0,0.175,hybrid_nw,44
+682,ham,0,Ü log off 4 wat. It's sdryb8i,3.505675e-07,0,0.175,hybrid_nw,44
+686,ham,0,Have you finished work yet? :),3.2285317e-07,0,0.175,hybrid_nw,44
+706,ham,0,"I don't think I can get away for a trek that long with family in town, sorry",3.593001e-07,0,0.175,hybrid_nw,44
+714,ham,0,"Save yourself the stress. If the person has a dorm account, just send your account details and the money will be sent to you.",1.1837911e-05,0,0.175,hybrid_nw,44
+718,ham,0,Book which lesson? then you msg me... I will call up after work or sth... I'm going to get specs. My membership is PX3748,5.2650904e-07,0,0.175,hybrid_nw,44
+724,ham,0,Ya even those cookies have jelly on them,1.2360492e-05,0,0.175,hybrid_nw,44
+732,ham,0,No he didn't. Spring is coming early yay!,2.300148e-07,0,0.175,hybrid_nw,44
+733,ham,0,Lol you won't feel bad when I use her money to take you out to a steak dinner =D,3.2612195e-05,0,0.175,hybrid_nw,44
+742,ham,0,Do well :)all will for little time. Thing of good times ahead:,8.091646e-07,0,0.175,hybrid_nw,44
+771,ham,0,Not getting anywhere with this damn job hunting over here!,0.014266435,0,0.175,hybrid_nw,44
+772,ham,0,Lol! U drunkard! Just doing my hair at d moment. Yeah still up 4 tonight. Wats the plan?,7.8627416e-08,0,0.175,hybrid_nw,44
+779,ham,0,Happy New year my dear brother. I really do miss you. Just got your number and decided to send you this text wishing you only happiness. Abiola,3.502304e-06,0,0.175,hybrid_nw,44
+780,ham,0,That means get the door,2.2835336e-06,0,0.175,hybrid_nw,44
+789,spam,1,"5 Free Top Polyphonic Tones call 087018728737, National Rate. Get a toppoly tune sent every week, just text SUBPOLY to 81618, £3 per pole. UnSub 08718727870.",0.9999764,1,0.175,hybrid_nw,44
+799,ham,0,Ok i msg u b4 i leave my house.,1.5473321e-06,0,0.175,hybrid_nw,44
+811,ham,0,S:)s.nervous &lt;#&gt; :),1.7265952e-09,0,0.175,hybrid_nw,44
+819,ham,0,Then why you not responding,4.3556915e-06,0,0.175,hybrid_nw,44
+822,ham,0,On the road so cant txt,5.568674e-07,0,0.175,hybrid_nw,44
+823,spam,1,"SMSSERVICES. for yourinclusive text credits, pls goto www.comuk.net login= 3qxj9 unsubscribe with STOP, no extra charge. help 08702840625.COMUK. 220-CM2 9AE",0.9995135,1,0.175,hybrid_nw,44
+829,ham,0,"Sorry light turned green, I meant another friend wanted &lt;#&gt; worth but he may not be around",6.036441e-09,0,0.175,hybrid_nw,44
+837,spam,1,Do you want 750 anytime any network mins 150 text and a NEW VIDEO phone for only five pounds per week call 08002888812 or reply for delivery tomorrow,0.99992824,1,0.175,hybrid_nw,44
+846,ham,0,Meanwhile in the shit suite: xavier decided to give us &lt;#&gt; seconds of warning that samantha was coming over and is playing jay's guitar to impress her or some shit. Also I don't think doug realizes I don't live here anymore,4.126088e-07,0,0.175,hybrid_nw,44
+854,ham,0,AH POOR BABY!HOPE URFEELING BETTERSN LUV! PROBTHAT OVERDOSE OF WORK HEY GO CAREFUL SPK 2 U SN LOTS OF LOVEJEN XXX.,0.00022495067,0,0.175,hybrid_nw,44
+857,ham,0,Going to take your babe out ?,0.0073183263,0,0.175,hybrid_nw,44
+858,ham,0,Hai ana tomarrow am coming on morning. &lt;DECIMAL&gt; ill be there in sathy then we ll go to RTO office. Reply me after came to home.,4.330152e-08,0,0.175,hybrid_nw,44
+862,ham,0,Your brother is a genius,0.002529322,0,0.175,hybrid_nw,44
+865,ham,0,Dude ive been seeing a lotta corvettes lately,2.8374545e-05,0,0.175,hybrid_nw,44
+866,spam,1,Congratulations ur awarded either a yrs supply of CDs from Virgin Records or a Mystery Gift GUARANTEED Call 09061104283 Ts&Cs www.smsco.net £1.50pm approx 3mins,0.99999845,1,0.175,hybrid_nw,44
+867,ham,0,"Same here, but I consider walls and bunkers and shit important just because I never play on peaceful but I guess your place is high enough that it don't matter",8.619736e-06,0,0.175,hybrid_nw,44
+875,ham,0,Talk With Yourself Atleast Once In A Day...!!! Otherwise You Will Miss Your Best FRIEND In This WORLD...!!! -Shakespeare- SHESIL &lt;#&gt;,2.2853453e-07,0,0.175,hybrid_nw,44
+877,ham,0,Are you in castor? You need to see something,3.851446e-06,0,0.175,hybrid_nw,44
+893,ham,0,Nutter. Cutter. Ctter. Cttergg. Cttargg. Ctargg. Ctagg. ie you,0.00011619424,0,0.175,hybrid_nw,44
+898,ham,0,"I'm used to it. I just hope my agents don't drop me since i've only booked a few things this year. This whole me in boston, them in nyc was an experiment.",5.62681e-08,0,0.175,hybrid_nw,44
+914,ham,0,Ok lor but not too early. Me still having project meeting now.,7.8769865e-08,0,0.175,hybrid_nw,44
+919,ham,0,Hey you gave them your photo when you registered for driving ah? Tmr wanna meet at yck?,1.0077746e-05,0,0.175,hybrid_nw,44
+921,ham,0,When u wana see it then,8.527522e-08,0,0.175,hybrid_nw,44
+923,ham,0,It shall be fine. I have avalarr now. Will hollalater,4.318679e-07,0,0.175,hybrid_nw,44
+924,ham,0,She went to attend another two rounds today..but still did't reach home..,1.7818833e-08,0,0.175,hybrid_nw,44
+927,ham,0,But I'm on a diet. And I ate 1 too many slices of pizza yesterday. Ugh I'm ALWAYS on a diet.,6.798512e-08,0,0.175,hybrid_nw,44
+929,ham,0,Oh all have to come ah?,4.8651697e-07,0,0.175,hybrid_nw,44
+931,ham,0,I'm really sorry i won't b able 2 do this friday.hope u can find an alternative.hope yr term's going ok:-),5.121861e-05,0,0.175,hybrid_nw,44
+938,ham,0,K:)k.are you in college?,5.6996015e-08,0,0.175,hybrid_nw,44
+950,ham,0,Is that what time you want me to come?,6.261781e-08,0,0.175,hybrid_nw,44
+960,ham,0,Where @,2.53659e-06,0,0.175,hybrid_nw,44
+967,ham,0,I am not sure about night menu. . . I know only about noon menu,1.9581172e-08,0,0.175,hybrid_nw,44
+969,ham,0,Are you willing to go for aptitude class.,2.0548957e-06,0,0.175,hybrid_nw,44
+974,ham,0,what is your account number?,0.00024406426,0,0.175,hybrid_nw,44
+985,ham,0,Yo guess what I just dropped,1.4288786e-07,0,0.175,hybrid_nw,44
+986,ham,0,Carlos says he'll be at mu in &lt;#&gt; minutes,2.0246904e-09,0,0.175,hybrid_nw,44
+991,ham,0,26th OF JULY,0.00010767353,0,0.175,hybrid_nw,44
+993,ham,0,Up to ü... Ü wan come then come lor... But i din c any stripes skirt...,1.8236965e-09,0,0.175,hybrid_nw,44
+994,ham,0,The Xmas story is peace.. The Xmas msg is love.. The Xmas miracle is jesus.. Hav a blessed month ahead &amp; wish U Merry Xmas...,1.347406e-08,0,0.175,hybrid_nw,44
+996,ham,0,Change again... It's e one next to escalator...,1.8270365e-08,0,0.175,hybrid_nw,44
+998,ham,0,Not a lot has happened here. Feels very quiet. Beth is at her aunts and charlie is working lots. Just me and helen in at the mo. How have you been?,7.9648134e-07,0,0.175,hybrid_nw,44
+1001,ham,0,No..but heard abt tat..,8.106064e-09,0,0.175,hybrid_nw,44
+1005,ham,0,Umma. Did she say anything,5.344781e-07,0,0.175,hybrid_nw,44
+1017,spam,1,FREE for 1st week! No1 Nokia tone 4 ur mob every week just txt NOKIA to 8007 Get txting and tell ur mates www.getzed.co.uk POBox 36504 W45WQ norm150p/tone 16+,0.9999987,1,0.175,hybrid_nw,44
+1029,ham,0,"Lol you forgot it eh ? Yes, I'll bring it in babe",3.7834738e-07,0,0.175,hybrid_nw,44
+1039,ham,0,"Edison has rightly said, ""A fool can ask more questions than a wise man can answer"" Now you know why all of us are speechless during ViVa.. GM,GN,GE,GNT:-)",0.012065937,0,0.175,hybrid_nw,44
+1046,ham,0,"Come round, it's .",3.3422932e-08,0,0.175,hybrid_nw,44
+1052,ham,0,Do u noe wat time e place dat sells 4d closes?,5.728538e-06,0,0.175,hybrid_nw,44
+1055,ham,0,HIYA COMIN 2 BRISTOL 1 ST WEEK IN APRIL. LES GOT OFF + RUDI ON NEW YRS EVE BUT I WAS SNORING.THEY WERE DRUNK! U BAK AT COLLEGE YET? MY WORK SENDS INK 2 BATH.,7.4092415e-05,0,0.175,hybrid_nw,44
+1058,ham,0,Ard 515 like dat. Y?,1.2865117e-06,0,0.175,hybrid_nw,44
+1064,spam,1,We have new local dates in your area - Lots of new people registered in YOUR AREA. Reply DATE to start now! 18 only www.flirtparty.us REPLYS150,0.99986756,1,0.175,hybrid_nw,44
+1090,ham,0,Goodmorning today i am late for &lt;DECIMAL&gt; min.,8.492004e-09,0,0.175,hybrid_nw,44
+1096,ham,0,Ryder unsold.now gibbs.,2.0552585e-05,0,0.175,hybrid_nw,44
+1102,ham,0,"Yeah go on then, bored and depressed sittin waitin for phone to ring... Hope the wind drops though, scary",1.32044e-06,0,0.175,hybrid_nw,44
+1108,ham,0,From someone not to smoke when every time I've smoked in the last two weeks is because of you calling or texting me that you wanted to smoke,0.00025004247,0,0.175,hybrid_nw,44
+1113,ham,0,So that means you still think of teju,2.5572308e-06,0,0.175,hybrid_nw,44
+1126,spam,1,For taking part in our mobile survey yesterday! You can now have 500 texts 2 use however you wish. 2 get txts just send TXT to 80160 T&C www.txt43.com 1.50p,0.9999956,1,0.175,hybrid_nw,44
+1128,ham,0,"Height of ""Oh shit....!!"" situation: A guy throws a luv letter on a gal but falls on her brothers head whos a gay,.;-):-D",1.1326638e-05,0,0.175,hybrid_nw,44
+1130,ham,0,"So check your errors and if you had difficulties, do correction.",0.0001688246,0,0.175,hybrid_nw,44
+1143,ham,0,Have you had a good day? Mine was really busy are you up to much tomorrow night?,4.213261e-07,0,0.175,hybrid_nw,44
+1147,ham,0,Babe ? I lost you ... :-(,7.7244243e-07,0,0.175,hybrid_nw,44
+1151,ham,0,(That said can you text him one more time?),2.4398325e-05,0,0.175,hybrid_nw,44
+1154,spam,1,1000's of girls many local 2 u who r virgins 2 this & r ready 2 4fil ur every sexual need. Can u 4fil theirs? text CUTE to 69911(£1.50p. m),0.99997675,1,0.175,hybrid_nw,44
+1156,ham,0,"Sorry man, accidentally left my phone on silent last night and didn't check it til I got up",1.2934733e-07,0,0.175,hybrid_nw,44
+1157,ham,0,Hey.. Something came up last min.. Think i wun be signing up tmr.. Hee,2.3724649e-08,0,0.175,hybrid_nw,44
+1171,ham,0,"Yeah, we can probably swing by once my roommate finishes up with his girl",2.0074191e-07,0,0.175,hybrid_nw,44
+1173,ham,0,Happy new years melody!,0.0016838232,0,0.175,hybrid_nw,44
+1190,ham,0,In that case I guess I'll see you at campus lodge,2.180515e-07,0,0.175,hybrid_nw,44
+1200,ham,0,NEFT Transaction with reference number &lt;#&gt; for Rs. &lt;DECIMAL&gt; has been credited to the beneficiary account on &lt;#&gt; at &lt;TIME&gt; : &lt;#&gt;,1.8658275e-08,0,0.175,hybrid_nw,44
+1213,ham,0,"Yo, the game almost over? Want to go to walmart soon",2.0748676e-06,0,0.175,hybrid_nw,44
+1221,spam,1,No. 1 Nokia Tone 4 ur mob every week! Just txt NOK to 87021. 1st Tone FREE ! so get txtin now and tell ur friends. 150p/tone. 16 reply HL 4info,0.9999944,1,0.175,hybrid_nw,44
+1228,ham,0,So ü'll be submitting da project tmr rite?,2.3267401e-05,0,0.175,hybrid_nw,44
+1243,ham,0,Nobody can decide where to eat and dad wants Chinese,3.975424e-06,0,0.175,hybrid_nw,44
+1245,ham,0,Now? I'm going out 4 dinner soon..,1.3923267e-05,0,0.175,hybrid_nw,44
+1267,ham,0,"Hey sorry I didntgive ya a a bellearlier hunny,just been in bedbut mite go 2 thepub l8tr if uwana mt up?loads a luv Jenxxx.",6.76112e-05,0,0.175,hybrid_nw,44
+1271,ham,0,"Sorry chikku, my cell got some problem thts y i was nt able to reply u or msg u..",1.3984621e-06,0,0.175,hybrid_nw,44
+1285,ham,0,But if she.s drinkin i'm ok.,5.6599625e-08,0,0.175,hybrid_nw,44
+1288,ham,0,"What do you do, my dog ? Must I always wait till the end of your day to have word from you ? Did you run out of time on your cell already?",0.001356084,0,0.175,hybrid_nw,44
+1289,ham,0,Happy new year to u too!,0.00010184958,0,0.175,hybrid_nw,44
+1299,ham,0,Your daily text from me – a favour this time,0.1733668,0,0.175,hybrid_nw,44
+1302,ham,0,I tot u reach liao. He said t-shirt.,7.958473e-07,0,0.175,hybrid_nw,44
+1305,ham,0,Your right! I'll make the appointment right now.,1.858885e-06,0,0.175,hybrid_nw,44
+1306,ham,0,Designation is software developer and may be she get chennai:),0.00040276043,0,0.175,hybrid_nw,44
+1336,ham,0,"Sometimes we put walls around our hearts,not just to be safe from getting hurt.. But to find out who cares enough to break the walls &amp; get closer.. GOODNOON:)",0.0002966181,0,0.175,hybrid_nw,44
+1347,ham,0,Is it ok if I stay the night here? Xavier has a sleeping bag and I'm getting tired,4.5620644e-07,0,0.175,hybrid_nw,44
+1349,ham,0,"Nothing much, chillin at home. Any super bowl plan?",1.8741027e-07,0,0.175,hybrid_nw,44
+1352,ham,0,Yo theres no class tmrw right?,6.751488e-08,0,0.175,hybrid_nw,44
+1368,ham,0,"I don't know, same thing that's wrong everyso often, he panicks starts goin on bout not bein good enough ...",7.792229e-08,0,0.175,hybrid_nw,44
+1371,ham,0,Hope you are feeling great. Pls fill me in. Abiola,2.2573113e-08,0,0.175,hybrid_nw,44
+1372,ham,0,I though we shd go out n have some fun so bar in town or something – sound ok?,6.8836116e-06,0,0.175,hybrid_nw,44
+1373,ham,0,"1) Go to write msg 2) Put on Dictionary mode 3)Cover the screen with hand, 4)Press &lt;#&gt; . 5)Gently remove Ur hand.. Its interesting..:)",6.843762e-08,0,0.175,hybrid_nw,44
+1379,ham,0,"Ya tel, wats ur problem..",4.9593194e-08,0,0.175,hybrid_nw,44
+1381,ham,0,i dnt wnt to tlk wid u,1.0156167e-05,0,0.175,hybrid_nw,44
+1383,ham,0,Its ok my arm is feeling weak cuz i got a shot so we can go another time,1.1577812e-07,0,0.175,hybrid_nw,44
+1391,ham,0,"I wonder how you got online, my love ? Had you gone to the net cafe ? Did you get your phone recharged ? Were you on a friends net ? I think of you, boytoy",0.0005554008,0,0.175,hybrid_nw,44
+1396,ham,0,Thats cool! I am a gentleman and will treat you with dignity and respect.,2.1888436e-06,0,0.175,hybrid_nw,44
+1402,ham,0,Kaiez... Enjoy ur tuition... Gee... Thk e second option sounds beta... I'll go yan jiu den msg u...,1.06425915e-07,0,0.175,hybrid_nw,44
+1406,ham,0,K..k..any special today?,5.069988e-08,0,0.175,hybrid_nw,44
+1414,spam,1,Dear U've been invited to XCHAT. This is our final attempt to contact u! Txt CHAT to 86688 150p/MsgrcvdHG/Suite342/2Lands/Row/W1J6HL LDN 18 yrs,0.99999726,1,0.175,hybrid_nw,44
+1430,spam,1,For sale - arsenal dartboard. Good condition but no doubles or trebles!,5.4296153e-05,0,0.175,hybrid_nw,44
+1434,ham,0,You intrepid duo you! Have a great time and see you both soon.,0.00012980189,0,0.175,hybrid_nw,44
+1445,ham,0,Those ducking chinchillas,4.744412e-06,0,0.175,hybrid_nw,44
+1446,ham,0,I am in a marriage function,6.695678e-08,0,0.175,hybrid_nw,44
+1465,ham,0,Wat makes u thk i'll fall down. But actually i thk i'm quite prone 2 falls. Lucky my dad at home i ask him come n fetch me already.,1.1340131e-08,0,0.175,hybrid_nw,44
+1466,spam,1,"YOU 07801543489 are guaranteed the latests Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word:COLLECT to No:83355! TC-LLC NY-USA 150p/Mt msgrcvd18+",0.99998486,1,0.175,hybrid_nw,44
+1470,ham,0,"7 wonders in My WORLD 7th You 6th Ur style 5th Ur smile 4th Ur Personality 3rd Ur Nature 2nd Ur SMS and 1st ""Ur Lovely Friendship""... good morning dear",0.0011913158,0,0.175,hybrid_nw,44
+1471,ham,0,Take some small dose tablet for fever,0.005082525,0,0.175,hybrid_nw,44
+1492,spam,1,"Your account has been credited with 500 FREE Text Messages. To activate, just txt the word: CREDIT to No: 80488 T&Cs www.80488.biz",0.9999875,1,0.175,hybrid_nw,44
+1500,spam,1,"SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO",0.9347127,1,0.175,hybrid_nw,44
+1502,spam,1,"HOT LIVE FANTASIES call now 08707509020 Just 20p per min NTT Ltd, PO Box 1327 Croydon CR9 5WB 0870 is a national rate call",0.99997497,1,0.175,hybrid_nw,44
+1510,ham,0,When u love someone Dont make them to love u as much as u do. But Love them so much that they dont want to be loved by anyone except you... Gud nit.,1.138334e-06,0,0.175,hybrid_nw,44
+1514,ham,0,Hows the champ just leaving glasgow!,3.540807e-07,0,0.175,hybrid_nw,44
+1516,ham,0,I wonder if you'll get this text?,2.3688133e-05,0,0.175,hybrid_nw,44
+1518,spam,1,Our brand new mobile music service is now live. The free music player will arrive shortly. Just install on your phone to browse content from the top artists.,0.9970066,1,0.175,hybrid_nw,44
+1529,ham,0,Hey what happen de. Are you alright.,2.1918792e-08,0,0.175,hybrid_nw,44
+1538,ham,0,All sounds good. Fingers . Makes it difficult to type,3.7666677e-08,0,0.175,hybrid_nw,44
+1539,ham,0,Midnight at the earliest,6.5231447e-06,0,0.175,hybrid_nw,44
+1540,ham,0,You're not sure that I'm not trying to make xavier smoke because I don't want to smoke after being told I smoke too much?,2.7686932e-07,0,0.175,hybrid_nw,44
+1546,ham,0,"Good afternoon, my love ! Any job prospects ? Are you missing me ? What do you do ? Are you being lazy and bleak, hmmm ? Or happy and filled with my love ?",2.8771059e-05,0,0.175,hybrid_nw,44
+1564,ham,0,Get ready to put on your excellent sub face :),0.002361035,0,0.175,hybrid_nw,44
+1565,ham,0,Tmrw. Im finishing 9 doors,5.7812406e-07,0,0.175,hybrid_nw,44
+1571,ham,0,No:-)i got rumour that you going to buy apartment in chennai:-),7.757845e-07,0,0.175,hybrid_nw,44
+1575,ham,0,My sis is catching e show in e afternoon so i'm not watching w her. So c u wan 2 watch today or tmr lor.,6.9126094e-07,0,0.175,hybrid_nw,44
+1579,ham,0,How to Make a girl Happy? It's not at all difficult to make girls happy. U only need to be... 1. A friend 2. Companion 3. Lover 4. Chef . . . &lt;#&gt; . Good listener &lt;#&gt; . Organizer &lt;#&gt; . Good boyfriend &lt;#&gt; . Very clean &lt;#&gt; . Sympathetic &lt;#&gt; . Athletic &lt;#&gt; . Warm . . . &lt;#&gt; . Courageous &lt;#&gt; . Determined &lt;#&gt; . True &lt;#&gt; . Dependable &lt;#&gt; . Intelligent . . . &lt;#&gt; . Psychologist &lt;#&gt; . Pest exterminator &lt;#&gt; . Psychiatrist &lt;#&gt; . Healer . . &lt;#&gt; . Stylist &lt;#&gt; . Driver . . Aaniye pudunga venaam..,1.9094047e-07,0,0.175,hybrid_nw,44
+1587,ham,0,There are no other charges after transfer charges and you can withdraw anyhow you like,2.8820396e-06,0,0.175,hybrid_nw,44
+1592,ham,0,That's my honeymoon outfit. :),2.8495174e-07,0,0.175,hybrid_nw,44
+1600,ham,0,"Yeah probably, I still gotta check out with leo",3.0373826e-07,0,0.175,hybrid_nw,44
+1602,ham,0,Carlos is taking his sweet time as usual so let me know when you and patty are done/want to smoke and I'll tell him to haul ass,6.2451104e-06,0,0.175,hybrid_nw,44
+1603,ham,0,Ok pa. Nothing problem:-),5.119633e-06,0,0.175,hybrid_nw,44
+1606,ham,0,When you came to hostel.,2.885398e-07,0,0.175,hybrid_nw,44
+1641,ham,0,"Alright, we're all set here, text the man",7.1328964e-07,0,0.175,hybrid_nw,44
+1643,ham,0,Sleeping nt feeling well,7.133276e-06,0,0.175,hybrid_nw,44
+1649,ham,0,If u laugh really loud.. If u talk spontaneously.. If u dont care what others feel.. U are probably with your dear &amp; best friends.. GOODEVENING Dear..:),1.5118226e-07,0,0.175,hybrid_nw,44
+1665,ham,0,Ü v ma fan...,7.0939277e-09,0,0.175,hybrid_nw,44
+1666,ham,0,Dunno cos i was v late n when i reach they inside already... But we ate spageddies lor... It's e gals who r laughing at me lor...,1.5330821e-08,0,0.175,hybrid_nw,44
+1672,ham,0,Glad to see your reply.,0.086968094,0,0.175,hybrid_nw,44
+1674,spam,1,Monthly password for wap. mobsi.com is 391784. Use your wap phone not PC.,0.9943764,1,0.175,hybrid_nw,44
+1678,ham,0,Lol where do u come up with these ideas?,2.6170773e-07,0,0.175,hybrid_nw,44
+1706,ham,0,Yun ah.now ü wkg where?btw if ü go nus sc. Ü wana specialise in wad?,5.3072717e-06,0,0.175,hybrid_nw,44
+1718,spam,1,WOW! The Boys R Back. TAKE THAT 2007 UK Tour. Win VIP Tickets & pre-book with VIP Club. Txt CLUB to 81303. Trackmarque Ltd info@vipclub4u.,0.99969923,1,0.175,hybrid_nw,44
+1720,ham,0,Then u better go sleep.. Dun disturb u liao.. U wake up then msg me lor..,9.901414e-10,0,0.175,hybrid_nw,44
+1723,ham,0,Thought praps you meant another one. Goodo! I'll look tomorrow,1.2798753e-06,0,0.175,hybrid_nw,44
+1726,ham,0,You know there is. I shall speak to you in &lt;#&gt; minutes then,1.5470104e-09,0,0.175,hybrid_nw,44
+1741,spam,1,UR GOING 2 BAHAMAS! CallFREEFONE 08081560665 and speak to a live operator to claim either Bahamas cruise of£2000 CASH 18+only. To opt out txt X to 07786200117,0.99997556,1,0.175,hybrid_nw,44
+1761,ham,0,Nt yet chikku..simple habba..hw abt u?,3.576499e-07,0,0.175,hybrid_nw,44
+1765,spam,1,Hi 07734396839 IBH Customer Loyalty Offer: The NEW NOKIA6600 Mobile from ONLY £10 at TXTAUCTION!Txt word:START to No:81151 & get Yours Now!4T&,0.99999166,1,0.175,hybrid_nw,44
+1769,ham,0,How. Its a little difficult but its a simple way to enter this place,6.9267253e-07,0,0.175,hybrid_nw,44
+1782,ham,0,";-( oh well, c u later",2.4796407e-06,0,0.175,hybrid_nw,44
+1786,ham,0,I dun believe u. I thk u told him.,8.6082835e-08,0,0.175,hybrid_nw,44
+1789,ham,0,Arun can u transfr me d amt,8.0685895e-06,0,0.175,hybrid_nw,44
+1799,ham,0,That one week leave i put know that time. Why.,2.177994e-07,0,0.175,hybrid_nw,44
+1801,ham,0,excellent. I spent &lt;#&gt; years in the Air Force. Iraq and afghanistan. I am stable and honest. do you like traveling?,3.365731e-09,0,0.175,hybrid_nw,44
+1830,spam,1,"Hottest pics straight to your phone!! See me getting Wet and Wanting, just for you xx Text PICS to 89555 now! txt costs 150p textoperator g696ga 18 XxX",0.9999969,1,0.175,hybrid_nw,44
+1837,ham,0,Are you wet right now?,1.0467052e-06,0,0.175,hybrid_nw,44
+1862,ham,0,Aiyah then i wait lor. Then u entertain me. Hee...,2.1202677e-09,0,0.175,hybrid_nw,44
+1874,spam,1,You have WON a guaranteed £1000 cash or a £2000 prize.To claim yr prize call our customer service representative on,0.9999976,1,0.175,hybrid_nw,44
+1887,spam,1,Dear 0776xxxxxxx U've been invited to XCHAT. This is our final attempt to contact u! Txt CHAT to 86688 150p/MsgrcvdHG/Suite342/2Lands/Row/W1J6HL LDN 18yrs,0.9999968,1,0.175,hybrid_nw,44
+1896,ham,0,"Uh, heads up we don't have THAT much left",2.5283396e-07,0,0.175,hybrid_nw,44
+1950,ham,0,Wait 2 min..stand at bus stop,2.0484136e-05,0,0.175,hybrid_nw,44
+1956,ham,0,"Aight I'll grab something to eat too, text me when you're back at mu",7.783963e-06,0,0.175,hybrid_nw,44
+1965,ham,0,"Honeybee Said: *I'm d Sweetest in d World* God Laughed &amp; Said: *Wait,U Havnt Met d Person Reading This Msg* MORAL: Even GOD Can Crack Jokes! GM+GN+GE+GN:)",0.00019399439,0,0.175,hybrid_nw,44
+1971,ham,0,Nvm it's ok...,1.153338e-07,0,0.175,hybrid_nw,44
+1972,ham,0,Enjoy ur life. . Good night,3.21886e-07,0,0.175,hybrid_nw,44
+1976,ham,0,Delhi and chennai still silent.,3.9399878e-05,0,0.175,hybrid_nw,44
+1985,spam,1,Urgent! Please call 09061743810 from landline. Your ABTA complimentary 4* Tenerife Holiday or #5000 cash await collection SAE T&Cs Box 326 CW25WX 150 ppm,0.99997425,1,0.175,hybrid_nw,44
+1987,ham,0,S..antha num corrct dane,5.917932e-06,0,0.175,hybrid_nw,44
+1991,ham,0,HI DARLIN IVE JUST GOT BACK AND I HAD A REALLY NICE NIGHT AND THANKS SO MUCH FOR THE LIFT SEE U TOMORROW XXX,7.6469945e-07,0,0.175,hybrid_nw,44
+1999,ham,0,"Well, I have to leave for my class babe ... You never came back to me ... :-( ... Hope you have a nice sleep, my love",1.5824828e-07,0,0.175,hybrid_nw,44
+2010,ham,0,"I can't keep going through this. It was never my intention to run you out, but if you choose to do that rather than keep the room clean so *I* don't have to say no to visitors, then maybe that's the best choice. Yes, I wanted you to be embarassed, so maybe you'd feel for once how I feel when i have a friend who wants to drop buy and i have to say no, as happened this morning. I've tried everything. I don't know what else to do.",0.00012955768,0,0.175,hybrid_nw,44
+2015,ham,0,Ambrith..madurai..met u in arun dha marrge..remembr?,1.0347808e-05,0,0.175,hybrid_nw,44
+2016,ham,0,Just re read it and I have no shame but tell me how he takes it and if he runs I will blame u 4 ever!! Not really 4 ever just a long time,2.1146957e-07,0,0.175,hybrid_nw,44
+2026,ham,0,"Yes obviously, but you are the eggs-pert and the potato head... Speak soon!",1.8530052e-06,0,0.175,hybrid_nw,44
+2027,ham,0,"Nah man, my car is meant to be crammed full of people",1.9189082e-07,0,0.175,hybrid_nw,44
+2028,ham,0,No got new job at bar in airport on satsgettin 4.47per hour but means no lie in! keep in touch,6.1425264e-05,0,0.175,hybrid_nw,44
+2030,ham,0,Thanx but my birthday is over already.,6.448069e-08,0,0.175,hybrid_nw,44
+2040,ham,0,"Dont pack what you can buy at any store.like cereals. If you must pack food, pack gari or something 9ja that you will miss.",4.7592716e-06,0,0.175,hybrid_nw,44
+2045,ham,0,I can send you a pic if you like :),6.8068545e-07,0,0.175,hybrid_nw,44
+2048,ham,0,No de. But call me after some time. Ill tell you k,1.0516194e-07,0,0.175,hybrid_nw,44
+2066,ham,0,Cos daddy arranging time c wat time fetch ü mah...,1.0676296e-08,0,0.175,hybrid_nw,44
+2078,ham,0,Hey hun-onbus goin 2 meet him. He wants 2go out 4a meal but I donyt feel like it cuz have 2 get last bus home!But hes sweet latelyxxx,0.00010563486,0,0.175,hybrid_nw,44
+2088,ham,0,"alright babe, justthought id sayhey! how u doin?nearly the endof me wk offdam nevamind!We will have 2Hook up sn if uwant m8? loveJen x.",1.4480014e-06,0,0.175,hybrid_nw,44
+2089,spam,1,Well done ENGLAND! Get the official poly ringtone or colour flag on yer mobile! text TONE or FLAG to 84199 NOW! Opt-out txt ENG STOP. Box39822 W111WX £1.50,0.99999845,1,0.175,hybrid_nw,44
+2090,ham,0,"No i'm not. I can't give you everything you want and need. You actually could do better for yourself on yor own--you've got more money than i do. I can't get work, i can't get a man, i can't pay the rent, i can't even fill my fucking gas tank. yes, i'm stressed and depressed. I didn't even call home for thanksgiving cuz i'll have to tell them i,m up to nothing.",5.369229e-06,0,0.175,hybrid_nw,44
+2114,ham,0,"Yeah, don't go to bed, I'll be back before midnight",1.110534e-06,0,0.175,hybrid_nw,44
+2122,ham,0,In xam hall boy asked girl Tell me the starting term for dis answer I can den manage on my own After lot of hesitation n lookin around silently she said THE! intha ponnungale ipaditan;),1.0568355e-05,0,0.175,hybrid_nw,44
+2141,ham,0,After the drug she will be able to eat.,1.6068117e-06,0,0.175,hybrid_nw,44
+2150,ham,0,Waaaat?? Lololo ok next time then!,4.837377e-05,0,0.175,hybrid_nw,44
+2162,ham,0,Is she replying. Has boye changed his phone number,1.5428526e-05,0,0.175,hybrid_nw,44
+2174,ham,0,"Hiya, had a good day? Have you spoken to since the weekend?",7.4907115e-07,0,0.175,hybrid_nw,44
+2193,ham,0,Congrats ! Treat pending.i am not on mail for 2 days.will mail once thru.Respect mother at home.check mails.,4.952646e-07,0,0.175,hybrid_nw,44
+2202,ham,0,"A boy was late 2 home. His father: ""POWER OF FRNDSHIP""",0.0011980549,0,0.175,hybrid_nw,44
+2218,ham,0,* Will have two more cartons off u and is very pleased with shelves,0.0010314123,0,0.175,hybrid_nw,44
+2230,ham,0,haha but no money leh... Later got to go for tuition... Haha and looking for empty slots for driving lessons,1.1050572e-05,0,0.175,hybrid_nw,44
+2231,ham,0,"Hey... Thk we juz go accordin to wat we discussed yest lor, except no kb on sun... Cos there's nt much lesson to go if we attend kb on sat...",2.810207e-08,0,0.175,hybrid_nw,44
+2232,ham,0,"K, wen ur free come to my home and also tel vikky i hav sent mail to him also.. Better come evening il be free today aftr 6pm..:-)",3.1315396e-06,0,0.175,hybrid_nw,44
+2233,ham,0,Nothing just getting msgs by dis name wit different no's..,1.0870993e-06,0,0.175,hybrid_nw,44
+2236,ham,0,"Si.como no?!listened2the plaid album-quite gd&the new air1 which is hilarious-also boughtbraindancea comp.ofstuff on aphexs ;abel,u hav2hear it!c u sn xxxx",0.007509309,0,0.175,hybrid_nw,44
+2237,ham,0,Pls tell nelson that the bb's are no longer comin. The money i was expecting aint coming,1.3364764e-06,0,0.175,hybrid_nw,44
+2245,ham,0,No management puzzeles.,6.127341e-08,0,0.175,hybrid_nw,44
+2253,ham,0,Den wat will e schedule b lk on sun?,8.484724e-06,0,0.175,hybrid_nw,44
+2258,ham,0,Here got lots of hair dresser fr china.,2.615911e-08,0,0.175,hybrid_nw,44
+2263,ham,0,It should take about &lt;#&gt; min,2.0939237e-09,0,0.175,hybrid_nw,44
+2270,ham,0,Haha i think i did too,6.5091615e-07,0,0.175,hybrid_nw,44
+2276,ham,0,Is that on the telly? No its Brdget Jones!,3.1956813e-07,0,0.175,hybrid_nw,44
+2278,ham,0,Hello! How r u? Im bored. Inever thought id get bored with the tv but I am. Tell me something exciting has happened there? Anything! =/,9.359093e-07,0,0.175,hybrid_nw,44
+2280,ham,0,"Sorry, I'll call later in meeting",1.9145777e-07,0,0.175,hybrid_nw,44
+2283,ham,0,Whom you waited for yesterday,0.00049163075,0,0.175,hybrid_nw,44
+2291,ham,0,"HEY THERE BABE, HOW U DOIN? WOT U UP 2 2NITE LOVE ANNIE X.",5.2255546e-06,0,0.175,hybrid_nw,44
+2292,ham,0,Remind me how to get there and I shall do so,5.1539462e-08,0,0.175,hybrid_nw,44
+2297,spam,1,<Forwarded from 21870000>Hi - this is your Mailbox Messaging SMS alert. You have 4 messages. You have 21 matches. Please call back on 09056242159 to retrieve your messages and matches,0.999907,1,0.175,hybrid_nw,44
+2302,ham,0,"&lt;#&gt; , that's all? Guess that's easy enough",1.3381315e-09,0,0.175,hybrid_nw,44
+2316,ham,0,That's significant but dont worry.,2.0497743e-07,0,0.175,hybrid_nw,44
+2319,ham,0,On the way to office da..,3.1766214e-09,0,0.175,hybrid_nw,44
+2328,spam,1,"URGENT! Your mobile number *************** WON a £2000 Bonus Caller prize on 10/06/03! This is the 2nd attempt to reach you! Call 09066368753 ASAP! Box 97N7QP, 150ppm",0.9999989,1,0.175,hybrid_nw,44
+2330,ham,0,Am surfing online store. For offers do you want to buy any thing.,3.833874e-07,0,0.175,hybrid_nw,44
+2347,ham,0,Its posible dnt live in &lt;#&gt; century cm frwd n thnk different,2.78167e-09,0,0.175,hybrid_nw,44
+2353,ham,0,Thats cool. How was your day?,9.881176e-07,0,0.175,hybrid_nw,44
+2382,ham,0,"Best line said in Love: . ""I will wait till the day I can forget u Or The day u realize that u cannot forget me.""... Gn",6.906705e-07,0,0.175,hybrid_nw,44
+2392,ham,0,PICK UR FONE UP NOW U DUMB?,3.5524934e-06,0,0.175,hybrid_nw,44
+2398,ham,0,Neshanth..tel me who r u?,2.703365e-07,0,0.175,hybrid_nw,44
+2402,spam,1,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),0.0027057647,0,0.175,hybrid_nw,44
+2406,ham,0,I'm meeting Darren...,7.0922734e-10,0,0.175,hybrid_nw,44
+2407,ham,0,"One of best dialogue in cute reltnship..!! ""Wen i Die, Dont Come Near My Body..!! Bcoz My Hands May Not Come 2 Wipe Ur Tears Off That Time..!Gud ni8",7.8638493e-07,0,0.175,hybrid_nw,44
+2411,ham,0,Ok... Thanx... Gd nite 2 ü too...,3.1089254e-08,0,0.175,hybrid_nw,44
+2414,ham,0,Lol please do. Actually send a pic of yourself right now. I wanna see. Pose with a comb and hair dryer or something.,5.6023514e-06,0,0.175,hybrid_nw,44
+2420,spam,1,SMS SERVICES For your inclusive text credits pls gotto www.comuk.net login 3qxj9 unsubscribe with STOP no extra charge help 08702840625 comuk.220cm2 9AE,0.9998927,1,0.175,hybrid_nw,44
+2425,ham,0,Oh k k:)but he is not a big hitter.anyway good,4.1611193e-07,0,0.175,hybrid_nw,44
+2426,ham,0,Hey!!! I almost forgot ... Happy B-day babe ! I love ya!!,1.2606706e-07,0,0.175,hybrid_nw,44
+2439,ham,0,I not busy juz dun wan 2 go so early.. Hee..,1.9702744e-08,0,0.175,hybrid_nw,44
+2443,ham,0,I donno if they are scorable,3.045375e-06,0,0.175,hybrid_nw,44
+2450,ham,0,Then she dun believe wat?,6.383238e-07,0,0.175,hybrid_nw,44
+2461,ham,0,i cant talk to you now.i will call when i can.dont keep calling.,2.474731e-07,0,0.175,hybrid_nw,44
+2470,ham,0,* Am on my way,1.6229872e-07,0,0.175,hybrid_nw,44
+2471,ham,0,Eat at old airport road... But now 630 oredi... Got a lot of pple...,1.2435802e-08,0,0.175,hybrid_nw,44
+2472,ham,0,"sry can't talk on phone, with parents",4.4819815e-05,0,0.175,hybrid_nw,44
+2475,ham,0,"Princess, i like to make love &lt;#&gt; times per night. Hope thats not a problem!",4.006247e-09,0,0.175,hybrid_nw,44
+2476,ham,0,Mm i am on the way to railway,2.7899264e-06,0,0.175,hybrid_nw,44
+2482,ham,0,K.:)do it at evening da:)urgent:),7.218134e-08,0,0.175,hybrid_nw,44
+2483,ham,0,Pansy! You've been living in a jungle for two years! Its my driving you should be more worried about!,0.0020299766,0,0.175,hybrid_nw,44
+2488,ham,0,K ill drink.pa then what doing. I need srs model pls send it to my mail id pa.,8.5676284e-08,0,0.175,hybrid_nw,44
+2492,ham,0,"Greetings me, ! Consider yourself excused.",1.9395715e-07,0,0.175,hybrid_nw,44
+2503,ham,0,"Ola would get back to you maybe not today but I ve told him you can be his direct link in the US in getting cars he bids for online, you arrange shipping and you get a cut. Or U????? For a partnership where U????? Invest money for shipping and he takes care of the rest!U??Wud b self reliant soon dnt worry",0.0008138334,0,0.175,hybrid_nw,44
+2504,ham,0,Fwiw the reason I'm only around when it's time to smoke is that because of gas I can only afford to be around when someone tells me to be and that apparently only happens when somebody wants to light up,1.1215327e-05,0,0.175,hybrid_nw,44
+2542,ham,0,I dont. Can you send it to me. Plus how's mode.,3.1324127e-08,0,0.175,hybrid_nw,44
+2553,ham,0,"Oh fine, I'll be by tonight",8.380279e-06,0,0.175,hybrid_nw,44
+2569,ham,0,Hey. For me there is no leave on friday. Wait i will ask my superior and tell you..,1.6116898e-08,0,0.175,hybrid_nw,44
+2576,ham,0,Now thats going to ruin your thesis!,0.0040041595,0,0.175,hybrid_nw,44
+2577,ham,0,In sch but neva mind u eat 1st lor..,2.4100283e-08,0,0.175,hybrid_nw,44
+2580,ham,0,I dunno until when... Lets go learn pilates...,9.362824e-09,0,0.175,hybrid_nw,44
+2588,ham,0,"Aight, see you in a bit",3.9213713e-08,0,0.175,hybrid_nw,44
+2591,ham,0,Lol I have to take it. member how I said my aunt flow didn't visit for 6 months? It's cause I developed ovarian cysts. Bc is the only way to shrink them.,9.763525e-07,0,0.175,hybrid_nw,44
+2603,ham,0,So when you gonna get rimac access,1.198524e-06,0,0.175,hybrid_nw,44
+2608,ham,0,:-) yeah! Lol. Luckily i didn't have a starring role like you!,1.178047e-06,0,0.175,hybrid_nw,44
+2624,ham,0,I'm coming home 4 dinner.,6.600665e-08,0,0.175,hybrid_nw,44
+2627,ham,0,Unni thank you dear for the recharge..Rakhesh,7.830989e-06,0,0.175,hybrid_nw,44
+2633,ham,0,I WILL CAL YOU SIR. In meeting,1.6817721e-07,0,0.175,hybrid_nw,44
+2640,ham,0,Why she wants to talk to me,1.12385815e-05,0,0.175,hybrid_nw,44
+2641,ham,0,Pandy joined 4w technologies today.he got job..,1.8288969e-06,0,0.175,hybrid_nw,44
+2642,spam,1,"You are guaranteed the latest Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word: COLLECT to No: 83355! IBHltd LdnW15H 150p/Mtmsgrcvd18",0.99999774,1,0.175,hybrid_nw,44
+2648,ham,0,"It,,s a taxt massage....tie-pos argh ok! Lool!",1.0626117e-06,0,0.175,hybrid_nw,44
+2656,ham,0,Great! I have to run now so ttyl!,5.286713e-06,0,0.175,hybrid_nw,44
+2662,ham,0,Do you know when dad will be back?,5.283802e-08,0,0.175,hybrid_nw,44
+2668,ham,0,Why de. You looking good only:-)..,1.4002663e-07,0,0.175,hybrid_nw,44
+2680,spam,1,"New Tones This week include: 1)McFly-All Ab.., 2) Sara Jorge-Shock.. 3) Will Smith-Switch.. To order follow instructions on next message",0.028294625,0,0.175,hybrid_nw,44
+2682,ham,0,I'm on da bus going home...,4.2666506e-10,0,0.175,hybrid_nw,44
+2689,ham,0,Yes I know the cheesy songs from frosty the snowman :),4.416653e-06,0,0.175,hybrid_nw,44
+2691,spam,1,sports fans - get the latest sports news str* 2 ur mobile 1 wk FREE PLUS a FREE TONE Txt SPORT ON to 8007 www.getzed.co.uk 0870141701216+ norm 4txt/120p,0.9999982,1,0.175,hybrid_nw,44
+2698,ham,0,Can you use foreign stamps for whatever you send them off for?,2.3957939e-05,0,0.175,hybrid_nw,44
+2715,ham,0,I am thinking of going down to reg for pract lessons.. Flung my advance.. Haha wat time u going?,9.809989e-08,0,0.175,hybrid_nw,44
+2739,ham,0,"I sent you the prices and do you mean the &lt;#&gt; g,",4.854035e-09,0,0.175,hybrid_nw,44
+2744,ham,0,But my family not responding for anything. Now am in room not went to home for diwali but no one called me and why not coming. It makes me feel like died.,7.07608e-08,0,0.175,hybrid_nw,44
+2754,ham,0,"Derp. Which is worse, a dude who always wants to party or a dude who files a complaint about the three drug abusers he lives with",0.0029558362,0,0.175,hybrid_nw,44
+2759,ham,0,What time. I‘m out until prob 3 or so,6.4687265e-07,0,0.175,hybrid_nw,44
+2780,ham,0,Well I might not come then...,2.5793321e-08,0,0.175,hybrid_nw,44
+2793,ham,0,Well there's still a bit left if you guys want to tonight,2.0838384e-06,0,0.175,hybrid_nw,44
+2795,ham,0,"The affidavit says &lt;#&gt; E Twiggs St, division g, courtroom &lt;#&gt; , &lt;TIME&gt; AM. I'll double check and text you again tomorrow",1.0120731e-08,0,0.175,hybrid_nw,44
+2819,ham,0,Thk some of em find wtc too far... Weiyi not goin... E rest i dunno yet... R ur goin 4 dinner den i might b able to join...,3.6096856e-07,0,0.175,hybrid_nw,44
+2820,ham,0,Don't forget who owns you and who's private property you are ... And be my good boy always .. *passionate kiss*,6.2194243e-07,0,0.175,hybrid_nw,44
+2845,ham,0,Today iZ Yellow rose day. If u love my frndship give me 1 misscall &amp; send this to ur frndZ &amp; See how many miss calls u get. If u get 6missed U marry ur Lover.,4.8104066e-06,0,0.175,hybrid_nw,44
+2868,ham,0,"Mum, i've sent you many many messages since i got here. I just want to know that you are actually getting them. Do enjoy the rest of your day.",2.6205362e-07,0,0.175,hybrid_nw,44
+2872,ham,0,I actually did for the first time in a while. I went to bed not too long after i spoke with you. Woke up at 7. How was your night?,2.7029836e-07,0,0.175,hybrid_nw,44
+2875,ham,0,Crucify is c not s. You should have told me earlier.,1.8057735e-06,0,0.175,hybrid_nw,44
+2878,ham,0,twenty past five he said will this train have been to durham already or not coz i am in a reserved seat,0.00035580882,0,0.175,hybrid_nw,44
+2883,ham,0,Hi Harish's rent has been transfred to ur Acnt.,0.00032177902,0,0.175,hybrid_nw,44
+2885,ham,0,Cbe is really good nowadays:)lot of shop and showrooms:)city is shaping good.,3.4211953e-07,0,0.175,hybrid_nw,44
+2897,spam,1,"pdate_Now - Double mins and 1000 txts on Orange tariffs. Latest Motorola, SonyEricsson & Nokia & Bluetooth FREE! Call MobileUpd8 on 08000839402 or call2optout/!YHL",0.9999932,1,0.175,hybrid_nw,44
+2900,ham,0,"Aight, I should be there by 8 at the latest, probably closer to 7. Are jay and tyler down or should we just do two trips?",2.8097364e-07,0,0.175,hybrid_nw,44
+2906,ham,0,"Ha. You don‘t know either. I did a a clever but simple thing with pears the other day, perfect for christmas.",1.4651079e-06,0,0.175,hybrid_nw,44
+2908,ham,0,ALRITE,4.301011e-05,0,0.175,hybrid_nw,44
+2909,ham,0,Why must we sit around and wait for summer days to celebrate. Such a magical sight when the worlds dressed in white. Oooooh let there be snow.,0.00029492,0,0.175,hybrid_nw,44
+2911,ham,0,How do you guys go to see movies on your side.,1.0223012e-05,0,0.175,hybrid_nw,44
+2914,ham,0,Kindly send some one to our flat before &lt;DECIMAL&gt; today.,3.7788144e-08,0,0.175,hybrid_nw,44
+2915,spam,1,Sorry! U can not unsubscribe yet. THE MOB offer package has a min term of 54 weeks> pls resubmit request after expiry. Reply THEMOB HELP 4 more info,0.17510839,1,0.175,hybrid_nw,44
+2928,ham,0,Ok... U enjoy ur shows...,8.240739e-09,0,0.175,hybrid_nw,44
+2936,ham,0,"Yeah, we got one lined up for us",2.7579281e-07,0,0.175,hybrid_nw,44
+2957,ham,0,Yes there were many sweets,1.5786836e-05,0,0.175,hybrid_nw,44
+2961,ham,0,Sir send to group mail check it.,4.5923457e-08,0,0.175,hybrid_nw,44
+2967,ham,0,"Are you being good, baby? :)",2.328495e-08,0,0.175,hybrid_nw,44
+2975,ham,0,"I'll text carlos and let you know, hang on",0.00034960805,0,0.175,hybrid_nw,44
+2980,spam,1,"Xmas Offer! Latest Motorola, SonyEricsson & Nokia & FREE Bluetooth or DVD! Double Mins & 1000 Txt on Orange. Call MobileUpd8 on 08000839402 or call2optout/4QF2",0.9999943,1,0.175,hybrid_nw,44
+2981,ham,0,What u mean u almost done? Done wif sleeping? But i tot u going to take a nap.. Yup i send her liao so i'm picking her up at ard 4 smth lor..,2.2075673e-07,0,0.175,hybrid_nw,44
+2983,ham,0,"Tonight? Yeah, I'd be down for that",9.876044e-06,0,0.175,hybrid_nw,44
+3001,ham,0,Id onluy matters when getting on from offcampus,0.00037185446,0,0.175,hybrid_nw,44
+3007,ham,0,Also hi wesley how've you been,6.229037e-05,0,0.175,hybrid_nw,44
+3017,ham,0,"&lt;#&gt; is fast approaching. So, Wish u a very Happy New Year Happy Sankranti Happy republic day Happy Valentines Day Happy Shivratri Happy Ugadi Happy Fools day Happy May Day Happy Independence Day, Happy Friendship,Mother,Father,Teachers,Childrens Day, &amp; HAPPY BIRTHDAY 4 U. Happy Ganesh festival Happy Dasara Happy Diwali Happy Christmas &lt;#&gt; Good Mornings Afternoons, Evenings Nights. RememberI AM the first to WISHING U ALL THESE...your's Raj",8.177443e-06,0,0.175,hybrid_nw,44
+3023,ham,0,How dare you change my ring,2.7018023e-08,0,0.175,hybrid_nw,44
+3028,ham,0,You still at the game?,3.0863973e-07,0,0.175,hybrid_nw,44
+3030,ham,0,What is your record for one night? :),0.00034974987,0,0.175,hybrid_nw,44
+3035,ham,0,Get ready for &lt;#&gt; inches of pleasure...,1.9776406e-10,0,0.175,hybrid_nw,44
+3042,ham,0,Aight what time you want me to come up?,1.34948674e-08,0,0.175,hybrid_nw,44
+3044,ham,0,Your bill at 3 is £33.65 so thats not bad!,0.008034703,0,0.175,hybrid_nw,44
+3048,ham,0,"Ok. Not much to do here though. H&M Friday, cant wait. Dunno wot the hell im gonna do for another 3 weeks! Become a slob- oh wait, already done that!",4.704274e-06,0,0.175,hybrid_nw,44
+3058,ham,0,Just woke up. Yeesh its late. But I didn't fall asleep til &lt;#&gt; am :/,1.9492355e-10,0,0.175,hybrid_nw,44
+3082,ham,0,Have a great trip to India. And bring the light to everyone not just with the project but with everyone that is lucky to see you smile. Bye. Abiola,0.0013353825,0,0.175,hybrid_nw,44
+3083,ham,0,"And very importantly, all we discuss is between u and i only.",2.5267719e-08,0,0.175,hybrid_nw,44
+3086,ham,0,In da car park,6.424828e-08,0,0.175,hybrid_nw,44
+3104,ham,0,"U so lousy, run already come back then half dead... Hee...",2.0886821e-09,0,0.175,hybrid_nw,44
+3111,spam,1,Good Luck! Draw takes place 28th Feb 06. Good Luck! For removal send STOP to 87239 customer services 08708034412,0.99956876,1,0.175,hybrid_nw,44
+3117,ham,0,Uncle Abbey! Happy New Year. Abiola,2.821475e-05,0,0.175,hybrid_nw,44
+3122,ham,0,Small problem in auction:)punj now asking tiwary,0.00078350224,0,0.175,hybrid_nw,44
+3134,ham,0,So no messages. Had food?,4.2234753e-08,0,0.175,hybrid_nw,44
+3141,spam,1,sexy sexy cum and text me im wet and warm and ready for some porn! u up for some fun? THIS MSG IS FREE RECD MSGS 150P INC VAT 2 CANCEL TEXT STOP,0.997829,1,0.175,hybrid_nw,44
+3148,ham,0,Oh thats late! Well have a good night and i will give u a call tomorrow. Iam now going to go to sleep night night,7.698333e-06,0,0.175,hybrid_nw,44
+3152,ham,0,Yeah but which is worse for i,5.466876e-08,0,0.175,hybrid_nw,44
+3175,ham,0,It vl bcum more difficult..,2.4971158e-07,0,0.175,hybrid_nw,44
+3180,ham,0,Does cinema plus drink appeal tomo? * Is a fr thriller by director i like on at mac at 8.30.,5.378216e-05,0,0.175,hybrid_nw,44
+3185,ham,0,Good morning pookie pie! Lol hope I didn't wake u up,1.434134e-08,0,0.175,hybrid_nw,44
+3193,ham,0,Is ur paper today in e morn or aft?,7.290549e-05,0,0.175,hybrid_nw,44
+3203,ham,0,Okay lor... Wah... like that def they wont let us go... Haha... What did they say in the terms and conditions?,2.9428827e-07,0,0.175,hybrid_nw,44
+3210,ham,0,Havent mus ask if u can 1st wat. Of meet 4 lunch den u n him meet can already lor. Or u wan 2 go ask da ge 1st then confirm w me asap?,8.019815e-06,0,0.175,hybrid_nw,44
+3213,ham,0,We got a divorce. Lol. She.s here,6.8373534e-09,0,0.175,hybrid_nw,44
+3227,ham,0,"Rose for red,red for blood,blood for heart,heart for u. But u for me.... Send tis to all ur friends.. Including me.. If u like me.. If u get back, 1-u r poor in relation! 2-u need some 1 to support 3-u r frnd 2 many 4-some1 luvs u 5+- some1 is praying god to marry u.:-) try it....",2.195969e-05,0,0.175,hybrid_nw,44
+3230,spam,1,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send COLLECT to 83600 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1,0.99999654,1,0.175,hybrid_nw,44
+3233,ham,0,Guess he wants alone time. We could just show up and watch when they do..,3.4383536e-08,0,0.175,hybrid_nw,44
+3249,ham,0,Also track down any lighters you can find,6.362543e-05,0,0.175,hybrid_nw,44
+3254,ham,0,K:)k..its good:)when are you going?,1.4825227e-08,0,0.175,hybrid_nw,44
+3267,ham,0,tap & spile at seven. * Is that pub on gas st off broad st by canal. Ok?,2.5501302e-05,0,0.175,hybrid_nw,44
+3269,ham,0,Which is why i never wanted to tell you any of this. Which is why i'm so short with you and on-edge as of late.,2.4393569e-06,0,0.175,hybrid_nw,44
+3270,ham,0,Raviyog Peripherals bhayandar east,0.00046015368,0,0.175,hybrid_nw,44
+3273,ham,0,"MOON has come to color your dreams, STARS to make them musical and my SMS to give you warm and Peaceful Sleep. Good Night",0.003524964,0,0.175,hybrid_nw,44
+3279,ham,0,What happened in interview?,4.3050062e-07,0,0.175,hybrid_nw,44
+3290,spam,1,Camera - You are awarded a SiPix Digital Camera! call 09061221066 fromm landline. Delivery within 28 days,0.9993954,1,0.175,hybrid_nw,44
+3294,ham,0,A little. Meds say take once every 8 hours. It's only been 5 but pain is back. So I took another. Hope I don't die,1.3782038e-06,0,0.175,hybrid_nw,44
+3298,spam,1,Todays Voda numbers ending 5226 are selected to receive a ?350 award. If you hava a match please call 08712300220 quoting claim code 1131 standard rates app,0.9998023,1,0.175,hybrid_nw,44
+3299,spam,1,This message is free. Welcome to the new & improved Sex & Dogging club! To unsubscribe from this service reply STOP. msgs@150p 18 only,0.99998677,1,0.175,hybrid_nw,44
+3301,ham,0,Just do what ever is easier for you,6.547152e-06,0,0.175,hybrid_nw,44
+3304,ham,0,"It'll be tough, but I'll do what I have to",1.34016e-06,0,0.175,hybrid_nw,44
+3308,ham,0,"Set a place for me in your heart and not in your mind, as the mind easily forgets but the heart will always remember. Wish you Happy Valentines Day!",1.9359156e-06,0,0.175,hybrid_nw,44
+3309,ham,0,But i'm surprised she still can guess right lor...,6.5916134e-10,0,0.175,hybrid_nw,44
+3317,ham,0,I know girls always safe and selfish know i got it pa. Thank you. good night.,5.624771e-08,0,0.175,hybrid_nw,44
+3320,ham,0,Kay... Since we are out already,4.955339e-08,0,0.175,hybrid_nw,44
+3321,ham,0,Eh sorry leh... I din c ur msg. Not sad already lar. Me watching tv now. U still in office?,6.6029315e-08,0,0.175,hybrid_nw,44
+3322,ham,0,Yo im right by yo work,2.2153236e-08,0,0.175,hybrid_nw,44
+3332,ham,0,How much it will cost approx . Per month.,1.265226e-06,0,0.175,hybrid_nw,44
+3352,ham,0,At what time are you coming.,1.30444455e-08,0,0.175,hybrid_nw,44
+3356,ham,0,Minimum walk is 3miles a day.,1.3887378e-06,0,0.175,hybrid_nw,44
+3365,ham,0,"Yo my trip got postponed, you still stocked up?",4.6640594e-08,0,0.175,hybrid_nw,44
+3367,ham,0,I am waiting for your call sir.,2.103503e-05,0,0.175,hybrid_nw,44
+3372,ham,0,Tomorrow i am not going to theatre. . . So i can come wherever u call me. . . Tell me where and when to come tomorrow,6.035416e-09,0,0.175,hybrid_nw,44
+3379,ham,0,Hows that watch resizing,2.3320827e-07,0,0.175,hybrid_nw,44
+3384,ham,0,K... Must book a not huh? so going for yoga basic on sunday?,1.538775e-07,0,0.175,hybrid_nw,44
+3391,spam,1,Please CALL 08712402972 immediately as there is an urgent message waiting for you,0.99823916,1,0.175,hybrid_nw,44
+3397,spam,1,URGENT! Your Mobile number has been awarded with a £2000 Bonus Caller Prize. Call 09058095201 from land line. Valid 12hrs only,0.9999976,1,0.175,hybrid_nw,44
+3398,ham,0,Heehee that was so funny tho,1.1688287e-05,0,0.175,hybrid_nw,44
+3411,ham,0,Joy's father is John. Then John is the ____ of Joy's father. If u ans ths you hav &lt;#&gt; IQ. Tis s IAS question try to answer.,6.1146274e-08,0,0.175,hybrid_nw,44
+3418,ham,0,But i haf enuff space got like 4 mb...,2.7194636e-08,0,0.175,hybrid_nw,44
+3422,spam,1,Welcome! Please reply with your AGE and GENDER to begin. e.g 24M,0.9372337,1,0.175,hybrid_nw,44
+3423,spam,1,Freemsg: 1-month unlimited free calls! Activate SmartCall Txt: CALL to No: 68866. Subscriptn3gbp/wk unlimited calls Help: 08448714184 Stop?txt stop landlineonly,0.9999653,1,0.175,hybrid_nw,44
+3438,ham,0,Then what about further plan?,5.529194e-06,0,0.175,hybrid_nw,44
+3445,ham,0,Yes but I don't care cause I know its there!,1.6453978e-07,0,0.175,hybrid_nw,44
+3447,ham,0,"Mon okie lor... Haha, best is cheap n gd food la, ex oso okie... Depends on whether wana eat western or chinese food... Den which u prefer...",3.2995828e-07,0,0.175,hybrid_nw,44
+3457,ham,0,Ok. I.ll do you right later.,5.4999674e-08,0,0.175,hybrid_nw,44
+3459,ham,0,Have your lunch and come quickly and open the door:),0.00076564425,0,0.175,hybrid_nw,44
+3466,ham,0,"Haha figures, well I found the piece and priscilla's bowl",1.3901715e-06,0,0.175,hybrid_nw,44
+3484,ham,0,"Hello, my love! How goes that day ? I wish your well and fine babe and hope that you find some job prospects. I miss you, boytoy ... *a teasing kiss*",9.683756e-07,0,0.175,hybrid_nw,44
+3498,ham,0,"Oh, the grand is having a bit of a party but it doesn't mention any cover charge so it's probably first come first served",9.5129894e-07,0,0.175,hybrid_nw,44
+3503,ham,0,I will come to ur home now,2.0137504e-07,0,0.175,hybrid_nw,44
+3507,ham,0,Nite...,5.24194e-09,0,0.175,hybrid_nw,44
+3512,ham,0,I'm serious. You are in the money base,2.6304115e-06,0,0.175,hybrid_nw,44
+3517,ham,0,"Well, I was about to give up cos they all said no they didn‘t do one nighters. I persevered and found one but it is very cheap so i apologise in advance. It is just somewhere to sleep isnt it?",2.989591e-07,0,0.175,hybrid_nw,44
+3519,ham,0,Are you willing to go for apps class.,6.0630277e-06,0,0.175,hybrid_nw,44
+3521,ham,0,No it will reach by 9 only. She telling she will be there. I dont know,5.3129647e-09,0,0.175,hybrid_nw,44
+3527,ham,0,"HEY BABE! FAR 2 SPUN-OUT 2 SPK AT DA MO... DEAD 2 DA WRLD. BEEN SLEEPING ON DA SOFA ALL DAY, HAD A COOL NYTHO, TX 4 FONIN HON, CALL 2MWEN IM BK FRMCLOUD 9! J X",0.0003226616,0,0.175,hybrid_nw,44
+3529,spam,1,"You are a £1000 winner or Guaranteed Caller Prize, this is our Final attempt to contact you! To Claim Call 09071517866 Now! 150ppmPOBox10183BhamB64XE",0.99999607,1,0.175,hybrid_nw,44
+3536,ham,0,I'm at home. Please call,1.95035e-07,0,0.175,hybrid_nw,44
+3543,ham,0,Ü come lt 25 n pass to me lar,2.1890648e-06,0,0.175,hybrid_nw,44
+3544,ham,0,I'm e person who's doing e sms survey...,1.5272297e-09,0,0.175,hybrid_nw,44
+3546,ham,0,Thank You meet you monday,1.3701266e-05,0,0.175,hybrid_nw,44
+3548,spam,1,"Rock yr chik. Get 100's of filthy films &XXX pics on yr phone now. rply FILTH to 69669. Saristar Ltd, E14 9YT 08701752560. 450p per 5 days. Stop2 cancel",0.99993014,1,0.175,hybrid_nw,44
+3558,ham,0,I had it already..sabarish asked me to go..,1.7277523e-08,0,0.175,hybrid_nw,44
+3564,spam,1,"Auction round 4. The highest bid is now £54. Next maximum bid is £71. To bid, send BIDS e. g. 10 (to bid £10) to 83383. Good luck.",0.9995592,1,0.175,hybrid_nw,44
+3569,ham,0,Sent me de webadres for geting salary slip,9.191455e-06,0,0.175,hybrid_nw,44
+3570,ham,0,She's fine. Sends her greetings,5.5710396e-05,0,0.175,hybrid_nw,44
+3573,ham,0,"Yup, leaving right now, be back soon",7.796702e-07,0,0.175,hybrid_nw,44
+3576,ham,0,And do you have any one that can teach me how to ship cars.,2.2567092e-07,0,0.175,hybrid_nw,44
+3579,ham,0,They said ü dun haf passport or smth like dat.. Or ü juz send to my email account..,3.4817018e-05,0,0.175,hybrid_nw,44
+3591,ham,0,I am in escape theatre now. . Going to watch KAVALAN in a few minutes,9.493416e-08,0,0.175,hybrid_nw,44
+3596,ham,0,Huh but i cant go 2 ur house empty handed right?,1.2537924e-06,0,0.175,hybrid_nw,44
+3603,ham,0,Cps is causing the outages to conserve energy.,7.925396e-05,0,0.175,hybrid_nw,44
+3605,ham,0,Hey morning what you come to ask:-) pa...,2.3381794e-08,0,0.175,hybrid_nw,44
+3606,ham,0,Jordan got voted out last nite!,0.0010057637,0,0.175,hybrid_nw,44
+3607,ham,0,"That means you got an A in epi, she.s fine. She.s here now.",6.7072835e-07,0,0.175,hybrid_nw,44
+3613,ham,0,"K, my roommate also wants a dubsack and another friend may also want some so plan on bringing extra, I'll tell you when they know for sure",4.806073e-06,0,0.175,hybrid_nw,44
+3621,ham,0,I meant as an apology from me for texting you to get me drugs at &lt;#&gt; at night,1.9521805e-08,0,0.175,hybrid_nw,44
+3624,ham,0,"Damn, poor zac doesn't stand a chance",4.628241e-06,0,0.175,hybrid_nw,44
+3626,ham,0,I want to tel u one thing u should not mistake me k THIS IS THE MESSAGE THAT YOU SENT:),3.654769e-06,0,0.175,hybrid_nw,44
+3639,spam,1,"Customer service announcement. We recently tried to make a delivery to you but were unable to do so, please call 07090298926 to re-schedule. Ref:9307622",0.999548,1,0.175,hybrid_nw,44
+3656,ham,0,Senthil group company Apnt 5pm.,4.3972597e-07,0,0.175,hybrid_nw,44
+3666,ham,0,Ha... U jus ate honey ar? So sweet...,4.682294e-09,0,0.175,hybrid_nw,44
+3677,ham,0,Hey r ü still online? I've finished the formatting...,9.744003e-10,0,0.175,hybrid_nw,44
+3679,spam,1,Promotion Number: 8714714 - UR awarded a City Break and could WIN a £200 Summer Shopping spree every WK. Txt STORE to 88039 . SkilGme. TsCs087147403231Winawk!Age16 £1.50perWKsub,0.9999949,1,0.175,hybrid_nw,44
+3692,ham,0,"Sir, i am waiting for your call, once free please call me.",0.00022752988,0,0.175,hybrid_nw,44
+3700,ham,0,How i noe... Did ü specify da domain as nusstu... Ü still in sch...,8.517468e-10,0,0.175,hybrid_nw,44
+3703,ham,0,Hey loverboy! I love you !! I had to tell ... I look at your picture and ache to feel you between my legs ... Fuck I want you ... I need you ... I crave you .,7.2311146e-08,0,0.175,hybrid_nw,44
+3707,ham,0,Reading gud habit.. Nan bari hudgi yorge pataistha ertini kano:-),9.172435e-05,0,0.175,hybrid_nw,44
+3716,ham,0,"I am late,so call you tomorrow morning.take care sweet dreams....u and me...ummifying...bye.",8.266068e-09,0,0.175,hybrid_nw,44
+3722,ham,0,Blank is Blank. But wat is blank? Lol,6.441787e-08,0,0.175,hybrid_nw,44
+3727,ham,0,No chikku nt yet.. Ya i'm free,1.9171917e-08,0,0.175,hybrid_nw,44
+3737,ham,0,Hows the street where the end of library walk is?,3.6777365e-07,0,0.175,hybrid_nw,44
+3738,ham,0,"Plz note: if anyone calling from a mobile Co. &amp; asks u to type # &lt;#&gt; or # &lt;#&gt; . Do not do so. Disconnect the call,coz it iz an attempt of 'terrorist' to make use of the sim card no. Itz confirmd by nokia n motorola n has been verified by CNN IBN.",2.5322894e-05,0,0.175,hybrid_nw,44
+3744,ham,0,"Nah, Wednesday. When should I bring the mini cheetos bag over?",5.497481e-07,0,0.175,hybrid_nw,44
+3750,spam,1,Dear Voucher Holder 2 claim your 1st class airport lounge passes when using Your holiday voucher call 08704439680. When booking quote 1st class x 2,0.99972874,1,0.175,hybrid_nw,44
+3766,spam,1,"Someone U know has asked our dating service 2 contact you! Cant guess who? CALL 09058095107 NOW all will be revealed. POBox 7, S3XY 150p",0.99985754,1,0.175,hybrid_nw,44
+3767,ham,0,Yes.mum lookin strong:),3.908118e-06,0,0.175,hybrid_nw,44
+3774,ham,0,I came hostel. I m going to sleep. Plz call me up before class. Hrishi.,4.9683564e-07,0,0.175,hybrid_nw,44
+3781,ham,0,Then ur physics get a-?,0.00011227745,0,0.175,hybrid_nw,44
+3804,ham,0,Yup song bro. No creative. Neva test quality. He said check review online.,8.767865e-07,0,0.175,hybrid_nw,44
+3809,ham,0,Mm you ask him to come its enough :-),3.5665127e-07,0,0.175,hybrid_nw,44
+3819,spam,1,74355 XMAS iscoming & ur awarded either £500 CD gift vouchers & free entry 2 r £100 weekly draw txt MUSIC to 87066 TnC,0.99998426,1,0.175,hybrid_nw,44
+3824,ham,0,"Please protect yourself from e-threats. SIB never asks for sensitive information like Passwords,ATM/SMS PIN thru email. Never share your password with anybody.",0.11854913,0,0.175,hybrid_nw,44
+3832,ham,0,Let's pool our money together and buy a bunch of lotto tickets. If we win I get &lt;#&gt; % u get &lt;#&gt; %. Deal?,2.3187476e-07,0,0.175,hybrid_nw,44
+3835,ham,0,Watching tv lor. Nice one then i like lor.,7.010855e-07,0,0.175,hybrid_nw,44
+3837,ham,0,Then ü come n pick me at 530 ar?,1.87172e-07,0,0.175,hybrid_nw,44
+3843,ham,0,"chile, please! It's only a &lt;DECIMAL&gt; hour drive for me. I come down all the time and will be subletting feb-april for audition season.",1.927995e-08,0,0.175,hybrid_nw,44
+3847,ham,0,Pls go there today &lt;#&gt; . I dont want any excuses,5.4411753e-10,0,0.175,hybrid_nw,44
+3849,ham,0,Can you plz tell me the ans. BSLVYL sent via fullonsms.com,1.608279e-07,0,0.175,hybrid_nw,44
+3862,spam,1,Free Msg: Ringtone!From: http://tms. widelive.com/index. wml?id=1b6a5ecef91ff9*37819&first=true18:0430-JUL-05,0.99997854,1,0.175,hybrid_nw,44
+3866,ham,0,"THATS ALRITE GIRL, U KNOW GAIL IS NEVA WRONG!!TAKE CARE SWEET AND DONT WORRY.C U L8TR HUN!LOVE Yaxxx",5.118208e-06,0,0.175,hybrid_nw,44
+3867,ham,0,"Theoretically yeah, he could be able to come",1.3035539e-06,0,0.175,hybrid_nw,44
+3871,ham,0,Oh ok wait 4 me there... My lect havent finish,3.930295e-09,0,0.175,hybrid_nw,44
+3873,ham,0,I am joining today formally.Pls keep praying.will talk later.,1.08279544e-07,0,0.175,hybrid_nw,44
+3902,ham,0,That depends. How would you like to be treated? :),2.197679e-06,0,0.175,hybrid_nw,44
+3906,spam,1,Do you want a new video handset? 750 anytime any network mins? Half Price Line Rental? Camcorder? Reply or call 08000930705 for delivery tomorrow,0.99963415,1,0.175,hybrid_nw,44
+3909,ham,0,Sounds like a plan! Cardiff is still here and still cold! I'm sitting on the radiator!,4.0260582e-07,0,0.175,hybrid_nw,44
+3911,ham,0,She.s good. She was wondering if you wont say hi but she.s smiling now. So how are you coping with the long distance,1.006865e-06,0,0.175,hybrid_nw,44
+3923,ham,0,"Oh really? perform, write a paper, go to a movie AND be home by midnight, huh?",5.441284e-07,0,0.175,hybrid_nw,44
+3930,ham,0,Yes. Nigh you cant aha.,4.5697413e-07,0,0.175,hybrid_nw,44
+3947,ham,0,How u doin baby girl ?? hope u are okay every time I call ure phone is off! I miss u get in touch,6.727822e-07,0,0.175,hybrid_nw,44
+3949,ham,0,I like to think there's always the possibility of being in a pub later.,4.265614e-07,0,0.175,hybrid_nw,44
+3956,ham,0,I knew it... U slept v late yest? Wake up so late...,4.295944e-09,0,0.175,hybrid_nw,44
+3964,ham,0,If you ask her or she say any please message.,3.5791545e-06,0,0.175,hybrid_nw,44
+3967,ham,0,I was just callin to say hi. Take care bruv!,8.964573e-07,0,0.175,hybrid_nw,44
+3973,ham,0,WOT U UP 2 J?,1.710415e-05,0,0.175,hybrid_nw,44
+3984,ham,0,Nationwide auto centre (or something like that) on Newport road. I liked them there,1.6600496e-06,0,0.175,hybrid_nw,44
+3991,spam,1,(Bank of Granite issues Strong-Buy) EXPLOSIVE PICK FOR OUR MEMBERS *****UP OVER 300% *********** Nasdaq Symbol CDGT That is a $5.00 per..,0.9998647,1,0.175,hybrid_nw,44
+4019,ham,0,GRAN ONLYFOUND OUT AFEW DAYS AGO.CUSOON HONI,0.0010836822,0,0.175,hybrid_nw,44
+4027,ham,0,Oh ok.. Wat's ur email?,1.13650906e-07,0,0.175,hybrid_nw,44
+4035,ham,0,Wot u up 2? Thout u were gonna call me!! Txt bak luv K,1.4594181e-06,0,0.175,hybrid_nw,44
+4036,spam,1,YOU ARE CHOSEN TO RECEIVE A £350 AWARD! Pls call claim number 09066364311 to collect your award which you are selected to receive as a valued mobile customer.,0.99997485,1,0.175,hybrid_nw,44
+4047,spam,1,Win a £1000 cash prize or a prize worth £5000,0.99997365,1,0.175,hybrid_nw,44
+4051,ham,0,Ok ok take care. I can understand.,8.754655e-07,0,0.175,hybrid_nw,44
+4064,ham,0,How are you. Its been ages. How's abj,7.8450654e-08,0,0.175,hybrid_nw,44
+4065,ham,0,Prof: you have passed in all the papers in this sem congrats . . . . Student: Enna kalaachutaarama..!! Prof:???? Gud mrng!,0.0004761495,0,0.175,hybrid_nw,44
+4068,spam,1,"You are being contacted by our Dating Service by someone you know! To find out who it is, call from your mobile or landline 09064017305 PoBox75LDNS7",0.9999341,1,0.175,hybrid_nw,44
+4072,ham,0,I've reached home n i bathe liao... U can call me now...,1.1144042e-08,0,0.175,hybrid_nw,44
+4075,ham,0,A lot of this sickness thing going round. Take it easy. Hope u feel better soon. Lol,8.050412e-07,0,0.175,hybrid_nw,44
+4092,ham,0,"Hey doc pls I want to get nice t shirt for my hubby nice fiting ones my budget is &lt;#&gt; k help pls I will load d card abi hw,keep me posted luv. 2 mj",1.2278571e-08,0,0.175,hybrid_nw,44
+4094,ham,0,"Life is nothing wen v get everything. But ""life is everything wen v miss something "". Real value of people wil be realized only in their absence.... gud mrng",1.3934033e-06,0,0.175,hybrid_nw,44
+4105,ham,0,Do u hav any frnd by name ashwini in ur college?,3.2753903e-06,0,0.175,hybrid_nw,44
+4106,ham,0,Jus finish my lunch on my way home lor... I tot u dun wan 2 stay in sch today...,4.330744e-09,0,0.175,hybrid_nw,44
+4111,ham,0,"Yo, you gonna still be in stock tomorrow/today? I'm trying to get a dubsack",1.4172456e-05,0,0.175,hybrid_nw,44
+4127,spam,1,"SPJanuary Male Sale! Hot Gay chat now cheaper, call 08709222922. National rate from 1.5p/min cheap to 7.8p/min peak! To stop texts call 08712460324 (10p/min)",0.99999416,1,0.175,hybrid_nw,44
+4134,spam,1,FreeMsg Today's the day if you are ready! I'm horny & live in your town. I love sex fun & games! Netcollex Ltd 08700621170150p per msg reply Stop to end,0.99964786,1,0.175,hybrid_nw,44
+4147,ham,0,I cant wait for cornwall. Hope tonight isnt too bad as well but its rock night shite. Anyway im going for a kip now have a good night. Speak to you soon.,4.632113e-05,0,0.175,hybrid_nw,44
+4148,ham,0,Pls help me tell sura that i'm expecting a battery from hont. And that if should pls send me a message about how to download movies. Thanks,2.0746359e-06,0,0.175,hybrid_nw,44
+4153,ham,0,What's nannys address?,3.453798e-06,0,0.175,hybrid_nw,44
+4156,spam,1,Want a new Video Phone? 750 anytime any network mins? Half price line rental free text for 3 months? Reply or call 08000930705 for free delivery,0.9999776,1,0.175,hybrid_nw,44
+4157,ham,0,"Yo, call me when you get the chance, a friend of mine wanted me to ask you about a big order",4.857798e-07,0,0.175,hybrid_nw,44
+4158,ham,0,This single single answers are we fighting? Plus i said am broke and you didnt reply,2.1644988e-05,0,0.175,hybrid_nw,44
+4166,spam,1,"Dear Voucher Holder, To claim this weeks offer, at your PC please go to http://www.wtlp.co.uk/text. Ts&Cs apply.",0.99983203,1,0.175,hybrid_nw,44
+4197,ham,0,"Sorry, it's a lot of friend-of-a-friend stuff, I'm just now about to talk to the actual guy who wants to buy",0.027636876,0,0.175,hybrid_nw,44
+4214,ham,0,I attended but nothing is there.,5.265351e-08,0,0.175,hybrid_nw,44
+4218,ham,0,Will be office around 4 pm. Now i am going hospital.,8.4200246e-07,0,0.175,hybrid_nw,44
+4221,ham,0,U free on sat rite? U wan 2 watch infernal affairs wif me n darren n mayb xy?,8.630676e-06,0,0.175,hybrid_nw,44
+4223,ham,0,Yo you around? A friend of mine's lookin to pick up later tonight,0.00028248187,0,0.175,hybrid_nw,44
+4224,ham,0,Stupid auto correct on my phone,1.8313633e-05,0,0.175,hybrid_nw,44
+4227,ham,0,"Ok thats cool. Its , just off either raglan rd or edward rd. Behind the cricket ground. Gimme ring when ur closeby see you tuesday.",4.8007364e-06,0,0.175,hybrid_nw,44
+4229,ham,0,Have you started in skye,1.3403745e-05,0,0.175,hybrid_nw,44
+4239,ham,0,Lol wtf random. Btw is that your lunch break,9.751495e-06,0,0.175,hybrid_nw,44
+4246,ham,0,Is toshiba portege m100 gd?,2.906733e-05,0,0.175,hybrid_nw,44
+4252,ham,0,Omg Joanna is freaking me out. She's looked thru all my friends to find photos of me. And then she's asking about stuff on my MySpace which I haven't even logged on in like a year. :/,1.4101865e-05,0,0.175,hybrid_nw,44
+4264,ham,0,"Den only weekdays got special price... Haiz... Cant eat liao... Cut nails oso muz wait until i finish drivin wat, lunch still muz eat wat...",1.9789631e-08,0,0.175,hybrid_nw,44
+4265,ham,0,She just broke down a list of reasons why nobody's in town and I can't tell if she's being sarcastic or just faggy,2.832194e-06,0,0.175,hybrid_nw,44
+4270,ham,0,Beauty sleep can help ur pimples too.,2.9818235e-05,0,0.175,hybrid_nw,44
+4271,ham,0,Great. Hope you are using your connections from mode men also cos you can never know why old friends can lead you to today,0.00043557616,0,0.175,hybrid_nw,44
+4287,ham,0,Congrats. That's great. I wanted to tell you not to tell me your score cos it might make me relax. But its motivating me so thanks for sharing,1.2304887e-06,0,0.175,hybrid_nw,44
+4292,ham,0,Call me when u're done...,1.3189337e-10,0,0.175,hybrid_nw,44
+4297,spam,1,Please CALL 08712402578 immediately as there is an urgent message waiting for you,0.99823916,1,0.175,hybrid_nw,44
+4298,spam,1,thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???,0.0023042723,0,0.175,hybrid_nw,44
+4310,ham,0,He dint tell anything. He is angry on me that why you told to abi.,1.1579844e-07,0,0.175,hybrid_nw,44
+4313,ham,0,I keep ten rs in my shelf:) buy two egg.,2.2945044e-07,0,0.175,hybrid_nw,44
+4315,ham,0,Is ur changes 2 da report big? Cos i've already made changes 2 da previous report.,0.00010409772,0,0.175,hybrid_nw,44
+4350,ham,0,Ü bot notes oredi... Cos i juz rem i got...,5.5283014e-08,0,0.175,hybrid_nw,44
+4360,ham,0,Ü only send me the contents page...,1.1439513e-09,0,0.175,hybrid_nw,44
+4364,ham,0,"Evry Emotion dsn't hav Words.Evry Wish dsn't hav Prayrs.. If u Smile,D World is wit u.Othrwise even d Drop of Tear dsn't lik 2 Stay wit u.So b happy.. Good morning, keep smiling:-)",6.085986e-06,0,0.175,hybrid_nw,44
+4369,ham,0,1 I don't have her number and 2 its gonna be a massive pain in the ass and i'd rather not get involved if that's possible,4.1805397e-06,0,0.175,hybrid_nw,44
+4385,ham,0,Thanks honey but still haven't heard anything I will leave it a bit longer so not 2 crowd him and will try later - great advice thanks hope cardiff is still there!,4.6405358e-07,0,0.175,hybrid_nw,44
+4386,spam,1,Do you want a New Nokia 3510i Colour Phone Delivered Tomorrow? With 200 FREE minutes to any mobile + 100 FREE text + FREE camcorder Reply or Call 8000930705,0.99995923,1,0.175,hybrid_nw,44
+4393,ham,0,what are your new years plans?,0.009451028,0,0.175,hybrid_nw,44
+4396,ham,0,"Only just got this message, not ignoring you. Yes, i was. Shopping that is",2.3521531e-08,0,0.175,hybrid_nw,44
+4398,ham,0,When did dad get back.,6.3981678e-09,0,0.175,hybrid_nw,44
+4416,ham,0,"Yeah I should be able to, I'll text you when I'm ready to meet up",3.2855105e-06,0,0.175,hybrid_nw,44
+4423,ham,0,MMM ... Fuck .... Merry Christmas to me,5.191474e-09,0,0.175,hybrid_nw,44
+4434,ham,0,Can u look 4 me in da lib i got stuff havent finish yet.,7.913381e-09,0,0.175,hybrid_nw,44
+4451,ham,0,"Awesome, be there in a minute",1.6688404e-07,0,0.175,hybrid_nw,44
+4459,ham,0,Die... I accidentally deleted e msg i suppose 2 put in e sim archive. Haiz... I so sad...,5.7697903e-08,0,0.175,hybrid_nw,44
+4462,ham,0,"Thanks again for your reply today. When is ur visa coming in. And r u still buying the gucci and bags. My sister things are not easy, uncle john also has his own bills so i really need to think about how to make my own money. Later sha.",0.0003992051,0,0.175,hybrid_nw,44
+4463,ham,0,"Sorry I flaked last night, shit's seriously goin down with my roommate, what you up to tonight?",5.505459e-06,0,0.175,hybrid_nw,44
+4472,ham,0,Wa... U so efficient... Gee... Thanx...,1.431425e-09,0,0.175,hybrid_nw,44
+4474,ham,0,S but not able to sleep.,2.492733e-07,0,0.175,hybrid_nw,44
+4482,ham,0,No..its ful of song lyrics..,4.0978585e-09,0,0.175,hybrid_nw,44
+4510,ham,0,Ü takin linear algebra today?,9.2000904e-05,0,0.175,hybrid_nw,44
+4515,ham,0,"Sure, whenever you show the fuck up &gt;:(",9.007198e-09,0,0.175,hybrid_nw,44
+4534,spam,1,Gr8 new service - live sex video chat on your mob - see the sexiest dirtiest girls live on ur phone - 4 details text horny to 89070 to cancel send STOP to 89070,0.9999887,1,0.175,hybrid_nw,44
+4535,ham,0,I have no money 4 steve mate! !,1.5088572e-05,0,0.175,hybrid_nw,44
+4568,ham,0,But you were together so you should be thinkin about him,2.6265636e-06,0,0.175,hybrid_nw,44
+4576,ham,0,Not directly behind... Abt 4 rows behind ü...,9.2072504e-08,0,0.175,hybrid_nw,44
+4588,ham,0,"I'll see if I can swing by in a bit, got some things to take care of here firsg",1.4783245e-07,0,0.175,hybrid_nw,44
+4594,ham,0,It's ok i wun b angry. Msg u aft i come home tonight.,1.8539101e-06,0,0.175,hybrid_nw,44
+4596,ham,0,Yo sorry was in the shower sup,1.842164e-07,0,0.175,hybrid_nw,44
+4603,ham,0,"Hey j! r u feeling any better, hopeSo hunny. i amnow feelin ill & ithink i may have tonsolitusaswell! damn iam layin in bedreal bored. lotsof luv me xxxx",1.1958903e-05,0,0.175,hybrid_nw,44
+4631,ham,0,Everybody had fun this evening. Miss you.,2.302688e-05,0,0.175,hybrid_nw,44
+4640,ham,0,Of course. I guess god's just got me on hold right now.,1.11419006e-07,0,0.175,hybrid_nw,44
+4647,spam,1,We tried to contact you re your reply to our offer of a Video Phone 750 anytime any network mins Half Price Line Rental Camcorder Reply or call 08000930705,0.9999808,1,0.175,hybrid_nw,44
+4648,ham,0,God created gap btwn ur fingers so dat sum1 vry special will fill those gaps by holding ur hands.. Now plz dont ask y he created so much gap between legs !!!,0.0059492867,0,0.175,hybrid_nw,44
+4663,ham,0,Ladies first and genus second k .,2.128859e-06,0,0.175,hybrid_nw,44
+4664,ham,0,No. Yes please. Been swimming?,6.6585715e-05,0,0.175,hybrid_nw,44
+4674,ham,0,I forgot 2 ask ü all smth.. There's a card on da present lei... How? Ü all want 2 write smth or sign on it?,1.1804892e-07,0,0.175,hybrid_nw,44
+4678,ham,0,Wewa is 130. Iriver 255. All 128 mb.,5.646485e-06,0,0.175,hybrid_nw,44
+4708,ham,0,Wif my family booking tour package.,3.872819e-08,0,0.175,hybrid_nw,44
+4709,ham,0,"Did you say bold, then torch later. Or one torch and 2bold?",4.6184874e-07,0,0.175,hybrid_nw,44
+4711,ham,0,Ya i knw u vl giv..its ok thanks kano..anyway enjoy wit ur family wit 1st salary..:-);-),3.4211748e-08,0,0.175,hybrid_nw,44
+4716,ham,0,S:)8 min to go for lunch:),0.00035220565,0,0.175,hybrid_nw,44
+4718,ham,0,"K will do, addie &amp; I are doing some art so I'll be here when you get home",1.2409264e-08,0,0.175,hybrid_nw,44
+4720,ham,0,"Aiyo... Her lesson so early... I'm still sleepin, haha... Okie, u go home liao den confirm w me lor...",5.759452e-09,0,0.175,hybrid_nw,44
+4723,ham,0,"I'm home, my love ... If your still awake ... *loving kiss*",1.2883625e-08,0,0.175,hybrid_nw,44
+4724,ham,0,HELLO PEACH! MY CAKE TASTS LUSH!,4.808218e-07,0,0.175,hybrid_nw,44
+4725,spam,1,"FREE GAME. Get Rayman Golf 4 FREE from the O2 Games Arcade. 1st get UR games settings. Reply POST, then save & activ8. Press 0 key for Arcade. Termsapply",0.98052704,1,0.175,hybrid_nw,44
+4739,ham,0,I bought the test yesterday. Its something that lets you know the exact day u ovulate.when will get 2u in about 2 to 3wks. But pls pls dont fret. I know u r worried. Pls relax. Also is there anything in ur past history u need to tell me?,1.1435416e-06,0,0.175,hybrid_nw,44
+4740,ham,0,We have pizza if u want,1.2646917e-06,0,0.175,hybrid_nw,44
+4745,ham,0,Thinking of u ;) x,1.3586864e-08,0,0.175,hybrid_nw,44
+4763,ham,0,Me too! Have a lovely night xxx,5.8129526e-06,0,0.175,hybrid_nw,44
+4767,ham,0,Whens your radio show?,0.0013178186,0,0.175,hybrid_nw,44
+4772,ham,0,Hi..i got the money da:),1.3488357e-08,0,0.175,hybrid_nw,44
+4778,ham,0,Sorry completely forgot * will pop em round this week if your still here?,6.1859537e-06,0,0.175,hybrid_nw,44
+4779,ham,0,U R THE MOST BEAUTIFUL GIRL IVE EVER SEEN. U R MY BABY COME AND C ME IN THE COMMON ROOM,2.3446152e-07,0,0.175,hybrid_nw,44
+4780,ham,0,O we cant see if we can join denis and mina? Or does denis want alone time,3.393839e-05,0,0.175,hybrid_nw,44
+4785,ham,0,Indeed and by the way it was either or - not both !,1.0210658e-05,0,0.175,hybrid_nw,44
+4798,spam,1,Santa calling! Would your little ones like a call from Santa Xmas Eve? Call 09077818151 to book you time. Calls1.50ppm last 3mins 30s T&C www.santacalling.com,0.9999895,1,0.175,hybrid_nw,44
+4809,ham,0,What's up my own oga. Left my phone at home and just saw ur messages. Hope you are good. Have a great weekend.,6.2811836e-08,0,0.175,hybrid_nw,44
+4819,ham,0,How's ur paper?,3.2243932e-07,0,0.175,hybrid_nw,44
+4843,ham,0,"Awesome, that gonna be soon or later tonight?",3.1444831e-06,0,0.175,hybrid_nw,44
+4847,ham,0,Pls help me tell Ashley that i cant find her number oh,1.4720331e-07,0,0.175,hybrid_nw,44
+4854,ham,0,I'm fine. Hope you are also,1.0682854e-06,0,0.175,hybrid_nw,44
+4861,ham,0,"Response is one of d powerful weapon 2 occupy a place in others 'HEART'... So, always give response 2 who cares 4 U""... Gud night..swt dreams..take care",0.00066985877,0,0.175,hybrid_nw,44
+4863,spam,1,**FREE MESSAGE**Thanks for using the Auction Subscription Service. 18 . 150p/MSGRCVD 2 Skip an Auction txt OUT. 2 Unsubscribe txt STOP CustomerCare 08718726270,0.9999757,1,0.175,hybrid_nw,44
+4883,ham,0,As usual u can call me ard 10 smth.,4.261731e-07,0,0.175,hybrid_nw,44
+4899,ham,0,Oh for fuck's sake she's in like tallahassee,0.00048338439,0,0.175,hybrid_nw,44
+4902,ham,0,Taka lor. Wat time u wan 2 come n look 4 us?,1.8083139e-06,0,0.175,hybrid_nw,44
+4903,spam,1,* FREE* POLYPHONIC RINGTONE Text SUPER to 87131 to get your FREE POLY TONE of the week now! 16 SN PoBox202 NR31 7ZS subscription 450pw,0.9999881,1,0.175,hybrid_nw,44
+4917,ham,0,"Just dropped em off, omw back now",5.4780077e-07,0,0.175,hybrid_nw,44
+4919,ham,0,Sitting in mu waiting for everyone to get out of my suite so I can take a shower,0.00046731246,0,0.175,hybrid_nw,44
+4933,ham,0,Match started.india &lt;#&gt; for 2,1.0959135e-09,0,0.175,hybrid_nw,44
+4949,spam,1,"Hi this is Amy, we will be sending you a free phone number in a couple of days, which will give you an access to all the adult parties...",3.782106e-05,0,0.175,hybrid_nw,44
+4950,ham,0,I am in bus on the way to calicut,2.0596738e-07,0,0.175,hybrid_nw,44
+4954,ham,0,I lost 4 pounds since my doc visit last week woot woot! Now I'm gonna celebrate by stuffing my face!,1.8843675e-05,0,0.175,hybrid_nw,44
+4958,ham,0,I'm vivek:)i got call from your number.,1.2292358e-05,0,0.175,hybrid_nw,44
+4961,ham,0,I want &lt;#&gt; rs da:)do you have it?,1.466262e-09,0,0.175,hybrid_nw,44
+4964,ham,0,I want to see your pretty pussy...,4.505579e-07,0,0.175,hybrid_nw,44
+4971,ham,0,We are supposed to meet to discuss abt our trip... Thought xuhui told you? In the afternoon. Thought we can go for lesson after that,1.3836614e-06,0,0.175,hybrid_nw,44
+4975,ham,0,Aiyo u so poor thing... Then u dun wan 2 eat? U bathe already?,4.949435e-08,0,0.175,hybrid_nw,44
+5003,ham,0,You still around? Looking to pick up later,2.5460565e-06,0,0.175,hybrid_nw,44
+5005,ham,0,There's someone here that has a year &lt;#&gt; toyota camry like mr olayiwola's own. Mileage is &lt;#&gt; k.its clean but i need to know how much will it sell for. If i can raise the dough for it how soon after landing will it sell. Holla back.,4.34413e-09,0,0.175,hybrid_nw,44
+5006,ham,0,Guess which pub im in? Im as happy as a pig in clover or whatever the saying is!,2.3754026e-06,0,0.175,hybrid_nw,44
+5014,ham,0,"Uncle G, just checking up on you. Do have a rewarding month",9.559599e-07,0,0.175,hybrid_nw,44
+5016,ham,0,I think the other two still need to get cash but we can def be ready by 9,4.635237e-07,0,0.175,hybrid_nw,44
+5020,ham,0,Great! How is the office today?,3.3483747e-07,0,0.175,hybrid_nw,44
+5025,ham,0,Where you. What happen,3.727019e-08,0,0.175,hybrid_nw,44
+5038,ham,0,(You didn't hear it from me),3.6156982e-06,0,0.175,hybrid_nw,44
+5040,ham,0,Pls clarify back if an open return ticket that i have can be preponed for me to go back to kerala.,2.409482e-05,0,0.175,hybrid_nw,44
+5051,ham,0,I will vote for wherever my heart guides me,9.764623e-07,0,0.175,hybrid_nw,44
+5054,ham,0,Lmao you know me so well...,3.384348e-09,0,0.175,hybrid_nw,44
+5057,ham,0,Goodnight da thangam I really miss u dear.,8.144036e-08,0,0.175,hybrid_nw,44
+5059,ham,0,"Geeeee ... Your internet is really bad today, eh ?",1.0722769e-05,0,0.175,hybrid_nw,44
+5062,ham,0,"Sorry, I'll call you later. I am in meeting sir.",1.5056536e-08,0,0.175,hybrid_nw,44
+5063,ham,0,Havent stuck at orchard in my dad's car. Going 4 dinner now. U leh? So r they free tonight?,0.00011477577,0,0.175,hybrid_nw,44
+5076,spam,1,"This is the 2nd attempt to contract U, you have won this weeks top prize of either £1000 cash or £200 prize. Just call 09066361921",0.99999285,1,0.175,hybrid_nw,44
+5084,ham,0,Hey happy birthday...,1.473158e-09,0,0.175,hybrid_nw,44
+5089,ham,0,What type of stuff do you sing?,2.171309e-06,0,0.175,hybrid_nw,44
+5094,ham,0,"Hi Shanil,Rakhesh here.thanks,i have exchanged the uncut diamond stuff.leaving back. Excellent service by Dino and Prem.",3.825419e-06,0,0.175,hybrid_nw,44
+5096,ham,0,But i'm really really broke oh. No amount is too small even &lt;#&gt;,5.678978e-10,0,0.175,hybrid_nw,44
+5098,spam,1,"TheMob>Hit the link to get a premium Pink Panther game, the new no. 1 from Sugababes, a crazy Zebra animation or a badass Hoody wallpaper-all 4 FREE!",0.22230405,1,0.175,hybrid_nw,44
+5130,ham,0,Any way where are you and what doing.,4.161781e-08,0,0.175,hybrid_nw,44
+5140,ham,0,Yeah I imagine he would be really gentle. Unlike the other docs who treat their patients like turkeys.,2.2559593e-06,0,0.175,hybrid_nw,44
+5142,ham,0,Now that you have started dont stop. Just pray for more good ideas and anything i see that can help you guys i.ll forward you a link.,1.3569236e-06,0,0.175,hybrid_nw,44
+5154,ham,0,"Like &lt;#&gt; , same question",5.430165e-10,0,0.175,hybrid_nw,44
+5161,ham,0,Lol no. I just need to cash in my nitros. Hurry come on before I crash out!,4.3937387e-08,0,0.175,hybrid_nw,44
+5167,ham,0,Oh did you charge camera,4.532736e-05,0,0.175,hybrid_nw,44
+5183,ham,0,"Fuuuuck I need to stop sleepin, sup",2.0674386e-05,0,0.175,hybrid_nw,44
+5192,ham,0,Oh oh... Den muz change plan liao... Go back have to yan jiu again...,5.9234722e-08,0,0.175,hybrid_nw,44
+5197,ham,0,I like cheap! But i‘m happy to splash out on the wine if it makes you feel better..,1.6397273e-07,0,0.175,hybrid_nw,44
+5198,ham,0,She.s fine. I have had difficulties with her phone. It works with mine. Can you pls send her another friend request.,3.819896e-06,0,0.175,hybrid_nw,44
+5207,ham,0,"Babe, I'm answering you, can't you see me ? Maybe you'd better reboot YM ... I got the photo ... It's great !",6.7631625e-09,0,0.175,hybrid_nw,44
+5208,ham,0,Hi.what you think about match?,6.2369445e-06,0,0.175,hybrid_nw,44
+5213,ham,0,3 pa but not selected.,9.631975e-07,0,0.175,hybrid_nw,44
+5238,ham,0,Yeah I can still give you a ride,8.508238e-08,0,0.175,hybrid_nw,44
+5248,ham,0,U come n search tat vid..not finishd..,1.2405004e-08,0,0.175,hybrid_nw,44
+5275,ham,0,Oh yeah clearly it's my fault,7.1791123e-07,0,0.175,hybrid_nw,44
+5302,ham,0,About &lt;#&gt; bucks. The banks fees are fixed. Better to call the bank and find out.,1.5224055e-08,0,0.175,hybrid_nw,44
+5326,ham,0,What makes you most happy?,1.7277018e-06,0,0.175,hybrid_nw,44
+5334,ham,0,"Garbage bags, eggs, jam, bread, hannaford wheat chex",0.00011970332,0,0.175,hybrid_nw,44
+5339,ham,0,You'd like that wouldn't you? Jerk!,3.2276623e-06,0,0.175,hybrid_nw,44
+5352,ham,0,Good morning princess! Have a great day!,5.5211984e-07,0,0.175,hybrid_nw,44
+5353,ham,0,Guai... Ü shd haf seen him when he's naughty... Ü so free today? Can go jogging...,3.6405234e-07,0,0.175,hybrid_nw,44
+5359,ham,0,This is ur face test ( 1 2 3 4 5 6 7 8 9 &lt;#&gt; ) select any number i will tell ur face astrology.... am waiting. quick reply...,4.0477094e-08,0,0.175,hybrid_nw,44
+5368,spam,1,IMPORTANT MESSAGE. This is a final contact attempt. You have important messages waiting out our customer claims dept. Expires 13/4/04. Call 08717507382 NOW!,0.999754,1,0.175,hybrid_nw,44
+5370,spam,1,dating:i have had two of these. Only started after i sent a text to talk sport radio last week. Any connection do you think or coincidence?,8.2476006e-05,0,0.175,hybrid_nw,44
+5372,ham,0,"Ok., is any problem to u frm him? Wats matter?",1.3725297e-06,0,0.175,hybrid_nw,44
+5378,spam,1,"Free entry to the gr8prizes wkly comp 4 a chance to win the latest Nokia 8800, PSP or £250 cash every wk.TXT GREAT to 80878 http//www.gr8prizes.com 08715705022",0.9999896,1,0.175,hybrid_nw,44
+5392,ham,0,Ooooooh I forgot to tell u I can get on yoville on my phone,7.0117915e-07,0,0.175,hybrid_nw,44
+5405,ham,0,So how many days since then?,8.054914e-08,0,0.175,hybrid_nw,44
+5407,ham,0,Yup he msg me: is tat yijue? Then i tot it's my group mate cos we meeting today mah... I'm askin if ü leaving earlier or wat mah cos mayb ü haf to walk v far...,3.7264897e-07,0,0.175,hybrid_nw,44
+5416,ham,0,My slave! I want you to take 2 or 3 pictures of yourself today in bright light on your cell phone! Bright light!,0.00087215897,0,0.175,hybrid_nw,44
+5421,ham,0,"Hi elaine, is today's meeting confirmed?",1.1189995e-06,0,0.175,hybrid_nw,44
+5441,ham,0,"By the way, make sure u get train to worc foregate street not shrub hill. Have fun night x",0.0012488586,0,0.175,hybrid_nw,44
+5446,ham,0,I am back. Good journey! Let me know if you need any of the receipts. Shall i tell you like the pendent?,1.3225481e-07,0,0.175,hybrid_nw,44
+5449,spam,1,"Latest News! Police station toilet stolen, cops have nothing to go on!",0.001627061,0,0.175,hybrid_nw,44
+5453,ham,0,Except theres a chick with huge boobs.,0.0008192566,0,0.175,hybrid_nw,44
+5456,spam,1,For the most sparkling shopping breaks from 45 per person; call 0121 2025050 or visit www.shortbreaks.org.uk,0.99994516,1,0.175,hybrid_nw,44
+5459,ham,0,If you hear a loud scream in about &lt;#&gt; minutes its cause my Gyno will be shoving things up me that don't belong :/,7.8637164e-08,0,0.175,hybrid_nw,44
+5462,spam,1,Txt: CALL to No: 86888 & claim your reward of 3 hours talk time to use from your phone now! Subscribe6GBP/mnth inc 3hrs 16 stop?txtStop www.gamb.tv,0.99999714,1,0.175,hybrid_nw,44
+5465,ham,0,Shall I bring us a bottle of wine to keep us amused? Only joking! I‘ll bring one anyway,2.5453573e-06,0,0.175,hybrid_nw,44
+5479,ham,0,Really do hope the work doesnt get stressful. Have a gr8 day.,1.8680569e-06,0,0.175,hybrid_nw,44
+5489,ham,0,Oh thanks a lot..i already bought 2 eggs ..,1.8224202e-07,0,0.175,hybrid_nw,44
+5496,ham,0,Yes... I trust u to buy new stuff ASAP so I can try it out,6.616742e-07,0,0.175,hybrid_nw,44
+5502,ham,0,Apo all other are mokka players only,2.6742254e-07,0,0.175,hybrid_nw,44
+5509,ham,0,Lol they were mad at first but then they woke up and gave in.,3.5525167e-07,0,0.175,hybrid_nw,44
+5519,ham,0,Can you pls send me that company name. In saibaba colany,1.9441697e-07,0,0.175,hybrid_nw,44
+5525,ham,0,I want to tell you how bad I feel that basically the only times I text you lately are when I need drugs,1.351297e-06,0,0.175,hybrid_nw,44
+5530,ham,0,I think that tantrum's finished so yeah I'll be by at some point,6.266345e-07,0,0.175,hybrid_nw,44
+5538,ham,0,I can't believe how attached I am to seeing you every day. I know you will do the best you can to get to me babe. I will go to teach my class at your midnight,5.145303e-07,0,0.175,hybrid_nw,44
+5542,ham,0,Armand says get your ass over to epsilon,0.0044047316,0,0.175,hybrid_nw,44
+5550,ham,0,"Cool, what time you think you can get here?",1.3394018e-07,0,0.175,hybrid_nw,44
+5555,ham,0,Yeh. Indians was nice. Tho it did kane me off a bit he he. We shud go out 4 a drink sometime soon. Mite hav 2 go 2 da works 4 a laugh soon. Love Pete x x,6.7746696e-06,0,0.175,hybrid_nw,44

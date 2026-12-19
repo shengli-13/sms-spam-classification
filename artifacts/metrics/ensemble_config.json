@@ -1,0 +1,21 @@
+{
+  "components": {
+    "svc": {
+      "path": "artifacts/checkpoints/best_baseline.joblib",
+      "calibration_coef": 4.544161937997306,
+      "calibration_intercept": -0.4447953701278489
+    },
+    "distilbert": {
+      "path": "artifacts/checkpoints/distilbert_seed42.pt",
+      "model_dir": "artifacts/hf_models/distilbert-base-uncased",
+      "max_length": 160
+    }
+  },
+  "fusion": {
+    "weight_svc": 0.65,
+    "weight_distilbert": 0.35,
+    "threshold": 0.4799999999999999,
+    "selection": "validation F1, then PR-AUC, then threshold closest to 0.5"
+  },
+  "tag": "ensemble"
+}

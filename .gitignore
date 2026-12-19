@@ -1,0 +1,17 @@
+# Local caches and temporary files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+.env
+
+# Large pretrained/checkpoint files (see README for the release / download instructions)
+artifacts/hf_models/
+artifacts/hf_cache/
+artifacts/checkpoints/distilbert_*.pt
+artifacts/tmp/
+*.part
+
+# Render / inspection workspaces
+.dsh-office-*/

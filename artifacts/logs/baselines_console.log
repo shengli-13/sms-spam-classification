@@ -1,0 +1,62 @@
+Evaluating 69 baseline candidates on validation data...
+  10/69 fitted
+  20/69 fitted
+  30/69 fitted
+  40/69 fitted
+  50/69 fitted
+  60/69 fitted
+  69/69 fitted
+{
+  "dummy": {
+    "val_f1": 0.0,
+    "test_f1": 0.0,
+    "test_accuracy": 0.876,
+    "test_precision": 0.0,
+    "test_recall": 0.0,
+    "threshold": 0.5,
+    "params": {
+      "strategy": "most_frequent"
+    },
+    "feature_kind": "none"
+  },
+  "naive_bayes": {
+    "val_f1": 0.963,
+    "test_f1": 0.9789,
+    "test_accuracy": 0.9948,
+    "test_precision": 0.9894,
+    "test_recall": 0.9688,
+    "threshold": 0.935,
+    "params": {
+      "alpha": 0.1,
+      "fit_prior": true
+    },
+    "feature_kind": "word+char"
+  },
+  "logistic_regression": {
+    "val_f1": 0.9634,
+    "test_f1": 0.9895,
+    "test_accuracy": 0.9974,
+    "test_precision": 1.0,
+    "test_recall": 0.9792,
+    "threshold": 0.38,
+    "params": {
+      "C": 16.0,
+      "class_weight": "balanced"
+    },
+    "feature_kind": "char"
+  },
+  "linear_svm": {
+    "val_f1": 0.9684,
+    "test_f1": 0.9895,
+    "test_accuracy": 0.9974,
+    "test_precision": 1.0,
+    "test_recall": 0.9792,
+    "threshold": -0.0651,
+    "params": {
+      "C": 0.5,
+      "class_weight": "balanced"
+    },
+    "feature_kind": "char"
+  }
+}
+Global best baseline: linear_svm

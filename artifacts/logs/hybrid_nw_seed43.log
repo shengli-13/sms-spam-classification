@@ -1,0 +1,19 @@
+[2026-12-19T14:59:05] model=hybrid seed=43
+device=cuda params=1,055,619 class_weights=[1.0, 1.0]
+train=3609 val=774 test=774
+epoch=01 train_loss=0.2466 val_loss=0.1108 val_f1@0.5=0.8927 val_f1@tuned=0.9061 thr=0.065 val_auc=0.9780 lr=1.00e-03
+epoch=02 train_loss=0.0930 val_loss=0.0895 val_f1@0.5=0.9101 val_f1@tuned=0.9180 thr=0.305 val_auc=0.9834 lr=1.00e-03
+epoch=03 train_loss=0.0673 val_loss=0.0798 val_f1@0.5=0.9050 val_f1@tuned=0.9355 thr=0.150 val_auc=0.9898 lr=1.00e-03
+epoch=04 train_loss=0.0602 val_loss=0.0898 val_f1@0.5=0.8889 val_f1@tuned=0.9271 thr=0.115 val_auc=0.9867 lr=1.00e-03
+epoch=05 train_loss=0.0481 val_loss=0.0808 val_f1@0.5=0.9061 val_f1@tuned=0.9271 thr=0.075 val_auc=0.9903 lr=1.00e-03
+epoch=06 train_loss=0.0406 val_loss=0.0685 val_f1@0.5=0.9255 val_f1@tuned=0.9348 thr=0.680 val_auc=0.9916 lr=5.00e-04
+epoch=07 train_loss=0.0307 val_loss=0.0650 val_f1@0.5=0.9312 val_f1@tuned=0.9405 thr=0.620 val_auc=0.9928 lr=5.00e-04
+epoch=08 train_loss=0.0239 val_loss=0.0750 val_f1@0.5=0.9355 val_f1@tuned=0.9355 thr=0.500 val_auc=0.9922 lr=5.00e-04
+epoch=09 train_loss=0.0176 val_loss=0.0742 val_f1@0.5=0.9375 val_f1@tuned=0.9462 thr=0.875 val_auc=0.9931 lr=5.00e-04
+epoch=10 train_loss=0.0123 val_loss=0.0751 val_f1@0.5=0.9271 val_f1@tuned=0.9355 thr=0.830 val_auc=0.9936 lr=5.00e-04
+epoch=11 train_loss=0.0102 val_loss=0.0937 val_f1@0.5=0.9297 val_f1@tuned=0.9319 thr=0.135 val_auc=0.9913 lr=5.00e-04
+epoch=12 train_loss=0.0087 val_loss=0.0877 val_f1@0.5=0.9412 val_f1@tuned=0.9412 thr=0.500 val_auc=0.9925 lr=2.50e-04
+epoch=13 train_loss=0.0082 val_loss=0.0828 val_f1@0.5=0.9355 val_f1@tuned=0.9418 thr=0.365 val_auc=0.9930 lr=2.50e-04
+epoch=14 train_loss=0.0055 val_loss=0.0909 val_f1@0.5=0.9297 val_f1@tuned=0.9348 thr=0.590 val_auc=0.9924 lr=2.50e-04
+epoch=15 train_loss=0.0063 val_loss=0.0948 val_f1@0.5=0.9297 val_f1@tuned=0.9297 thr=0.500 val_auc=0.9925 lr=1.25e-04
+Early stopping at epoch 15; best epoch 9

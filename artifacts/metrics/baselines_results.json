@@ -1,0 +1,2297 @@
+{
+  "protocol": {
+    "train_rows": 3609,
+    "val_rows": 774,
+    "test_rows": 774,
+    "selection_metric": "validation F1 with threshold tuned on validation",
+    "seed": 42,
+    "features": "TF-IDF word (1,2)-grams or char_wb (3,5)-grams; min_df=2; sublinear_tf=True"
+  },
+  "global_best_family": "linear_svm",
+  "global_best": {
+    "family": "linear_svm",
+    "name": "LinearSVC",
+    "feature_kind": "char",
+    "params": {
+      "C": 0.5,
+      "class_weight": "balanced"
+    },
+    "score_type": "decision_function",
+    "val_metrics": {
+      "threshold": -0.06513250946879201,
+      "accuracy": 0.9922480620155039,
+      "precision": 0.989247311827957,
+      "recall": 0.9484536082474226,
+      "f1": 0.968421052631579,
+      "specificity": 0.9985228951255539,
+      "balanced_accuracy": 0.9734882516864882,
+      "roc_auc": 0.9971219296776257,
+      "pr_auc": 0.9867284941030035,
+      "tn": 676,
+      "fp": 1,
+      "fn": 5,
+      "tp": 92,
+      "n": 774,
+      "n_positive": 97
+    },
+    "fit_seconds": 0.559,
+    "threshold": -0.06513250946879201,
+    "test_metrics": {
+      "threshold": -0.06513250946879201,
+      "accuracy": 0.9974160206718347,
+      "precision": 1.0,
+      "recall": 0.9791666666666666,
+      "f1": 0.9894736842105263,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.9895833333333333,
+      "roc_auc": 0.9999846361848574,
+      "pr_auc": 0.9998926116838486,
+      "tn": 678,
+      "fp": 0,
+      "fn": 2,
+      "tp": 94,
+      "n": 774,
+      "n_positive": 96
+    },
+    "bootstrap_ci": {
+      "f1_bootstrap_mean": 0.9894149166856485,
+      "f1_ci_low": 0.972371853898097,
+      "f1_ci_high": 1.0,
+      "n_boot": 2000
+    },
+    "inference_seconds": 4.7614
+  },
+  "best_by_family": {
+    "dummy": {
+      "family": "dummy",
+      "name": "Majority class (ham)",
+      "feature_kind": "none",
+      "params": {
+        "strategy": "most_frequent"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.8746770025839793,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.5,
+        "roc_auc": 0.5,
+        "pr_auc": 0.12532299741602068,
+        "tn": 677,
+        "fp": 0,
+        "fn": 97,
+        "tp": 0,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.018,
+      "threshold": 0.5,
+      "test_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.875968992248062,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.5,
+        "roc_auc": 0.5,
+        "pr_auc": 0.12403100775193798,
+        "tn": 678,
+        "fp": 0,
+        "fn": 96,
+        "tp": 0,
+        "n": 774,
+        "n_positive": 96
+      },
+      "bootstrap_ci": {
+        "f1_bootstrap_mean": 0.0,
+        "f1_ci_low": 0.0,
+        "f1_ci_high": 0.0,
+        "n_boot": 2000
+      },
+      "inference_seconds": 4.6281
+    },
+    "naive_bayes": {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 0.1,
+        "fit_prior": true
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.9349999999999999,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9891304347826086,
+        "recall": 0.9381443298969072,
+        "f1": 0.9629629629629629,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9683336125112305,
+        "roc_auc": 0.9938783901079657,
+        "pr_auc": 0.9772285773028387,
+        "tn": 676,
+        "fp": 1,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.75,
+      "threshold": 0.9349999999999999,
+      "test_metrics": {
+        "threshold": 0.9349999999999999,
+        "accuracy": 0.9948320413436692,
+        "precision": 0.9893617021276596,
+        "recall": 0.96875,
+        "f1": 0.9789473684210527,
+        "specificity": 0.9985250737463127,
+        "balanced_accuracy": 0.9836375368731564,
+        "roc_auc": 0.99546767453294,
+        "pr_auc": 0.9868663379335844,
+        "tn": 677,
+        "fp": 1,
+        "fn": 3,
+        "tp": 93,
+        "n": 774,
+        "n_positive": 96
+      },
+      "bootstrap_ci": {
+        "f1_bootstrap_mean": 0.9789008312708217,
+        "f1_ci_low": 0.9550561797752809,
+        "f1_ci_high": 0.9953917050691244,
+        "n_boot": 2000
+      },
+      "inference_seconds": 4.758
+    },
+    "logistic_regression": {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 16.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.37999999999999995,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9787234042553191,
+        "recall": 0.9484536082474226,
+        "f1": 0.9633507853403142,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9727496992492652,
+        "roc_auc": 0.9973046643012684,
+        "pr_auc": 0.9868872173659891,
+        "tn": 675,
+        "fp": 2,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.606,
+      "threshold": 0.37999999999999995,
+      "test_metrics": {
+        "threshold": 0.37999999999999995,
+        "accuracy": 0.9974160206718347,
+        "precision": 1.0,
+        "recall": 0.9791666666666666,
+        "f1": 0.9894736842105263,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9895833333333333,
+        "roc_auc": 0.9999539085545722,
+        "pr_auc": 0.9996843434343432,
+        "tn": 678,
+        "fp": 0,
+        "fn": 2,
+        "tp": 94,
+        "n": 774,
+        "n_positive": 96
+      },
+      "bootstrap_ci": {
+        "f1_bootstrap_mean": 0.9894149166856485,
+        "f1_ci_low": 0.972371853898097,
+        "f1_ci_high": 1.0,
+        "n_boot": 2000
+      },
+      "inference_seconds": 4.6878
+    },
+    "linear_svm": {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 0.5,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.06513250946879201,
+        "accuracy": 0.9922480620155039,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "f1": 0.968421052631579,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9734882516864882,
+        "roc_auc": 0.9971219296776257,
+        "pr_auc": 0.9867284941030035,
+        "tn": 676,
+        "fp": 1,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.559,
+      "threshold": -0.06513250946879201,
+      "test_metrics": {
+        "threshold": -0.06513250946879201,
+        "accuracy": 0.9974160206718347,
+        "precision": 1.0,
+        "recall": 0.9791666666666666,
+        "f1": 0.9894736842105263,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9895833333333333,
+        "roc_auc": 0.9999846361848574,
+        "pr_auc": 0.9998926116838486,
+        "tn": 678,
+        "fp": 0,
+        "fn": 2,
+        "tp": 94,
+        "n": 774,
+        "n_positive": 96
+      },
+      "bootstrap_ci": {
+        "f1_bootstrap_mean": 0.9894149166856485,
+        "f1_ci_low": 0.972371853898097,
+        "f1_ci_high": 1.0,
+        "n_boot": 2000
+      },
+      "inference_seconds": 4.7614
+    }
+  },
+  "best_by_feature_kind": {
+    "word": {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 0.5,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.03864086760242702,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9959341546239473,
+        "pr_auc": 0.9816440461865319,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.237
+    },
+    "char": {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 0.5,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.06513250946879201,
+        "accuracy": 0.9922480620155039,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "f1": 0.968421052631579,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9734882516864882,
+        "roc_auc": 0.9971219296776257,
+        "pr_auc": 0.9867284941030035,
+        "tn": 676,
+        "fp": 1,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.559
+    },
+    "word+char": {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 0.1,
+        "fit_prior": true
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.9349999999999999,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9891304347826086,
+        "recall": 0.9381443298969072,
+        "f1": 0.9629629629629629,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9683336125112305,
+        "roc_auc": 0.9938783901079657,
+        "pr_auc": 0.9772285773028387,
+        "tn": 676,
+        "fp": 1,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.75
+    }
+  },
+  "all_candidates": [
+    {
+      "family": "dummy",
+      "name": "Majority class (ham)",
+      "feature_kind": "none",
+      "params": {
+        "strategy": "most_frequent"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.8746770025839793,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.5,
+        "roc_auc": 0.5,
+        "pr_auc": 0.12532299741602068,
+        "tn": 677,
+        "fp": 0,
+        "fn": 97,
+        "tp": 0,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.018
+    },
+    {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 0.05,
+        "fit_prior": true
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.59,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.978494623655914,
+        "recall": 0.9381443298969072,
+        "f1": 0.9578947368421052,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9675950600740075,
+        "roc_auc": 0.9939545295344836,
+        "pr_auc": 0.9773755301223431,
+        "tn": 675,
+        "fp": 2,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.495
+    },
+    {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 0.05,
+        "fit_prior": false
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.9099999999999999,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.978494623655914,
+        "recall": 0.9381443298969072,
+        "f1": 0.9578947368421052,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9675950600740075,
+        "roc_auc": 0.9939545295344836,
+        "pr_auc": 0.9773755301223431,
+        "tn": 675,
+        "fp": 2,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.711
+    },
+    {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 0.1,
+        "fit_prior": true
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.9349999999999999,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9891304347826086,
+        "recall": 0.9381443298969072,
+        "f1": 0.9629629629629629,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9683336125112305,
+        "roc_auc": 0.9938783901079657,
+        "pr_auc": 0.9772285773028387,
+        "tn": 676,
+        "fp": 1,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.75
+    },
+    {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 0.1,
+        "fit_prior": false
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.8949999999999999,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.978494623655914,
+        "recall": 0.9381443298969072,
+        "f1": 0.9578947368421052,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9675950600740075,
+        "roc_auc": 0.9938783901079657,
+        "pr_auc": 0.9772285773028386,
+        "tn": 675,
+        "fp": 2,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.778
+    },
+    {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 0.3,
+        "fit_prior": true
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.59,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9891304347826086,
+        "recall": 0.9381443298969072,
+        "f1": 0.9629629629629629,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9683336125112305,
+        "roc_auc": 0.9916398909683413,
+        "pr_auc": 0.9734455456645035,
+        "tn": 676,
+        "fp": 1,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.781
+    },
+    {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 0.3,
+        "fit_prior": false
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.9149999999999999,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9891304347826086,
+        "recall": 0.9381443298969072,
+        "f1": 0.9629629629629629,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9683336125112305,
+        "roc_auc": 0.9916398909683413,
+        "pr_auc": 0.9734455456645035,
+        "tn": 676,
+        "fp": 1,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.77
+    },
+    {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 1.0,
+        "fit_prior": true
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.09,
+        "accuracy": 0.9857881136950905,
+        "precision": 0.967391304347826,
+        "recall": 0.9175257731958762,
+        "f1": 0.9417989417989417,
+        "specificity": 0.9955686853766618,
+        "balanced_accuracy": 0.956547229286269,
+        "roc_auc": 0.9839802646606466,
+        "pr_auc": 0.9635357538913981,
+        "tn": 674,
+        "fp": 3,
+        "fn": 8,
+        "tp": 89,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.773
+    },
+    {
+      "family": "naive_bayes",
+      "name": "MultinomialNB",
+      "feature_kind": "word+char",
+      "params": {
+        "alpha": 1.0,
+        "fit_prior": false
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.41999999999999993,
+        "accuracy": 0.9857881136950905,
+        "precision": 0.967391304347826,
+        "recall": 0.9175257731958762,
+        "f1": 0.9417989417989417,
+        "specificity": 0.9955686853766618,
+        "balanced_accuracy": 0.956547229286269,
+        "roc_auc": 0.9839802646606466,
+        "pr_auc": 0.9635357538913981,
+        "tn": 674,
+        "fp": 3,
+        "fn": 8,
+        "tp": 89,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.776
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.235,
+        "accuracy": 0.9870801033591732,
+        "precision": 0.978021978021978,
+        "recall": 0.9175257731958762,
+        "f1": 0.9468085106382979,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9572857817234921,
+        "roc_auc": 0.9947463795702691,
+        "pr_auc": 0.9781679675001463,
+        "tn": 675,
+        "fp": 2,
+        "fn": 8,
+        "tp": 89,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.273
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.5299999999999999,
+        "accuracy": 0.9883720930232558,
+        "precision": 0.9782608695652174,
+        "recall": 0.9278350515463918,
+        "f1": 0.9523809523809523,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9624404208987498,
+        "roc_auc": 0.9956143690325724,
+        "pr_auc": 0.9802742416498083,
+        "tn": 675,
+        "fp": 2,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.249
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 2.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.21999999999999997,
+        "accuracy": 0.9870801033591732,
+        "precision": 0.967741935483871,
+        "recall": 0.9278350515463918,
+        "f1": 0.9473684210526315,
+        "specificity": 0.9955686853766618,
+        "balanced_accuracy": 0.9617018684615268,
+        "roc_auc": 0.9954164065236261,
+        "pr_auc": 0.9798930087710853,
+        "tn": 674,
+        "fp": 3,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.238
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.585,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9957514200003046,
+        "pr_auc": 0.9806187955230024,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.255
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 4.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.31499999999999995,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9957209642296974,
+        "pr_auc": 0.9808244573045414,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.235
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 4.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.5549999999999999,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9958275594268224,
+        "pr_auc": 0.9807259473377249,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.256
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 8.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.36999999999999994,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9957209642296975,
+        "pr_auc": 0.9806258375619734,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.261
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 8.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.5599999999999999,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9956905084590904,
+        "pr_auc": 0.9802007108330191,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.246
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 16.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.39499999999999996,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9955839132619653,
+        "pr_auc": 0.9800218331708649,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.235
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word",
+      "params": {
+        "C": 16.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.565,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9954925459501439,
+        "pr_auc": 0.9797176706011961,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.262
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.295,
+        "accuracy": 0.9870801033591732,
+        "precision": 1.0,
+        "recall": 0.8969072164948454,
+        "f1": 0.9456521739130435,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9484536082474226,
+        "roc_auc": 0.9978071845162862,
+        "pr_auc": 0.986910044482168,
+        "tn": 677,
+        "fp": 0,
+        "fn": 10,
+        "tp": 87,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.569
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.44499999999999995,
+        "accuracy": 0.9870801033591732,
+        "precision": 0.9578947368421052,
+        "recall": 0.9381443298969072,
+        "f1": 0.9479166666666666,
+        "specificity": 0.9940915805022157,
+        "balanced_accuracy": 0.9661179551995615,
+        "roc_auc": 0.9978224124015899,
+        "pr_auc": 0.9874375872809111,
+        "tn": 673,
+        "fp": 4,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.565
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 2.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.25999999999999995,
+        "accuracy": 0.9870801033591732,
+        "precision": 0.9887640449438202,
+        "recall": 0.9072164948453608,
+        "f1": 0.946236559139785,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9528696949854574,
+        "roc_auc": 0.9978680960575006,
+        "pr_auc": 0.9876694106086175,
+        "tn": 676,
+        "fp": 1,
+        "fn": 9,
+        "tp": 88,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.564
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.43499999999999994,
+        "accuracy": 0.9883720930232558,
+        "precision": 0.9680851063829787,
+        "recall": 0.9381443298969072,
+        "f1": 0.9528795811518325,
+        "specificity": 0.9955686853766618,
+        "balanced_accuracy": 0.9668565076367845,
+        "roc_auc": 0.9977767287456791,
+        "pr_auc": 0.9878203606618595,
+        "tn": 674,
+        "fp": 3,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.571
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 4.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.19999999999999996,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.978494623655914,
+        "recall": 0.9381443298969072,
+        "f1": 0.9578947368421052,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9675950600740075,
+        "roc_auc": 0.9977310450897684,
+        "pr_auc": 0.9877277272227861,
+        "tn": 675,
+        "fp": 2,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.585
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 4.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.42499999999999993,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.978494623655914,
+        "recall": 0.9381443298969072,
+        "f1": 0.9578947368421052,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9675950600740075,
+        "roc_auc": 0.9976396777779469,
+        "pr_auc": 0.9875691195203722,
+        "tn": 675,
+        "fp": 2,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.622
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 8.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.195,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.978494623655914,
+        "recall": 0.9381443298969072,
+        "f1": 0.9578947368421052,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9675950600740075,
+        "roc_auc": 0.9976092220073398,
+        "pr_auc": 0.9875544711122388,
+        "tn": 675,
+        "fp": 2,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.558
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 8.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.3549999999999999,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.968421052631579,
+        "recall": 0.9484536082474226,
+        "f1": 0.9583333333333334,
+        "specificity": 0.9955686853766618,
+        "balanced_accuracy": 0.9720111468120423,
+        "roc_auc": 0.9974873989249113,
+        "pr_auc": 0.9872291467051315,
+        "tn": 674,
+        "fp": 3,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.6
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 16.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.15999999999999998,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.968421052631579,
+        "recall": 0.9484536082474226,
+        "f1": 0.9583333333333334,
+        "specificity": 0.9955686853766618,
+        "balanced_accuracy": 0.9720111468120423,
+        "roc_auc": 0.9974112594983935,
+        "pr_auc": 0.9870480988735666,
+        "tn": 674,
+        "fp": 3,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.587
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "char",
+      "params": {
+        "C": 16.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.37999999999999995,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9787234042553191,
+        "recall": 0.9484536082474226,
+        "f1": 0.9633507853403142,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9727496992492652,
+        "roc_auc": 0.9973046643012684,
+        "pr_auc": 0.9868872173659891,
+        "tn": 675,
+        "fp": 2,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.606
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.24999999999999994,
+        "accuracy": 0.9883720930232558,
+        "precision": 0.9888888888888889,
+        "recall": 0.9175257731958762,
+        "f1": 0.9518716577540107,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9580243341607151,
+        "roc_auc": 0.9978680960575005,
+        "pr_auc": 0.9879717069718876,
+        "tn": 676,
+        "fp": 1,
+        "fn": 8,
+        "tp": 89,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.848
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.5549999999999999,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9978680960575005,
+        "pr_auc": 0.9881952886971592,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.832
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 2.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.21999999999999997,
+        "accuracy": 0.9883720930232558,
+        "precision": 0.9680851063829787,
+        "recall": 0.9381443298969072,
+        "f1": 0.9528795811518325,
+        "specificity": 0.9955686853766618,
+        "balanced_accuracy": 0.9668565076367845,
+        "roc_auc": 0.9978985518281076,
+        "pr_auc": 0.988331511278865,
+        "tn": 674,
+        "fp": 3,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.875
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.58,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9977919566309826,
+        "pr_auc": 0.9878515436817122,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.86
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 4.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.3549999999999999,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9978071845162862,
+        "pr_auc": 0.9881098964984407,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.906
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 4.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.59,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9977615008603755,
+        "pr_auc": 0.9878348194474033,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.859
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 8.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.37499999999999994,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9977615008603755,
+        "pr_auc": 0.987887947026932,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.858
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 8.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.6,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9976549056632505,
+        "pr_auc": 0.9874272285234075,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.892
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 16.0,
+        "class_weight": null
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.37999999999999995,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9976092220073399,
+        "pr_auc": 0.9872800420692476,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.876
+    },
+    {
+      "family": "logistic_regression",
+      "name": "LogisticRegression",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 16.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "probability",
+      "val_metrics": {
+        "threshold": 0.6,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9976244498926434,
+        "pr_auc": 0.9873045492041544,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.877
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 0.25,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.2267024262845334,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9962691681006258,
+        "pr_auc": 0.9825070935167523,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.236
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 0.25,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.0,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.996086433476983,
+        "pr_auc": 0.981837928283656,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.244
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 0.5,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.03864086760242702,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9959341546239473,
+        "pr_auc": 0.9816440461865319,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.237
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 0.5,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.0,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9956752805737867,
+        "pr_auc": 0.9806657310499404,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.246
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.0,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9953098113265011,
+        "pr_auc": 0.9799328225642974,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.241
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.0,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9951118488175547,
+        "pr_auc": 0.9789023426782587,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.246
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 2.0,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.0,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9945179612907156,
+        "pr_auc": 0.9781463900101791,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.238
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.0,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.9945484170613227,
+        "pr_auc": 0.9778422941000392,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.248
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 4.0,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.006839604521454712,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9939088458785728,
+        "pr_auc": 0.9772446996333679,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.27
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word",
+      "params": {
+        "C": 4.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.0,
+        "accuracy": 0.9896640826873385,
+        "precision": 0.989010989010989,
+        "recall": 0.9278350515463918,
+        "f1": 0.9574468085106383,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9631789733359728,
+        "roc_auc": 0.99393930164918,
+        "pr_auc": 0.976726915773627,
+        "tn": 676,
+        "fp": 1,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.257
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 0.25,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.3123670398177334,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9891304347826086,
+        "recall": 0.9381443298969072,
+        "f1": 0.9629629629629629,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9683336125112305,
+        "roc_auc": 0.9977615008603755,
+        "pr_auc": 0.9890454379338575,
+        "tn": 676,
+        "fp": 1,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.585
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 0.25,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.14894615308522208,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9787234042553191,
+        "recall": 0.9484536082474226,
+        "f1": 0.9633507853403142,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9727496992492652,
+        "roc_auc": 0.9975026268102148,
+        "pr_auc": 0.9874415940913812,
+        "tn": 675,
+        "fp": 2,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.557
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 0.5,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.3485590974113244,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9787234042553191,
+        "recall": 0.9484536082474226,
+        "f1": 0.9633507853403142,
+        "specificity": 0.9970457902511078,
+        "balanced_accuracy": 0.9727496992492652,
+        "roc_auc": 0.9972742085306613,
+        "pr_auc": 0.9882105745483927,
+        "tn": 675,
+        "fp": 2,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.552
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 0.5,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.06513250946879201,
+        "accuracy": 0.9922480620155039,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "f1": 0.968421052631579,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9734882516864882,
+        "roc_auc": 0.9971219296776257,
+        "pr_auc": 0.9867284941030035,
+        "tn": 676,
+        "fp": 1,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.559
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.20905625215060786,
+        "accuracy": 0.9922480620155039,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "f1": 0.968421052631579,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9734882516864882,
+        "roc_auc": 0.9965889536920007,
+        "pr_auc": 0.9866378945047043,
+        "tn": 676,
+        "fp": 1,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.579
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.04393255298146892,
+        "accuracy": 0.9922480620155039,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "f1": 0.968421052631579,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9734882516864882,
+        "roc_auc": 0.996619409462608,
+        "pr_auc": 0.9855506599764071,
+        "tn": 676,
+        "fp": 1,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.602
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 2.0,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.10042935258039787,
+        "accuracy": 0.9922480620155039,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "f1": 0.968421052631579,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9734882516864882,
+        "roc_auc": 0.9960102940504653,
+        "pr_auc": 0.9855100115164582,
+        "tn": 676,
+        "fp": 1,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.578
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.05712020672302831,
+        "accuracy": 0.9922480620155039,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "f1": 0.968421052631579,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9734882516864882,
+        "roc_auc": 0.9962082565594116,
+        "pr_auc": 0.984595932607236,
+        "tn": 676,
+        "fp": 1,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.604
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 4.0,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.08694660920231456,
+        "accuracy": 0.9922480620155039,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "f1": 0.968421052631579,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9734882516864882,
+        "roc_auc": 0.9954773180648403,
+        "pr_auc": 0.9841432374132185,
+        "tn": 676,
+        "fp": 1,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.583
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "char",
+      "params": {
+        "C": 4.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.055365334051925785,
+        "accuracy": 0.9922480620155039,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "f1": 0.968421052631579,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9734882516864882,
+        "roc_auc": 0.9955839132619653,
+        "pr_auc": 0.9834827076266884,
+        "tn": 676,
+        "fp": 1,
+        "fn": 5,
+        "tp": 92,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.595
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 0.25,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.2220465851715545,
+        "accuracy": 0.9909560723514211,
+        "precision": 0.9891304347826086,
+        "recall": 0.9381443298969072,
+        "f1": 0.9629629629629629,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9683336125112305,
+        "roc_auc": 0.9979442354840183,
+        "pr_auc": 0.9896165031063234,
+        "tn": 676,
+        "fp": 1,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.763
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 0.25,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.05274299057455245,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9977158172044648,
+        "pr_auc": 0.988042217059249,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.806
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 0.5,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.04365816753974627,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9974721710396077,
+        "pr_auc": 0.9877804617368571,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.771
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 0.5,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.017633754954977432,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9972894364159649,
+        "pr_auc": 0.9864222682543533,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.79
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.03043346466567809,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.997213296989447,
+        "pr_auc": 0.986712032191864,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.802
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.0,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9970457902511078,
+        "pr_auc": 0.9857684837591687,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.828
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 2.0,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.03235639274993418,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9969391950539828,
+        "pr_auc": 0.9856061727653582,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.79
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": 0.0,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9968782835127686,
+        "pr_auc": 0.9852696564281067,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.862
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 4.0,
+        "class_weight": null
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.027379744381234472,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9967869162009472,
+        "pr_auc": 0.9851313495285883,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.813
+    },
+    {
+      "family": "linear_svm",
+      "name": "LinearSVC",
+      "feature_kind": "word+char",
+      "params": {
+        "C": 4.0,
+        "class_weight": "balanced"
+      },
+      "score_type": "decision_function",
+      "val_metrics": {
+        "threshold": -0.011170473817127657,
+        "accuracy": 0.9909560723514211,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "f1": 0.9625668449197861,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9639175257731959,
+        "roc_auc": 0.9967716883156436,
+        "pr_auc": 0.9849666236234728,
+        "tn": 677,
+        "fp": 0,
+        "fn": 7,
+        "tp": 90,
+        "n": 774,
+        "n_positive": 97
+      },
+      "fit_seconds": 0.886
+    }
+  ],
+  "test_predictions": "artifacts\\predictions\\baseline_linear_svm_test.csv"
+}

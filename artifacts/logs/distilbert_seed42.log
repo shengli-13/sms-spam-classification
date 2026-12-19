@@ -1,0 +1,7 @@
+[2026-12-19T15:08:40] model=distilbert seed=42 params=66,955,010 class_weights=[1.0, 1.0]
+device=cuda train=3609 val=774 test=774
+epoch=01 train_loss=0.2186 val_loss=0.0665 val_f1@0.5=0.9405 val_f1@tuned=0.9457 thr=0.530 val_auc=0.9951
+epoch=02 train_loss=0.0323 val_loss=0.0612 val_f1@0.5=0.9333 val_f1@tuned=0.9579 thr=0.810 val_auc=0.9908
+epoch=03 train_loss=0.0177 val_loss=0.0610 val_f1@0.5=0.9430 val_f1@tuned=0.9579 thr=0.830 val_auc=0.9917
+epoch=04 train_loss=0.0121 val_loss=0.0606 val_f1@0.5=0.9479 val_f1@tuned=0.9579 thr=0.835 val_auc=0.9923
+Early stopping at epoch 4; best epoch 2

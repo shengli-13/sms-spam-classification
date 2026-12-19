@@ -1,0 +1,2468 @@
+{
+  "project": "SMS Spam Classification - Deep Learning Practice",
+  "generated_at": "2026-12-19T15:46:58",
+  "dataset": {
+    "source": {
+      "name": "SMS Spam Collection v.1",
+      "url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+      "raw_file": "data/raw/SMSSpamCollection",
+      "raw_rows": 5572,
+      "readme_claimed_rows": 5574,
+      "note": "The UCI README states 5,574 messages; the downloaded corpus has 5,572 labelled rows. Reports use the actual row count from the local file.",
+      "downloaded": "2026-12-19",
+      "raw_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+      "zip_sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3",
+      "zip_sha256_expected": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3"
+    },
+    "raw_label_counts": {
+      "ham": 4825,
+      "spam": 747
+    },
+    "duplicates": {
+      "raw_unique_dedup_keys": 5157,
+      "removed": 415,
+      "conflicting_label_groups": 0,
+      "rule": "case-insensitive exact match after NFKC + whitespace collapse"
+    },
+    "deduplicated_rows": 5157,
+    "deduplicated_label_counts": {
+      "ham": 4515,
+      "spam": 642
+    },
+    "split": {
+      "strategy": "stratified 70/15/15, random_state=42, no exact duplicates across splits",
+      "counts": {
+        "train": {
+          "rows": 3609,
+          "ham": 3160,
+          "spam": 449,
+          "spam_ratio": 0.1244
+        },
+        "val": {
+          "rows": 774,
+          "ham": 677,
+          "spam": 97,
+          "spam_ratio": 0.1253
+        },
+        "test": {
+          "rows": 774,
+          "ham": 678,
+          "spam": 96,
+          "spam_ratio": 0.124
+        }
+      }
+    },
+    "tokenization": {
+      "rules": "NFKC -> lower -> URL/email placeholders -> word/punctuation tokens -> long digit runs to <num>; max_len=80",
+      "max_len": 80,
+      "min_freq": 2,
+      "vocab_size": 3103,
+      "all": {
+        "count": 5157,
+        "mean": 19.662,
+        "std": 14.434,
+        "min": 1,
+        "p50": 15.0,
+        "p90": 38.0,
+        "p95": 42.0,
+        "p99": 66.4399999999996,
+        "max": 222,
+        "coverage_at_max_len": 0.9948,
+        "truncated_count": 27
+      },
+      "spam": {
+        "count": 642,
+        "mean": 31.913,
+        "std": 8.739,
+        "min": 2,
+        "p50": 33.0,
+        "p90": 42.0,
+        "p95": 44.0,
+        "p99": 49.0,
+        "max": 56,
+        "coverage_at_max_len": 1.0,
+        "truncated_count": 0
+      },
+      "ham": {
+        "count": 4515,
+        "mean": 17.92,
+        "std": 14.238,
+        "min": 1,
+        "p50": 14.0,
+        "p90": 35.0,
+        "p95": 41.0,
+        "p99": 70.85999999999967,
+        "max": 222,
+        "coverage_at_max_len": 0.994,
+        "truncated_count": 27
+      }
+    },
+    "top_tokens": {
+      "spam": [
+        {
+          "token": ".",
+          "count": 1109
+        },
+        {
+          "token": "<num>",
+          "count": 872
+        },
+        {
+          "token": "to",
+          "count": 584
+        },
+        {
+          "token": "!",
+          "count": 444
+        },
+        {
+          "token": "a",
+          "count": 338
+        },
+        {
+          "token": ",",
+          "count": 321
+        },
+        {
+          "token": "call",
+          "count": 315
+        },
+        {
+          "token": "2",
+          "count": 301
+        },
+        {
+          "token": "/",
+          "count": 264
+        },
+        {
+          "token": "£",
+          "count": 263
+        },
+        {
+          "token": "you",
+          "count": 253
+        },
+        {
+          "token": "your",
+          "count": 237
+        },
+        {
+          "token": "-",
+          "count": 197
+        },
+        {
+          "token": "free",
+          "count": 192
+        },
+        {
+          "token": "for",
+          "count": 182
+        },
+        {
+          "token": "the",
+          "count": 181
+        },
+        {
+          "token": "1",
+          "count": 175
+        },
+        {
+          "token": "now",
+          "count": 166
+        },
+        {
+          "token": "or",
+          "count": 159
+        },
+        {
+          "token": "?",
+          "count": 158
+        }
+      ],
+      "ham": [
+        {
+          "token": ".",
+          "count": 8824
+        },
+        {
+          "token": "i",
+          "count": 2213
+        },
+        {
+          "token": "you",
+          "count": 1799
+        },
+        {
+          "token": "to",
+          "count": 1481
+        },
+        {
+          "token": ",",
+          "count": 1395
+        },
+        {
+          "token": "?",
+          "count": 1331
+        },
+        {
+          "token": "the",
+          "count": 1066
+        },
+        {
+          "token": "a",
+          "count": 978
+        },
+        {
+          "token": "u",
+          "count": 925
+        },
+        {
+          "token": "and",
+          "count": 826
+        },
+        {
+          "token": "!",
+          "count": 802
+        },
+        {
+          "token": "in",
+          "count": 763
+        },
+        {
+          "token": "me",
+          "count": 732
+        },
+        {
+          "token": "my",
+          "count": 680
+        },
+        {
+          "token": ";",
+          "count": 679
+        },
+        {
+          "token": "&",
+          "count": 658
+        },
+        {
+          "token": "is",
+          "count": 655
+        },
+        {
+          "token": "it",
+          "count": 572
+        },
+        {
+          "token": ":",
+          "count": 488
+        },
+        {
+          "token": "that",
+          "count": 488
+        }
+      ]
+    },
+    "labels": {
+      "0": "ham",
+      "1": "spam"
+    }
+  },
+  "protocol": {
+    "split": "stratified 70/15/15 after exact-duplicate removal",
+    "test_usage": "hyperparameters and thresholds selected on validation; test used for final evaluation",
+    "metrics": [
+      "accuracy",
+      "precision",
+      "recall",
+      "f1",
+      "specificity",
+      "roc_auc",
+      "pr_auc"
+    ],
+    "bootstrap": "2000 percentile bootstrap resamples, seed=seed of run"
+  },
+  "models": [
+    {
+      "name": "Majority class (ham)",
+      "short_name": "Majority class (ham)",
+      "family": "classical",
+      "seeds": [
+        42
+      ],
+      "params": null,
+      "feature_kind": "none",
+      "hyperparameters": {
+        "strategy": "most_frequent"
+      },
+      "threshold": 0.5,
+      "val_f1": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          0.0
+        ],
+        "n": 1
+      },
+      "test": {
+        "source": "real test run",
+        "n_runs": 1,
+        "accuracy": {
+          "mean": 0.875968992248062,
+          "std": 0.0,
+          "values": [
+            0.875968992248062
+          ],
+          "n": 1
+        },
+        "precision": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0
+          ],
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0
+          ],
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0
+          ],
+          "n": 1
+        },
+        "specificity": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0
+          ],
+          "n": 1
+        },
+        "roc_auc": {
+          "mean": 0.5,
+          "std": 0.0,
+          "values": [
+            0.5
+          ],
+          "n": 1
+        },
+        "pr_auc": {
+          "mean": 0.12403100775193798,
+          "std": 0.0,
+          "values": [
+            0.12403100775193798
+          ],
+          "n": 1
+        },
+        "tn": {
+          "mean": 678.0,
+          "std": 0.0,
+          "values": [
+            678.0
+          ],
+          "n": 1
+        },
+        "fp": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0
+          ],
+          "n": 1
+        },
+        "fn": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        },
+        "tp": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0
+          ],
+          "n": 1
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0
+          ],
+          "n": 1
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        }
+      },
+      "details": {
+        "family": "dummy",
+        "name": "Majority class (ham)",
+        "feature_kind": "none",
+        "params": {
+          "strategy": "most_frequent"
+        },
+        "score_type": "probability",
+        "val_metrics": {
+          "threshold": 0.5,
+          "accuracy": 0.8746770025839793,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5,
+          "roc_auc": 0.5,
+          "pr_auc": 0.12532299741602068,
+          "tn": 677,
+          "fp": 0,
+          "fn": 97,
+          "tp": 0,
+          "n": 774,
+          "n_positive": 97
+        },
+        "fit_seconds": 0.018,
+        "threshold": 0.5,
+        "test_metrics": {
+          "threshold": 0.5,
+          "accuracy": 0.875968992248062,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5,
+          "roc_auc": 0.5,
+          "pr_auc": 0.12403100775193798,
+          "tn": 678,
+          "fp": 0,
+          "fn": 96,
+          "tp": 0,
+          "n": 774,
+          "n_positive": 96
+        },
+        "bootstrap_ci": {
+          "f1_bootstrap_mean": 0.0,
+          "f1_ci_low": 0.0,
+          "f1_ci_high": 0.0,
+          "n_boot": 2000
+        },
+        "inference_seconds": 4.6281
+      }
+    },
+    {
+      "name": "MultinomialNB",
+      "short_name": "MultinomialNB",
+      "family": "classical",
+      "seeds": [
+        42
+      ],
+      "params": null,
+      "feature_kind": "word+char",
+      "hyperparameters": {
+        "alpha": 0.1,
+        "fit_prior": true
+      },
+      "threshold": 0.9349999999999999,
+      "val_f1": {
+        "mean": 0.9629629629629629,
+        "std": 0.0,
+        "values": [
+          0.9629629629629629
+        ],
+        "n": 1
+      },
+      "test": {
+        "source": "real test run",
+        "n_runs": 1,
+        "accuracy": {
+          "mean": 0.9948320413436692,
+          "std": 0.0,
+          "values": [
+            0.9948320413436692
+          ],
+          "n": 1
+        },
+        "precision": {
+          "mean": 0.9893617021276596,
+          "std": 0.0,
+          "values": [
+            0.9893617021276596
+          ],
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.96875,
+          "std": 0.0,
+          "values": [
+            0.96875
+          ],
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.9789473684210527,
+          "std": 0.0,
+          "values": [
+            0.9789473684210527
+          ],
+          "n": 1
+        },
+        "specificity": {
+          "mean": 0.9985250737463127,
+          "std": 0.0,
+          "values": [
+            0.9985250737463127
+          ],
+          "n": 1
+        },
+        "roc_auc": {
+          "mean": 0.99546767453294,
+          "std": 0.0,
+          "values": [
+            0.99546767453294
+          ],
+          "n": 1
+        },
+        "pr_auc": {
+          "mean": 0.9868663379335844,
+          "std": 0.0,
+          "values": [
+            0.9868663379335844
+          ],
+          "n": 1
+        },
+        "tn": {
+          "mean": 677.0,
+          "std": 0.0,
+          "values": [
+            677.0
+          ],
+          "n": 1
+        },
+        "fp": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0
+          ],
+          "n": 1
+        },
+        "fn": {
+          "mean": 3.0,
+          "std": 0.0,
+          "values": [
+            3.0
+          ],
+          "n": 1
+        },
+        "tp": {
+          "mean": 93.0,
+          "std": 0.0,
+          "values": [
+            93.0
+          ],
+          "n": 1
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0
+          ],
+          "n": 1
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        }
+      },
+      "details": {
+        "family": "naive_bayes",
+        "name": "MultinomialNB",
+        "feature_kind": "word+char",
+        "params": {
+          "alpha": 0.1,
+          "fit_prior": true
+        },
+        "score_type": "probability",
+        "val_metrics": {
+          "threshold": 0.9349999999999999,
+          "accuracy": 0.9909560723514211,
+          "precision": 0.9891304347826086,
+          "recall": 0.9381443298969072,
+          "f1": 0.9629629629629629,
+          "specificity": 0.9985228951255539,
+          "balanced_accuracy": 0.9683336125112305,
+          "roc_auc": 0.9938783901079657,
+          "pr_auc": 0.9772285773028387,
+          "tn": 676,
+          "fp": 1,
+          "fn": 6,
+          "tp": 91,
+          "n": 774,
+          "n_positive": 97
+        },
+        "fit_seconds": 0.75,
+        "threshold": 0.9349999999999999,
+        "test_metrics": {
+          "threshold": 0.9349999999999999,
+          "accuracy": 0.9948320413436692,
+          "precision": 0.9893617021276596,
+          "recall": 0.96875,
+          "f1": 0.9789473684210527,
+          "specificity": 0.9985250737463127,
+          "balanced_accuracy": 0.9836375368731564,
+          "roc_auc": 0.99546767453294,
+          "pr_auc": 0.9868663379335844,
+          "tn": 677,
+          "fp": 1,
+          "fn": 3,
+          "tp": 93,
+          "n": 774,
+          "n_positive": 96
+        },
+        "bootstrap_ci": {
+          "f1_bootstrap_mean": 0.9789008312708217,
+          "f1_ci_low": 0.9550561797752809,
+          "f1_ci_high": 0.9953917050691244,
+          "n_boot": 2000
+        },
+        "inference_seconds": 4.758
+      }
+    },
+    {
+      "name": "LogisticRegression (char)",
+      "short_name": "LogisticRegression (char)",
+      "family": "classical",
+      "seeds": [
+        42
+      ],
+      "params": null,
+      "feature_kind": "char",
+      "hyperparameters": {
+        "C": 16.0,
+        "class_weight": "balanced"
+      },
+      "threshold": 0.37999999999999995,
+      "val_f1": {
+        "mean": 0.9633507853403142,
+        "std": 0.0,
+        "values": [
+          0.9633507853403142
+        ],
+        "n": 1
+      },
+      "test": {
+        "source": "real test run",
+        "n_runs": 1,
+        "accuracy": {
+          "mean": 0.9974160206718347,
+          "std": 0.0,
+          "values": [
+            0.9974160206718347
+          ],
+          "n": 1
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0
+          ],
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.9791666666666666,
+          "std": 0.0,
+          "values": [
+            0.9791666666666666
+          ],
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.9894736842105263,
+          "std": 0.0,
+          "values": [
+            0.9894736842105263
+          ],
+          "n": 1
+        },
+        "specificity": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0
+          ],
+          "n": 1
+        },
+        "roc_auc": {
+          "mean": 0.9999539085545722,
+          "std": 0.0,
+          "values": [
+            0.9999539085545722
+          ],
+          "n": 1
+        },
+        "pr_auc": {
+          "mean": 0.9996843434343432,
+          "std": 0.0,
+          "values": [
+            0.9996843434343432
+          ],
+          "n": 1
+        },
+        "tn": {
+          "mean": 678.0,
+          "std": 0.0,
+          "values": [
+            678.0
+          ],
+          "n": 1
+        },
+        "fp": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0
+          ],
+          "n": 1
+        },
+        "fn": {
+          "mean": 2.0,
+          "std": 0.0,
+          "values": [
+            2.0
+          ],
+          "n": 1
+        },
+        "tp": {
+          "mean": 94.0,
+          "std": 0.0,
+          "values": [
+            94.0
+          ],
+          "n": 1
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0
+          ],
+          "n": 1
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        }
+      },
+      "details": {
+        "family": "logistic_regression",
+        "name": "LogisticRegression",
+        "feature_kind": "char",
+        "params": {
+          "C": 16.0,
+          "class_weight": "balanced"
+        },
+        "score_type": "probability",
+        "val_metrics": {
+          "threshold": 0.37999999999999995,
+          "accuracy": 0.9909560723514211,
+          "precision": 0.9787234042553191,
+          "recall": 0.9484536082474226,
+          "f1": 0.9633507853403142,
+          "specificity": 0.9970457902511078,
+          "balanced_accuracy": 0.9727496992492652,
+          "roc_auc": 0.9973046643012684,
+          "pr_auc": 0.9868872173659891,
+          "tn": 675,
+          "fp": 2,
+          "fn": 5,
+          "tp": 92,
+          "n": 774,
+          "n_positive": 97
+        },
+        "fit_seconds": 0.606,
+        "threshold": 0.37999999999999995,
+        "test_metrics": {
+          "threshold": 0.37999999999999995,
+          "accuracy": 0.9974160206718347,
+          "precision": 1.0,
+          "recall": 0.9791666666666666,
+          "f1": 0.9894736842105263,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.9895833333333333,
+          "roc_auc": 0.9999539085545722,
+          "pr_auc": 0.9996843434343432,
+          "tn": 678,
+          "fp": 0,
+          "fn": 2,
+          "tp": 94,
+          "n": 774,
+          "n_positive": 96
+        },
+        "bootstrap_ci": {
+          "f1_bootstrap_mean": 0.9894149166856485,
+          "f1_ci_low": 0.972371853898097,
+          "f1_ci_high": 1.0,
+          "n_boot": 2000
+        },
+        "inference_seconds": 4.6878
+      }
+    },
+    {
+      "name": "LinearSVC (char)",
+      "short_name": "LinearSVC (char)",
+      "family": "classical",
+      "seeds": [
+        42
+      ],
+      "params": null,
+      "feature_kind": "char",
+      "hyperparameters": {
+        "C": 0.5,
+        "class_weight": "balanced"
+      },
+      "threshold": -0.06513250946879201,
+      "val_f1": {
+        "mean": 0.968421052631579,
+        "std": 0.0,
+        "values": [
+          0.968421052631579
+        ],
+        "n": 1
+      },
+      "test": {
+        "source": "real test run",
+        "n_runs": 1,
+        "accuracy": {
+          "mean": 0.9974160206718347,
+          "std": 0.0,
+          "values": [
+            0.9974160206718347
+          ],
+          "n": 1
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0
+          ],
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.9791666666666666,
+          "std": 0.0,
+          "values": [
+            0.9791666666666666
+          ],
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.9894736842105263,
+          "std": 0.0,
+          "values": [
+            0.9894736842105263
+          ],
+          "n": 1
+        },
+        "specificity": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0
+          ],
+          "n": 1
+        },
+        "roc_auc": {
+          "mean": 0.9999846361848574,
+          "std": 0.0,
+          "values": [
+            0.9999846361848574
+          ],
+          "n": 1
+        },
+        "pr_auc": {
+          "mean": 0.9998926116838486,
+          "std": 0.0,
+          "values": [
+            0.9998926116838486
+          ],
+          "n": 1
+        },
+        "tn": {
+          "mean": 678.0,
+          "std": 0.0,
+          "values": [
+            678.0
+          ],
+          "n": 1
+        },
+        "fp": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0
+          ],
+          "n": 1
+        },
+        "fn": {
+          "mean": 2.0,
+          "std": 0.0,
+          "values": [
+            2.0
+          ],
+          "n": 1
+        },
+        "tp": {
+          "mean": 94.0,
+          "std": 0.0,
+          "values": [
+            94.0
+          ],
+          "n": 1
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0
+          ],
+          "n": 1
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        }
+      },
+      "details": {
+        "family": "linear_svm",
+        "name": "LinearSVC",
+        "feature_kind": "char",
+        "params": {
+          "C": 0.5,
+          "class_weight": "balanced"
+        },
+        "score_type": "decision_function",
+        "val_metrics": {
+          "threshold": -0.06513250946879201,
+          "accuracy": 0.9922480620155039,
+          "precision": 0.989247311827957,
+          "recall": 0.9484536082474226,
+          "f1": 0.968421052631579,
+          "specificity": 0.9985228951255539,
+          "balanced_accuracy": 0.9734882516864882,
+          "roc_auc": 0.9971219296776257,
+          "pr_auc": 0.9867284941030035,
+          "tn": 676,
+          "fp": 1,
+          "fn": 5,
+          "tp": 92,
+          "n": 774,
+          "n_positive": 97
+        },
+        "fit_seconds": 0.559,
+        "threshold": -0.06513250946879201,
+        "test_metrics": {
+          "threshold": -0.06513250946879201,
+          "accuracy": 0.9974160206718347,
+          "precision": 1.0,
+          "recall": 0.9791666666666666,
+          "f1": 0.9894736842105263,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.9895833333333333,
+          "roc_auc": 0.9999846361848574,
+          "pr_auc": 0.9998926116838486,
+          "tn": 678,
+          "fp": 0,
+          "fn": 2,
+          "tp": 94,
+          "n": 774,
+          "n_positive": 96
+        },
+        "bootstrap_ci": {
+          "f1_bootstrap_mean": 0.9894149166856485,
+          "f1_ci_low": 0.972371853898097,
+          "f1_ci_high": 1.0,
+          "n_boot": 2000
+        },
+        "inference_seconds": 4.7614
+      }
+    },
+    {
+      "name": "TextCNN",
+      "short_name": "TextCNN",
+      "family": "self_built_neural",
+      "seeds": [
+        42
+      ],
+      "params": 692994,
+      "threshold": [
+        0.5549999999999999
+      ],
+      "val_f1": {
+        "mean": 0.9411764705882353,
+        "std": 0.0,
+        "values": [
+          0.9411764705882353
+        ],
+        "n": 1
+      },
+      "test": {
+        "source": "real test runs",
+        "n_runs": 1,
+        "accuracy": {
+          "mean": 0.9935400516795866,
+          "std": 0.0,
+          "values": [
+            0.9935400516795866
+          ],
+          "n": 1
+        },
+        "precision": {
+          "mean": 0.9789473684210527,
+          "std": 0.0,
+          "values": [
+            0.9789473684210527
+          ],
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.96875,
+          "std": 0.0,
+          "values": [
+            0.96875
+          ],
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.9738219895287958,
+          "std": 0.0,
+          "values": [
+            0.9738219895287958
+          ],
+          "n": 1
+        },
+        "specificity": {
+          "mean": 0.9970501474926253,
+          "std": 0.0,
+          "values": [
+            0.9970501474926253
+          ],
+          "n": 1
+        },
+        "roc_auc": {
+          "mean": 0.9997234513274337,
+          "std": 0.0,
+          "values": [
+            0.9997234513274337
+          ],
+          "n": 1
+        },
+        "pr_auc": {
+          "mean": 0.9981349888028471,
+          "std": 0.0,
+          "values": [
+            0.9981349888028471
+          ],
+          "n": 1
+        },
+        "tn": {
+          "mean": 676.0,
+          "std": 0.0,
+          "values": [
+            676.0
+          ],
+          "n": 1
+        },
+        "fp": {
+          "mean": 2.0,
+          "std": 0.0,
+          "values": [
+            2.0
+          ],
+          "n": 1
+        },
+        "fn": {
+          "mean": 3.0,
+          "std": 0.0,
+          "values": [
+            3.0
+          ],
+          "n": 1
+        },
+        "tp": {
+          "mean": 93.0,
+          "std": 0.0,
+          "values": [
+            93.0
+          ],
+          "n": 1
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0
+          ],
+          "n": 1
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        }
+      },
+      "details": [
+        {
+          "seed": 42,
+          "threshold": 0.5549999999999999,
+          "params": 692994,
+          "val_f1": 0.9411764705882353,
+          "test": {
+            "threshold": 0.5549999999999999,
+            "accuracy": 0.9935400516795866,
+            "precision": 0.9789473684210527,
+            "recall": 0.96875,
+            "f1": 0.9738219895287958,
+            "specificity": 0.9970501474926253,
+            "balanced_accuracy": 0.9829000737463127,
+            "roc_auc": 0.9997234513274337,
+            "pr_auc": 0.9981349888028471,
+            "tn": 676,
+            "fp": 2,
+            "fn": 3,
+            "tp": 93,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\textcnn_seed42_metrics.json"
+        }
+      ]
+    },
+    {
+      "name": "BiGRU-Attention",
+      "short_name": "BiGRU-Attention",
+      "family": "self_built_neural",
+      "seeds": [
+        42
+      ],
+      "params": 661507,
+      "threshold": [
+        0.5
+      ],
+      "val_f1": {
+        "mean": 0.9518716577540107,
+        "std": 0.0,
+        "values": [
+          0.9518716577540107
+        ],
+        "n": 1
+      },
+      "test": {
+        "source": "real test runs",
+        "n_runs": 1,
+        "accuracy": {
+          "mean": 0.9844961240310077,
+          "std": 0.0,
+          "values": [
+            0.9844961240310077
+          ],
+          "n": 1
+        },
+        "precision": {
+          "mean": 0.9772727272727273,
+          "std": 0.0,
+          "values": [
+            0.9772727272727273
+          ],
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.8958333333333334,
+          "std": 0.0,
+          "values": [
+            0.8958333333333334
+          ],
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.9347826086956522,
+          "std": 0.0,
+          "values": [
+            0.9347826086956522
+          ],
+          "n": 1
+        },
+        "specificity": {
+          "mean": 0.9970501474926253,
+          "std": 0.0,
+          "values": [
+            0.9970501474926253
+          ],
+          "n": 1
+        },
+        "roc_auc": {
+          "mean": 0.9976493362831859,
+          "std": 0.0,
+          "values": [
+            0.9976493362831859
+          ],
+          "n": 1
+        },
+        "pr_auc": {
+          "mean": 0.98524245326707,
+          "std": 0.0,
+          "values": [
+            0.98524245326707
+          ],
+          "n": 1
+        },
+        "tn": {
+          "mean": 676.0,
+          "std": 0.0,
+          "values": [
+            676.0
+          ],
+          "n": 1
+        },
+        "fp": {
+          "mean": 2.0,
+          "std": 0.0,
+          "values": [
+            2.0
+          ],
+          "n": 1
+        },
+        "fn": {
+          "mean": 10.0,
+          "std": 0.0,
+          "values": [
+            10.0
+          ],
+          "n": 1
+        },
+        "tp": {
+          "mean": 86.0,
+          "std": 0.0,
+          "values": [
+            86.0
+          ],
+          "n": 1
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0
+          ],
+          "n": 1
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        }
+      },
+      "details": [
+        {
+          "seed": 42,
+          "threshold": 0.5,
+          "params": 661507,
+          "val_f1": 0.9518716577540107,
+          "test": {
+            "threshold": 0.5,
+            "accuracy": 0.9844961240310077,
+            "precision": 0.9772727272727273,
+            "recall": 0.8958333333333334,
+            "f1": 0.9347826086956522,
+            "specificity": 0.9970501474926253,
+            "balanced_accuracy": 0.9464417404129793,
+            "roc_auc": 0.9976493362831859,
+            "pr_auc": 0.98524245326707,
+            "tn": 676,
+            "fp": 2,
+            "fn": 10,
+            "tp": 86,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\bigru_attention_seed42_metrics.json"
+        }
+      ]
+    },
+    {
+      "name": "HybridSpamNet",
+      "short_name": "HybridSpamNet",
+      "family": "self_built_neural",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "params": 1055619,
+      "threshold": [
+        0.26499999999999996,
+        0.8749999999999999,
+        0.175
+      ],
+      "val_f1": {
+        "mean": 0.9499733089300695,
+        "std": 0.005284562232615089,
+        "values": [
+          0.946236559139785,
+          0.946236559139785,
+          0.9574468085106383
+        ],
+        "n": 3
+      },
+      "test": {
+        "source": "real test runs",
+        "n_runs": 3,
+        "accuracy": {
+          "mean": 0.9853574504737296,
+          "std": 0.003704705110698828,
+          "values": [
+            0.9857881136950905,
+            0.9806201550387597,
+            0.9896640826873385
+          ],
+          "n": 3
+        },
+        "precision": {
+          "mean": 0.9740279281686377,
+          "std": 0.004224328389875032,
+          "values": [
+            0.9775280898876404,
+            0.9764705882352941,
+            0.9680851063829787
+          ],
+          "n": 3
+        },
+        "recall": {
+          "mean": 0.90625,
+          "std": 0.03402069087198856,
+          "values": [
+            0.90625,
+            0.8645833333333334,
+            0.9479166666666666
+          ],
+          "n": 3
+        },
+        "f1": {
+          "mean": 0.9385207830686167,
+          "std": 0.016704494264665658,
+          "values": [
+            0.9405405405405406,
+            0.9171270718232044,
+            0.9578947368421052
+          ],
+          "n": 3
+        },
+        "specificity": {
+          "mean": 0.9965585054080629,
+          "std": 0.0006952869038215643,
+          "values": [
+            0.9970501474926253,
+            0.9970501474926253,
+            0.995575221238938
+          ],
+          "n": 3
+        },
+        "roc_auc": {
+          "mean": 0.9982075549000328,
+          "std": 0.0012259216322270863,
+          "values": [
+            0.9965124139626352,
+            0.9987401671583087,
+            0.9993700835791544
+          ],
+          "n": 3
+        },
+        "pr_auc": {
+          "mean": 0.9906097203976394,
+          "std": 0.004732469376573012,
+          "values": [
+            0.9844240673140261,
+            0.9914894785837032,
+            0.995915615295189
+          ],
+          "n": 3
+        },
+        "tn": {
+          "mean": 675.6666666666666,
+          "std": 0.4714045207910317,
+          "values": [
+            676.0,
+            676.0,
+            675.0
+          ],
+          "n": 3
+        },
+        "fp": {
+          "mean": 2.3333333333333335,
+          "std": 0.4714045207910317,
+          "values": [
+            2.0,
+            2.0,
+            3.0
+          ],
+          "n": 3
+        },
+        "fn": {
+          "mean": 9.0,
+          "std": 3.265986323710904,
+          "values": [
+            9.0,
+            13.0,
+            5.0
+          ],
+          "n": 3
+        },
+        "tp": {
+          "mean": 87.0,
+          "std": 3.265986323710904,
+          "values": [
+            87.0,
+            83.0,
+            91.0
+          ],
+          "n": 3
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0,
+            774.0,
+            774.0
+          ],
+          "n": 3
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0,
+            96.0,
+            96.0
+          ],
+          "n": 3
+        }
+      },
+      "details": [
+        {
+          "seed": 42,
+          "threshold": 0.26499999999999996,
+          "params": 1055619,
+          "val_f1": 0.946236559139785,
+          "test": {
+            "threshold": 0.26499999999999996,
+            "accuracy": 0.9857881136950905,
+            "precision": 0.9775280898876404,
+            "recall": 0.90625,
+            "f1": 0.9405405405405406,
+            "specificity": 0.9970501474926253,
+            "balanced_accuracy": 0.9516500737463127,
+            "roc_auc": 0.9965124139626352,
+            "pr_auc": 0.9844240673140261,
+            "tn": 676,
+            "fp": 2,
+            "fn": 9,
+            "tp": 87,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\hybrid_nw_seed42_metrics.json"
+        },
+        {
+          "seed": 43,
+          "threshold": 0.8749999999999999,
+          "params": 1055619,
+          "val_f1": 0.946236559139785,
+          "test": {
+            "threshold": 0.8749999999999999,
+            "accuracy": 0.9806201550387597,
+            "precision": 0.9764705882352941,
+            "recall": 0.8645833333333334,
+            "f1": 0.9171270718232044,
+            "specificity": 0.9970501474926253,
+            "balanced_accuracy": 0.9308167404129793,
+            "roc_auc": 0.9987401671583087,
+            "pr_auc": 0.9914894785837032,
+            "tn": 676,
+            "fp": 2,
+            "fn": 13,
+            "tp": 83,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\hybrid_nw_seed43_metrics.json"
+        },
+        {
+          "seed": 44,
+          "threshold": 0.175,
+          "params": 1055619,
+          "val_f1": 0.9574468085106383,
+          "test": {
+            "threshold": 0.175,
+            "accuracy": 0.9896640826873385,
+            "precision": 0.9680851063829787,
+            "recall": 0.9479166666666666,
+            "f1": 0.9578947368421052,
+            "specificity": 0.995575221238938,
+            "balanced_accuracy": 0.9717459439528023,
+            "roc_auc": 0.9993700835791544,
+            "pr_auc": 0.995915615295189,
+            "tn": 675,
+            "fp": 3,
+            "fn": 5,
+            "tp": 91,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\hybrid_nw_seed44_metrics.json"
+        }
+      ]
+    },
+    {
+      "name": "HybridSpamNet + class weights",
+      "short_name": "HybridSpamNet + class weights",
+      "family": "self_built_neural",
+      "seeds": [
+        42
+      ],
+      "params": 1055619,
+      "threshold": [
+        0.7899999999999999
+      ],
+      "val_f1": {
+        "mean": 0.9518716577540107,
+        "std": 0.0,
+        "values": [
+          0.9518716577540107
+        ],
+        "n": 1
+      },
+      "test": {
+        "source": "real test runs",
+        "n_runs": 1,
+        "accuracy": {
+          "mean": 0.9896640826873385,
+          "std": 0.0,
+          "values": [
+            0.9896640826873385
+          ],
+          "n": 1
+        },
+        "precision": {
+          "mean": 0.9782608695652174,
+          "std": 0.0,
+          "values": [
+            0.9782608695652174
+          ],
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.9375,
+          "std": 0.0,
+          "values": [
+            0.9375
+          ],
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.9574468085106383,
+          "std": 0.0,
+          "values": [
+            0.9574468085106383
+          ],
+          "n": 1
+        },
+        "specificity": {
+          "mean": 0.9970501474926253,
+          "std": 0.0,
+          "values": [
+            0.9970501474926253
+          ],
+          "n": 1
+        },
+        "roc_auc": {
+          "mean": 0.999308628318584,
+          "std": 0.0,
+          "values": [
+            0.999308628318584
+          ],
+          "n": 1
+        },
+        "pr_auc": {
+          "mean": 0.9949778351080657,
+          "std": 0.0,
+          "values": [
+            0.9949778351080657
+          ],
+          "n": 1
+        },
+        "tn": {
+          "mean": 676.0,
+          "std": 0.0,
+          "values": [
+            676.0
+          ],
+          "n": 1
+        },
+        "fp": {
+          "mean": 2.0,
+          "std": 0.0,
+          "values": [
+            2.0
+          ],
+          "n": 1
+        },
+        "fn": {
+          "mean": 6.0,
+          "std": 0.0,
+          "values": [
+            6.0
+          ],
+          "n": 1
+        },
+        "tp": {
+          "mean": 90.0,
+          "std": 0.0,
+          "values": [
+            90.0
+          ],
+          "n": 1
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0
+          ],
+          "n": 1
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        }
+      },
+      "details": [
+        {
+          "seed": 42,
+          "threshold": 0.7899999999999999,
+          "params": 1055619,
+          "val_f1": 0.9518716577540107,
+          "test": {
+            "threshold": 0.7899999999999999,
+            "accuracy": 0.9896640826873385,
+            "precision": 0.9782608695652174,
+            "recall": 0.9375,
+            "f1": 0.9574468085106383,
+            "specificity": 0.9970501474926253,
+            "balanced_accuracy": 0.9672750737463127,
+            "roc_auc": 0.999308628318584,
+            "pr_auc": 0.9949778351080657,
+            "tn": 676,
+            "fp": 2,
+            "fn": 6,
+            "tp": 90,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\hybrid_cw_seed42_metrics.json"
+        }
+      ]
+    },
+    {
+      "name": "HybridSpamNet without attention",
+      "short_name": "HybridSpamNet without attention",
+      "family": "self_built_neural",
+      "seeds": [
+        42
+      ],
+      "params": 1022594,
+      "threshold": [
+        0.32999999999999996
+      ],
+      "val_f1": {
+        "mean": 0.9473684210526315,
+        "std": 0.0,
+        "values": [
+          0.9473684210526315
+        ],
+        "n": 1
+      },
+      "test": {
+        "source": "real test runs",
+        "n_runs": 1,
+        "accuracy": {
+          "mean": 0.9819121447028424,
+          "std": 0.0,
+          "values": [
+            0.9819121447028424
+          ],
+          "n": 1
+        },
+        "precision": {
+          "mean": 0.9659090909090909,
+          "std": 0.0,
+          "values": [
+            0.9659090909090909
+          ],
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.8854166666666666,
+          "std": 0.0,
+          "values": [
+            0.8854166666666666
+          ],
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.9239130434782609,
+          "std": 0.0,
+          "values": [
+            0.9239130434782609
+          ],
+          "n": 1
+        },
+        "specificity": {
+          "mean": 0.995575221238938,
+          "std": 0.0,
+          "values": [
+            0.995575221238938
+          ],
+          "n": 1
+        },
+        "roc_auc": {
+          "mean": 0.9952064896755163,
+          "std": 0.0,
+          "values": [
+            0.9952064896755163
+          ],
+          "n": 1
+        },
+        "pr_auc": {
+          "mean": 0.9777810580708921,
+          "std": 0.0,
+          "values": [
+            0.9777810580708921
+          ],
+          "n": 1
+        },
+        "tn": {
+          "mean": 675.0,
+          "std": 0.0,
+          "values": [
+            675.0
+          ],
+          "n": 1
+        },
+        "fp": {
+          "mean": 3.0,
+          "std": 0.0,
+          "values": [
+            3.0
+          ],
+          "n": 1
+        },
+        "fn": {
+          "mean": 11.0,
+          "std": 0.0,
+          "values": [
+            11.0
+          ],
+          "n": 1
+        },
+        "tp": {
+          "mean": 85.0,
+          "std": 0.0,
+          "values": [
+            85.0
+          ],
+          "n": 1
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0
+          ],
+          "n": 1
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        }
+      },
+      "details": [
+        {
+          "seed": 42,
+          "threshold": 0.32999999999999996,
+          "params": 1022594,
+          "val_f1": 0.9473684210526315,
+          "test": {
+            "threshold": 0.32999999999999996,
+            "accuracy": 0.9819121447028424,
+            "precision": 0.9659090909090909,
+            "recall": 0.8854166666666666,
+            "f1": 0.9239130434782609,
+            "specificity": 0.995575221238938,
+            "balanced_accuracy": 0.9404959439528023,
+            "roc_auc": 0.9952064896755163,
+            "pr_auc": 0.9777810580708921,
+            "tn": 675,
+            "fp": 3,
+            "fn": 11,
+            "tp": 85,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\hybrid_noattn_seed42_metrics.json"
+        }
+      ]
+    },
+    {
+      "name": "DistilBERT",
+      "short_name": "DistilBERT",
+      "family": "pretrained_transformer",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "params": 66955010,
+      "threshold": [
+        0.8099999999999999,
+        0.9099999999999999,
+        0.9149999999999999
+      ],
+      "val_f1": {
+        "mean": 0.9555852139693146,
+        "std": 0.0026517733243406837,
+        "values": [
+          0.9578947368421052,
+          0.956989247311828,
+          0.9518716577540107
+        ],
+        "n": 3
+      },
+      "test": {
+        "source": "real test runs",
+        "n_runs": 3,
+        "accuracy": {
+          "mean": 0.9926787252368647,
+          "std": 0.0021959601695059165,
+          "values": [
+            0.9948320413436692,
+            0.9896640826873385,
+            0.9935400516795866
+          ],
+          "n": 3
+        },
+        "precision": {
+          "mean": 0.9891659676148352,
+          "std": 0.00020141292650590947,
+          "values": [
+            0.9893617021276596,
+            0.9888888888888889,
+            0.989247311827957
+          ],
+          "n": 3
+        },
+        "recall": {
+          "mean": 0.951388888888889,
+          "std": 0.0177049288666416,
+          "values": [
+            0.96875,
+            0.9270833333333334,
+            0.9583333333333334
+          ],
+          "n": 3
+        },
+        "f1": {
+          "mean": 0.9698271964259514,
+          "std": 0.009341883132498424,
+          "values": [
+            0.9789473684210527,
+            0.956989247311828,
+            0.9735449735449735
+          ],
+          "n": 3
+        },
+        "specificity": {
+          "mean": 0.9985250737463127,
+          "std": 0.0,
+          "values": [
+            0.9985250737463127,
+            0.9985250737463127,
+            0.9985250737463127
+          ],
+          "n": 3
+        },
+        "roc_auc": {
+          "mean": 0.9993854473942969,
+          "std": 0.00048389920562999516,
+          "values": [
+            0.9987094395280236,
+            0.999815634218289,
+            0.9996312684365781
+          ],
+          "n": 3
+        },
+        "pr_auc": {
+          "mean": 0.9969236859885944,
+          "std": 0.001762201682536542,
+          "values": [
+            0.9945253479728191,
+            0.998709381403788,
+            0.9975363285891762
+          ],
+          "n": 3
+        },
+        "tn": {
+          "mean": 677.0,
+          "std": 0.0,
+          "values": [
+            677.0,
+            677.0,
+            677.0
+          ],
+          "n": 3
+        },
+        "fp": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "n": 3
+        },
+        "fn": {
+          "mean": 4.666666666666667,
+          "std": 1.699673171197595,
+          "values": [
+            3.0,
+            7.0,
+            4.0
+          ],
+          "n": 3
+        },
+        "tp": {
+          "mean": 91.33333333333333,
+          "std": 1.699673171197595,
+          "values": [
+            93.0,
+            89.0,
+            92.0
+          ],
+          "n": 3
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0,
+            774.0,
+            774.0
+          ],
+          "n": 3
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0,
+            96.0,
+            96.0
+          ],
+          "n": 3
+        }
+      },
+      "details": [
+        {
+          "seed": 42,
+          "threshold": 0.8099999999999999,
+          "params": 66955010,
+          "val_f1": 0.9578947368421052,
+          "test": {
+            "threshold": 0.8099999999999999,
+            "accuracy": 0.9948320413436692,
+            "precision": 0.9893617021276596,
+            "recall": 0.96875,
+            "f1": 0.9789473684210527,
+            "specificity": 0.9985250737463127,
+            "balanced_accuracy": 0.9836375368731564,
+            "roc_auc": 0.9987094395280236,
+            "pr_auc": 0.9945253479728191,
+            "tn": 677,
+            "fp": 1,
+            "fn": 3,
+            "tp": 93,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\distilbert_seed42_metrics.json"
+        },
+        {
+          "seed": 43,
+          "threshold": 0.9099999999999999,
+          "params": 66955010,
+          "val_f1": 0.956989247311828,
+          "test": {
+            "threshold": 0.9099999999999999,
+            "accuracy": 0.9896640826873385,
+            "precision": 0.9888888888888889,
+            "recall": 0.9270833333333334,
+            "f1": 0.956989247311828,
+            "specificity": 0.9985250737463127,
+            "balanced_accuracy": 0.962804203539823,
+            "roc_auc": 0.999815634218289,
+            "pr_auc": 0.998709381403788,
+            "tn": 677,
+            "fp": 1,
+            "fn": 7,
+            "tp": 89,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\distilbert_seed43_metrics.json"
+        },
+        {
+          "seed": 44,
+          "threshold": 0.9149999999999999,
+          "params": 66955010,
+          "val_f1": 0.9518716577540107,
+          "test": {
+            "threshold": 0.9149999999999999,
+            "accuracy": 0.9935400516795866,
+            "precision": 0.989247311827957,
+            "recall": 0.9583333333333334,
+            "f1": 0.9735449735449735,
+            "specificity": 0.9985250737463127,
+            "balanced_accuracy": 0.978429203539823,
+            "roc_auc": 0.9996312684365781,
+            "pr_auc": 0.9975363285891762,
+            "tn": 677,
+            "fp": 1,
+            "fn": 4,
+            "tp": 92,
+            "n": 774,
+            "n_positive": 96
+          },
+          "metrics_file": "artifacts\\metrics\\distilbert_seed44_metrics.json"
+        }
+      ]
+    },
+    {
+      "name": "Ensemble (LinearSVC + DistilBERT)",
+      "short_name": "Ensemble",
+      "family": "fusion",
+      "seeds": [
+        42
+      ],
+      "params": "LinearSVC + 66.96M DistilBERT",
+      "threshold": 0.4799999999999999,
+      "fusion_weight_svc": 0.65,
+      "val_f1": {
+        "mean": 0.9735449735449735,
+        "std": 0.0,
+        "values": [
+          0.9735449735449735
+        ],
+        "n": 1
+      },
+      "test": {
+        "source": "real test run",
+        "n_runs": 1,
+        "accuracy": {
+          "mean": 0.9974160206718347,
+          "std": 0.0,
+          "values": [
+            0.9974160206718347
+          ],
+          "n": 1
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0
+          ],
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.9791666666666666,
+          "std": 0.0,
+          "values": [
+            0.9791666666666666
+          ],
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.9894736842105263,
+          "std": 0.0,
+          "values": [
+            0.9894736842105263
+          ],
+          "n": 1
+        },
+        "specificity": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0
+          ],
+          "n": 1
+        },
+        "roc_auc": {
+          "mean": 0.9999692723697149,
+          "std": 0.0,
+          "values": [
+            0.9999692723697149
+          ],
+          "n": 1
+        },
+        "pr_auc": {
+          "mean": 0.9997841047394042,
+          "std": 0.0,
+          "values": [
+            0.9997841047394042
+          ],
+          "n": 1
+        },
+        "tn": {
+          "mean": 678.0,
+          "std": 0.0,
+          "values": [
+            678.0
+          ],
+          "n": 1
+        },
+        "fp": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0
+          ],
+          "n": 1
+        },
+        "fn": {
+          "mean": 2.0,
+          "std": 0.0,
+          "values": [
+            2.0
+          ],
+          "n": 1
+        },
+        "tp": {
+          "mean": 94.0,
+          "std": 0.0,
+          "values": [
+            94.0
+          ],
+          "n": 1
+        },
+        "n": {
+          "mean": 774.0,
+          "std": 0.0,
+          "values": [
+            774.0
+          ],
+          "n": 1
+        },
+        "n_positive": {
+          "mean": 96.0,
+          "std": 0.0,
+          "values": [
+            96.0
+          ],
+          "n": 1
+        }
+      },
+      "bootstrap_ci": {
+        "f1_bootstrap_mean": 0.9894149166856485,
+        "f1_ci_low": 0.972371853898097,
+        "f1_ci_high": 1.0,
+        "n_boot": 2000
+      },
+      "details": {
+        "tag": "ensemble",
+        "seed": 42,
+        "protocol": "SVC scores calibrated on validation; fusion weight and threshold selected on validation; test evaluated once",
+        "config": {
+          "components": {
+            "svc": {
+              "path": "artifacts/checkpoints/best_baseline.joblib",
+              "calibration_coef": 4.544161937997306,
+              "calibration_intercept": -0.4447953701278489
+            },
+            "distilbert": {
+              "path": "artifacts/checkpoints/distilbert_seed42.pt",
+              "model_dir": "artifacts/hf_models/distilbert-base-uncased",
+              "max_length": 160
+            }
+          },
+          "fusion": {
+            "weight_svc": 0.65,
+            "weight_distilbert": 0.35,
+            "threshold": 0.4799999999999999,
+            "selection": "validation F1, then PR-AUC, then threshold closest to 0.5"
+          },
+          "tag": "ensemble"
+        },
+        "components": {
+          "svc": {
+            "val": {
+              "threshold": 0.5,
+              "accuracy": 0.9870801033591732,
+              "precision": 0.9887640449438202,
+              "recall": 0.9072164948453608,
+              "f1": 0.946236559139785,
+              "specificity": 0.9985228951255539,
+              "balanced_accuracy": 0.9528696949854574,
+              "roc_auc": 0.9971219296776257,
+              "pr_auc": 0.9867284941030035,
+              "tn": 676,
+              "fp": 1,
+              "fn": 9,
+              "tp": 88,
+              "n": 774,
+              "n_positive": 97
+            },
+            "test": {
+              "threshold": 0.5,
+              "accuracy": 0.9935400516795866,
+              "precision": 1.0,
+              "recall": 0.9479166666666666,
+              "f1": 0.9732620320855615,
+              "specificity": 1.0,
+              "balanced_accuracy": 0.9739583333333333,
+              "roc_auc": 0.9999846361848574,
+              "pr_auc": 0.9998926116838486,
+              "tn": 678,
+              "fp": 0,
+              "fn": 5,
+              "tp": 91,
+              "n": 774,
+              "n_positive": 96
+            }
+          },
+          "distilbert": {
+            "val": {
+              "threshold": 0.5,
+              "accuracy": 0.9832041343669251,
+              "precision": 0.9285714285714286,
+              "recall": 0.9381443298969072,
+              "f1": 0.9333333333333333,
+              "specificity": 0.9896602658788775,
+              "balanced_accuracy": 0.9639022978878924,
+              "roc_auc": 0.9908023572766451,
+              "pr_auc": 0.9712217503275425,
+              "tn": 670,
+              "fp": 7,
+              "fn": 6,
+              "tp": 91,
+              "n": 774,
+              "n_positive": 97
+            },
+            "test": {
+              "threshold": 0.5,
+              "accuracy": 0.9948320413436692,
+              "precision": 0.9791666666666666,
+              "recall": 0.9791666666666666,
+              "f1": 0.9791666666666666,
+              "specificity": 0.9970501474926253,
+              "balanced_accuracy": 0.988108407079646,
+              "roc_auc": 0.9987094395280236,
+              "pr_auc": 0.9945253479728191,
+              "tn": 676,
+              "fp": 2,
+              "fn": 2,
+              "tp": 94,
+              "n": 774,
+              "n_positive": 96
+            }
+          }
+        },
+        "val": {
+          "threshold": 0.4799999999999999,
+          "accuracy": 0.9935400516795866,
+          "precision": 1.0,
+          "recall": 0.9484536082474226,
+          "f1": 0.9735449735449735,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.9742268041237113,
+          "roc_auc": 0.9964975863801794,
+          "pr_auc": 0.9844615868979308,
+          "tn": 677,
+          "fp": 0,
+          "fn": 5,
+          "tp": 92,
+          "n": 774,
+          "n_positive": 97
+        },
+        "test": {
+          "metrics": {
+            "threshold": 0.4799999999999999,
+            "accuracy": 0.9974160206718347,
+            "precision": 1.0,
+            "recall": 0.9791666666666666,
+            "f1": 0.9894736842105263,
+            "specificity": 1.0,
+            "balanced_accuracy": 0.9895833333333333,
+            "roc_auc": 0.9999692723697149,
+            "pr_auc": 0.9997841047394042,
+            "tn": 678,
+            "fp": 0,
+            "fn": 2,
+            "tp": 94,
+            "n": 774,
+            "n_positive": 96
+          },
+          "bootstrap_ci": {
+            "f1_bootstrap_mean": 0.9894149166856485,
+            "f1_ci_low": 0.972371853898097,
+            "f1_ci_high": 1.0,
+            "n_boot": 2000
+          }
+        }
+      }
+    }
+  ],
+  "best_model": "Ensemble (LinearSVC + DistilBERT)",
+  "best_single_model": "LinearSVC (char)",
+  "best_deep_model": "TextCNN",
+  "ablations": {
+    "feature_representation_linear_svm_val": {
+      "word": {
+        "val_f1": 0.9625668449197861,
+        "precision": 1.0,
+        "recall": 0.9278350515463918,
+        "hyperparameters": {
+          "C": 0.5,
+          "class_weight": null
+        }
+      },
+      "char": {
+        "val_f1": 0.968421052631579,
+        "precision": 0.989247311827957,
+        "recall": 0.9484536082474226,
+        "hyperparameters": {
+          "C": 0.5,
+          "class_weight": "balanced"
+        }
+      },
+      "word+char": {
+        "val_f1": 0.9629629629629629,
+        "precision": 0.9891304347826086,
+        "recall": 0.9381443298969072,
+        "hyperparameters": {
+          "C": 0.25,
+          "class_weight": null
+        }
+      }
+    },
+    "attention_ablation": {
+      "with_attention": {
+        "test_f1_mean": 0.9385207830686167,
+        "test_f1_std": 0.016704494264665658,
+        "seeds": [
+          42,
+          43,
+          44
+        ]
+      },
+      "without_attention": {
+        "test_f1_mean": 0.9239130434782609,
+        "test_f1_std": 0.0,
+        "seeds": [
+          42
+        ]
+      }
+    },
+    "class_weight_ablation": {
+      "note": "same architecture and seed=42; only loss weighting differs",
+      "unweighted_test_f1": 0.9405405405405406,
+      "weighted_test_f1": 0.9574468085106383,
+      "unweighted_val_f1": 0.946236559139785,
+      "weighted_val_f1": 0.9518716577540107
+    }
+  },
+  "ensemble_config": {
+    "components": {
+      "svc": {
+        "path": "artifacts/checkpoints/best_baseline.joblib",
+        "calibration_coef": 4.544161937997306,
+        "calibration_intercept": -0.4447953701278489
+      },
+      "distilbert": {
+        "path": "artifacts/checkpoints/distilbert_seed42.pt",
+        "model_dir": "artifacts/hf_models/distilbert-base-uncased",
+        "max_length": 160
+      }
+    },
+    "fusion": {
+      "weight_svc": 0.65,
+      "weight_distilbert": 0.35,
+      "threshold": 0.4799999999999999,
+      "selection": "validation F1, then PR-AUC, then threshold closest to 0.5"
+    },
+    "tag": "ensemble"
+  },
+  "feature_ablation_note": "The feature ablation reports validation F1 for LinearSVC candidates; it was not used to retune the final model on test.",
+  "source_files": {
+    "dataset_stats": "data/processed/dataset_stats.json",
+    "baselines": "artifacts/metrics/baselines_results.json",
+    "ensemble": "artifacts/metrics/ensemble_results.json",
+    "checkpoints": "artifacts/checkpoints/",
+    "figures": "artifacts/figures/"
+  }
+}

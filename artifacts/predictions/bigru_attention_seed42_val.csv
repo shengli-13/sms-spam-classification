@@ -1,0 +1,775 @@
+message_id,label,label_id,text,prob_spam,pred_spam,threshold,model,seed
+6,ham,0,Even my brother is not like to speak with me. They treat me like aids patent.,2.7091407e-06,0,0.5,bigru_attention,42
+7,ham,0,As per your request 'Melle Melle (Oru Minnaminunginte Nurungu Vettam)' has been set as your callertune for all Callers. Press *9 to copy your friends Callertune,0.117640674,0,0.5,bigru_attention,42
+32,ham,0,K tell me anything about you.,3.1532577e-06,0,0.5,bigru_attention,42
+36,ham,0,"Oops, I'll let you know when my roommate's done",2.0814311e-06,0,0.5,bigru_attention,42
+44,ham,0,Great! I hope you like your man well endowed. I am &lt;#&gt; inches...,1.3390442e-07,0,0.5,bigru_attention,42
+50,ham,0,What you thinked about me. First time you saw me in class.,4.337569e-06,0,0.5,bigru_attention,42
+52,ham,0,K fyi x has a ride early tomorrow morning but he's crashing at our place tonight,0.0038672965,0,0.5,bigru_attention,42
+59,ham,0,Yes..gauti and sehwag out of odi series.,6.7168867e-06,0,0.5,bigru_attention,42
+69,ham,0,I plane to give on this month end.,2.2131515e-05,0,0.5,bigru_attention,42
+77,ham,0,I like you peoples very much:) but am very shy pa.,1.4586917e-06,0,0.5,bigru_attention,42
+81,ham,0,K. Did you call me just now ah?,5.2539726e-06,0,0.5,bigru_attention,42
+92,ham,0,Smile in Pleasure Smile in Pain Smile when trouble pours like Rain Smile when sum1 Hurts U Smile becoz SOMEONE still Loves to see u Smiling!!,2.5800907e-06,0,0.5,bigru_attention,42
+96,ham,0,Watching telugu movie..wat abt u?,7.872929e-07,0,0.5,bigru_attention,42
+98,ham,0,"Hi. Wk been ok - on hols now! Yes on for a bit of a run. Forgot that i have hairdressers appointment at four so need to get home n shower beforehand. Does that cause prob for u?""",0.00030886944,0,0.5,bigru_attention,42
+99,ham,0,I see a cup of coffee animation,6.1180504e-06,0,0.5,bigru_attention,42
+107,ham,0,"Aight, I'll hit you up when I get some cash",4.08502e-07,0,0.5,bigru_attention,42
+110,ham,0,Dont worry. I guess he's busy.,4.574215e-07,0,0.5,bigru_attention,42
+118,ham,0,Goodo! Yes we must speak friday - egg-potato ratio for tortilla needed!,0.024882922,0,0.5,bigru_attention,42
+133,ham,0,First answer my question.,1.3642951e-06,0,0.5,bigru_attention,42
+137,ham,0,He is there. You call and meet him,2.572195e-05,0,0.5,bigru_attention,42
+139,spam,1,You'll not rcv any more msgs from the chat svc. For FREE Hardcore services text GO to: 69988 If u get nothing u must Age Verify with yr network & try again,0.99943393,1,0.5,bigru_attention,42
+140,ham,0,Got c... I lazy to type... I forgot ü in lect... I saw a pouch but like not v nice...,4.7919993e-08,0,0.5,bigru_attention,42
+152,ham,0,Yup i thk cine is better cos no need 2 go down 2 plaza mah.,2.5835573e-06,0,0.5,bigru_attention,42
+159,spam,1,Customer service annoncement. You have a New Years delivery waiting for you. Please call 07046744435 now to arrange delivery,0.99998784,1,0.5,bigru_attention,42
+161,ham,0,Keep yourself safe for me because I need you and I miss you already and I envy everyone that see's you in real life,5.908875e-06,0,0.5,bigru_attention,42
+163,ham,0,I'm so in love with you. I'm excited each day i spend with you. You make me so happy.,9.5976e-07,0,0.5,bigru_attention,42
+164,spam,1,-PLS STOP bootydelious (32/F) is inviting you to be her friend. Reply YES-434 or NO-434 See her: www.SMS.ac/u/bootydelious STOP? Send STOP FRND to 62468,0.99844825,1,0.5,bigru_attention,42
+170,ham,0,Yes :)it completely in out of form:)clark also utter waste.,1.2741884e-05,0,0.5,bigru_attention,42
+171,ham,0,"Sir, I need AXIS BANK account no and bank address.",7.935752e-06,0,0.5,bigru_attention,42
+179,ham,0,Text her. If she doesnt reply let me know so i can have her log in,2.2887289e-05,0,0.5,bigru_attention,42
+180,ham,0,Hi! You just spoke to MANEESHA V. We'd like to know if you were satisfied with the experience. Reply Toll Free with Yes or No.,0.055862047,0,0.5,bigru_attention,42
+195,ham,0,How are you doing? Hope you've settled in for the new school year. Just wishin you a gr8 day,0.000671241,0,0.5,bigru_attention,42
+196,ham,0,Gud mrng dear hav a nice day,4.9962724e-05,0,0.5,bigru_attention,42
+199,ham,0,Hi its Kate how is your evening? I hope i can see you tomorrow for a bit but i have to bloody babyjontet! Txt back if u can. :) xxx,1.0010371e-05,0,0.5,bigru_attention,42
+200,ham,0,"Found it, ENC &lt;#&gt; , where you at?",2.65585e-07,0,0.5,bigru_attention,42
+217,ham,0,Tired. I haven't slept well the past few nights.,2.966787e-07,0,0.5,bigru_attention,42
+229,ham,0,"Life is more strict than teacher... Bcoz Teacher teaches lesson &amp; then conducts exam, But Life first conducts Exam &amp; then teaches Lessons. Happy morning. . .",1.3496185e-07,0,0.5,bigru_attention,42
+237,ham,0,Or ill be a little closer like at the bus stop on the same street,5.2800555e-05,0,0.5,bigru_attention,42
+242,ham,0,PLEASSSSSSSEEEEEE TEL ME V AVENT DONE SPORTSx,0.0003309374,0,0.5,bigru_attention,42
+243,ham,0,"Okay. No no, just shining on. That was meant to be signing, but that sounds better.",1.2150829e-06,0,0.5,bigru_attention,42
+264,spam,1,Hey I am really horny want to chat or see me naked text hot to 69698 text charged at 150pm to unsubscribe text stop 69698,0.99934167,1,0.5,bigru_attention,42
+281,ham,0,You got called a tool?,3.154815e-05,0,0.5,bigru_attention,42
+282,ham,0,"Wen u miss someone, the person is definitely special for u..... But if the person is so special, why to miss them, just Keep-in-touch gdeve..",5.395738e-07,0,0.5,bigru_attention,42
+296,spam,1,T-Mobile customer you may now claim your FREE CAMERA PHONE upgrade & a pay & go sim card for your loyalty. Call on 0845 021 3680.Offer ends 28thFeb.T&C's apply,0.99998033,1,0.5,bigru_attention,42
+297,ham,0,Unless it's a situation where YOU GO GURL would be more appropriate,0.7114079,1,0.5,bigru_attention,42
+301,ham,0,"Awesome, I remember the last time we got somebody high for the first time with diesel :V",8.439117e-07,0,0.5,bigru_attention,42
+303,ham,0,Oh and by the way you do have more food in your fridge! Want to go out for a meal tonight?,0.016004732,0,0.5,bigru_attention,42
+310,ham,0,Where are the garage keys? They aren't on the bookshelf,0.00033384102,0,0.5,bigru_attention,42
+313,ham,0,He says he'll give me a call when his friend's got the money but that he's definitely buying before the end of the week,2.0017997e-06,0,0.5,bigru_attention,42
+319,spam,1,December only! Had your mobile 11mths+? You are entitled to update to the latest colour camera mobile for Free! Call The Mobile Update Co FREE on 08002986906,0.99995196,1,0.5,bigru_attention,42
+334,ham,0,Any chance you might have had with me evaporated as soon as you violated my privacy by stealing my phone number from your employer's paperwork. Not cool at all. Please do not contact me again or I will report you to your supervisor.,0.0005212486,0,0.5,bigru_attention,42
+335,spam,1,Valentines Day Special! Win over £1000 in our quiz and take your partner on the trip of a lifetime! Send GO to 83600 now. 150p/msg rcvd. CustCare:08718720201.,0.9999893,1,0.5,bigru_attention,42
+341,ham,0,Ok that's great thanx a lot.,8.161317e-06,0,0.5,bigru_attention,42
+349,spam,1,Fancy a shag? I do.Interested? sextextuk.com txt XXUK SUZY to 69876. Txts cost 1.50 per msg. TnCs on website. X,0.9917636,1,0.5,bigru_attention,42
+361,ham,0,Ha ha cool cool chikku chikku:-):-DB-),2.6614063e-05,0,0.5,bigru_attention,42
+373,ham,0,I'm going for bath will msg you next &lt;#&gt; min..,1.8664791e-06,0,0.5,bigru_attention,42
+375,spam,1,"Thanks for your Ringtone Order, Reference T91. You will be charged GBP 4 per week. You can unsubscribe at anytime by calling customer services on 09057039994",0.99984956,1,0.5,bigru_attention,42
+385,spam,1,"Double mins and txts 4 6months FREE Bluetooth on Orange. Available on Sony, Nokia Motorola phones. Call MobileUpd8 on 08000839402 or call2optout/N9DX",0.9999045,1,0.5,bigru_attention,42
+397,ham,0,Was actually sleeping and still might when u call back. So a text is gr8. You rock sis. Will send u a text wen i wake.,3.213277e-05,0,0.5,bigru_attention,42
+400,ham,0,Hmmm...k...but i want to change the field quickly da:-)i wanna get system administrator or network administrator..,6.846229e-07,0,0.5,bigru_attention,42
+402,ham,0,Dear how is chechi. Did you talk to her,7.881246e-06,0,0.5,bigru_attention,42
+406,ham,0,"Haha get used to driving to usf man, I know a lot of stoners",6.029037e-06,0,0.5,bigru_attention,42
+410,ham,0,Message:some text missing* Sender:Name Missing* *Number Missing *Sent:Date missing *Missing U a lot thats y everything is missing sent via fullonsms.com,0.0011717047,0,0.5,bigru_attention,42
+415,spam,1,100 dating service cal;l 09064012103 box334sk38ch,0.9867691,1,0.5,bigru_attention,42
+420,spam,1,Send a logo 2 ur lover - 2 names joined by a heart. Txt LOVE NAME1 NAME2 MOBNO eg LOVE ADAM EVE 07123456789 to 87077 Yahoo! POBox36504W45WQ TxtNO 4 no ads 150p,0.9999958,1,0.5,bigru_attention,42
+425,ham,0,Send this to ur friends and receive something about ur voice..... How is my speaking expression? 1.childish 2.naughty 3.Sentiment 4.rowdy 5.ful of attitude 6.romantic 7.shy 8.Attractive 9.funny &lt;#&gt; .irritating &lt;#&gt; .lovable. reply me..,3.78417e-06,0,0.5,bigru_attention,42
+427,ham,0,aathi..where are you dear..,8.976559e-07,0,0.5,bigru_attention,42
+435,ham,0,You available now? I'm like right around hillsborough &amp; &lt;#&gt; th,2.69871e-06,0,0.5,bigru_attention,42
+443,ham,0,Oic... I saw him too but i tot he din c me... I found a group liao...,4.605231e-08,0,0.5,bigru_attention,42
+451,ham,0,hanks lotsly!,6.337341e-05,0,0.5,bigru_attention,42
+457,ham,0,"LOOK AT AMY URE A BEAUTIFUL, INTELLIGENT WOMAN AND I LIKE U A LOT. I KNOW U DONT LIKE ME LIKE THAT SO DONT WORRY.",1.3261958e-07,0,0.5,bigru_attention,42
+461,ham,0,Where did u go? My phone is gonna die you have to stay in here,1.35116015e-05,0,0.5,bigru_attention,42
+462,ham,0,Great. Never been better. Each day gives even more reasons to thank God,3.954631e-05,0,0.5,bigru_attention,42
+465,ham,0,Ok i am on the way to railway,9.491389e-06,0,0.5,bigru_attention,42
+495,ham,0,Are you free now?can i call now?,7.0345515e-05,0,0.5,bigru_attention,42
+497,ham,0,Nope... Think i will go for it on monday... Sorry i replied so late,8.31855e-08,0,0.5,bigru_attention,42
+505,spam,1,+123 Congratulations - in this week's competition draw u have won the £1450 prize to claim just call 09050002311 b4280703. T&Cs/stop SMS 08718727868. Over 18 only 150ppm,0.99995935,1,0.5,bigru_attention,42
+513,ham,0,Lol ok your forgiven :),3.491424e-05,0,0.5,bigru_attention,42
+519,ham,0,"That way transport is less problematic than on sat night. By the way, if u want to ask n to join my bday, feel free. But need to know definite nos as booking on fri.",5.3800745e-06,0,0.5,bigru_attention,42
+523,ham,0,Were gonna go get some tacos,0.00023500495,0,0.5,bigru_attention,42
+525,spam,1,"URGENT!: Your Mobile No. was awarded a £2,000 Bonus Caller Prize on 02/09/03! This is our 2nd attempt to contact YOU! Call 0871-872-9755 BOX95QU",0.99990344,1,0.5,bigru_attention,42
+527,spam,1,"Today's Offer! Claim ur £150 worth of discount vouchers! Text YES to 85023 now! SavaMob, member offers mobile! T Cs 08717898035. £3.00 Sub. 16 . Unsub reply X",0.9998876,1,0.5,bigru_attention,42
+535,ham,0,"I've not called you in a while. This is hoping it was l8r malaria and that you know that we miss you guys. I miss Bani big, so pls give her my love especially. Have a great day.",4.390706e-07,0,0.5,bigru_attention,42
+538,ham,0,Or maybe my fat fingers just press all these buttons and it doesn't know what to do.,3.033028e-05,0,0.5,bigru_attention,42
+543,ham,0,But am going to college pa. What to do. are else ill come there it self. Pa.,6.641759e-07,0,0.5,bigru_attention,42
+554,ham,0,Ok. Every night take a warm bath drink a cup of milk and you'll see a work of magic. You still need to loose weight. Just so that you know,0.00044795233,0,0.5,bigru_attention,42
+558,ham,0,I know that my friend already told that.,5.991067e-07,0,0.5,bigru_attention,42
+562,ham,0,Thanx 4 e brownie it's v nice...,2.8031172e-06,0,0.5,bigru_attention,42
+563,ham,0,Geeeee ... I love you so much I can barely stand it,2.2840685e-07,0,0.5,bigru_attention,42
+566,ham,0,"Ill call u 2mrw at ninish, with my address that icky American freek wont stop callin me 2 bad Jen k eh?",6.8385685e-05,0,0.5,bigru_attention,42
+573,ham,0,Can you open the door?,1.3730167e-06,0,0.5,bigru_attention,42
+577,ham,0,"I'm tired of arguing with you about this week after week. Do what you want and from now on, i'll do the same.",7.8087425e-05,0,0.5,bigru_attention,42
+578,ham,0,Ü wait 4 me in sch i finish ard 5..,2.6583965e-07,0,0.5,bigru_attention,42
+584,ham,0,my ex-wife was not able to have kids. Do you want kids one day?,4.462072e-06,0,0.5,bigru_attention,42
+594,ham,0,You still at grand prix?,1.6155904e-05,0,0.5,bigru_attention,42
+597,ham,0,Gud mrng dear have a nice day,4.2822463e-05,0,0.5,bigru_attention,42
+600,ham,0,I'm going out to buy mum's present ar.,1.6773616e-05,0,0.5,bigru_attention,42
+606,ham,0,TaKe CaRE n gET WeLL sOOn,9.033366e-07,0,0.5,bigru_attention,42
+609,ham,0,Neva mind it's ok..,2.6663972e-06,0,0.5,bigru_attention,42
+614,ham,0,THANX4 TODAY CER IT WAS NICE 2 CATCH UP BUT WE AVE 2 FIND MORE TIME MORE OFTEN OH WELL TAKE CARE C U SOON.C,1.2529987e-06,0,0.5,bigru_attention,42
+622,ham,0,Good words.... But words may leave u in dismay many times.,1.0242144e-07,0,0.5,bigru_attention,42
+631,ham,0,Please dont say like that. Hi hi hi,6.49505e-06,0,0.5,bigru_attention,42
+638,ham,0,When ü login dat time... Dad fetching ü home now?,8.371823e-07,0,0.5,bigru_attention,42
+642,ham,0,"said kiss, kiss, i can't do the sound effects! He is a gorgeous man isn't he! Kind of person who needs a smile to brighten his day!",2.9780826e-06,0,0.5,bigru_attention,42
+650,spam,1,"You have won ?1,000 cash or a ?2,000 prize! To claim, call09050000327. T&C: RSTM, SW7 3SS. 150ppm",0.99992275,1,0.5,bigru_attention,42
+665,ham,0,Yes baby! We can study all the positions of the kama sutra ;),3.6004784e-07,0,0.5,bigru_attention,42
+677,ham,0,Maybe?! Say hi to and find out if got his card. Great escape or wetherspoons?,0.0013952783,0,0.5,bigru_attention,42
+682,ham,0,Ü log off 4 wat. It's sdryb8i,1.0887949e-05,0,0.5,bigru_attention,42
+686,ham,0,Have you finished work yet? :),4.5583412e-05,0,0.5,bigru_attention,42
+706,ham,0,"I don't think I can get away for a trek that long with family in town, sorry",1.2133679e-06,0,0.5,bigru_attention,42
+714,ham,0,"Save yourself the stress. If the person has a dorm account, just send your account details and the money will be sent to you.",0.014640923,0,0.5,bigru_attention,42
+718,ham,0,Book which lesson? then you msg me... I will call up after work or sth... I'm going to get specs. My membership is PX3748,0.007986015,0,0.5,bigru_attention,42
+724,ham,0,Ya even those cookies have jelly on them,4.9722174e-05,0,0.5,bigru_attention,42
+732,ham,0,No he didn't. Spring is coming early yay!,1.0155053e-05,0,0.5,bigru_attention,42
+733,ham,0,Lol you won't feel bad when I use her money to take you out to a steak dinner =D,4.6444684e-06,0,0.5,bigru_attention,42
+742,ham,0,Do well :)all will for little time. Thing of good times ahead:,6.1349006e-06,0,0.5,bigru_attention,42
+771,ham,0,Not getting anywhere with this damn job hunting over here!,0.00011207155,0,0.5,bigru_attention,42
+772,ham,0,Lol! U drunkard! Just doing my hair at d moment. Yeah still up 4 tonight. Wats the plan?,4.5704562e-07,0,0.5,bigru_attention,42
+779,ham,0,Happy New year my dear brother. I really do miss you. Just got your number and decided to send you this text wishing you only happiness. Abiola,1.2409792e-05,0,0.5,bigru_attention,42
+780,ham,0,That means get the door,2.9382152e-06,0,0.5,bigru_attention,42
+789,spam,1,"5 Free Top Polyphonic Tones call 087018728737, National Rate. Get a toppoly tune sent every week, just text SUBPOLY to 81618, £3 per pole. UnSub 08718727870.",0.9998435,1,0.5,bigru_attention,42
+799,ham,0,Ok i msg u b4 i leave my house.,6.984515e-07,0,0.5,bigru_attention,42
+811,ham,0,S:)s.nervous &lt;#&gt; :),6.959349e-07,0,0.5,bigru_attention,42
+819,ham,0,Then why you not responding,8.4618456e-05,0,0.5,bigru_attention,42
+822,ham,0,On the road so cant txt,4.910029e-05,0,0.5,bigru_attention,42
+823,spam,1,"SMSSERVICES. for yourinclusive text credits, pls goto www.comuk.net login= 3qxj9 unsubscribe with STOP, no extra charge. help 08702840625.COMUK. 220-CM2 9AE",0.9920414,1,0.5,bigru_attention,42
+829,ham,0,"Sorry light turned green, I meant another friend wanted &lt;#&gt; worth but he may not be around",3.337675e-07,0,0.5,bigru_attention,42
+837,spam,1,Do you want 750 anytime any network mins 150 text and a NEW VIDEO phone for only five pounds per week call 08002888812 or reply for delivery tomorrow,0.9998956,1,0.5,bigru_attention,42
+846,ham,0,Meanwhile in the shit suite: xavier decided to give us &lt;#&gt; seconds of warning that samantha was coming over and is playing jay's guitar to impress her or some shit. Also I don't think doug realizes I don't live here anymore,3.2611276e-06,0,0.5,bigru_attention,42
+854,ham,0,AH POOR BABY!HOPE URFEELING BETTERSN LUV! PROBTHAT OVERDOSE OF WORK HEY GO CAREFUL SPK 2 U SN LOTS OF LOVEJEN XXX.,0.0098869195,0,0.5,bigru_attention,42
+857,ham,0,Going to take your babe out ?,0.00011994166,0,0.5,bigru_attention,42
+858,ham,0,Hai ana tomarrow am coming on morning. &lt;DECIMAL&gt; ill be there in sathy then we ll go to RTO office. Reply me after came to home.,6.3859015e-06,0,0.5,bigru_attention,42
+862,ham,0,Your brother is a genius,0.011101354,0,0.5,bigru_attention,42
+865,ham,0,Dude ive been seeing a lotta corvettes lately,0.012468152,0,0.5,bigru_attention,42
+866,spam,1,Congratulations ur awarded either a yrs supply of CDs from Virgin Records or a Mystery Gift GUARANTEED Call 09061104283 Ts&Cs www.smsco.net £1.50pm approx 3mins,0.9999541,1,0.5,bigru_attention,42
+867,ham,0,"Same here, but I consider walls and bunkers and shit important just because I never play on peaceful but I guess your place is high enough that it don't matter",7.1268028e-06,0,0.5,bigru_attention,42
+875,ham,0,Talk With Yourself Atleast Once In A Day...!!! Otherwise You Will Miss Your Best FRIEND In This WORLD...!!! -Shakespeare- SHESIL &lt;#&gt;,3.18446e-06,0,0.5,bigru_attention,42
+877,ham,0,Are you in castor? You need to see something,0.00020409649,0,0.5,bigru_attention,42
+893,ham,0,Nutter. Cutter. Ctter. Cttergg. Cttargg. Ctargg. Ctagg. ie you,1.4682109e-05,0,0.5,bigru_attention,42
+898,ham,0,"I'm used to it. I just hope my agents don't drop me since i've only booked a few things this year. This whole me in boston, them in nyc was an experiment.",9.711289e-07,0,0.5,bigru_attention,42
+914,ham,0,Ok lor but not too early. Me still having project meeting now.,4.615881e-06,0,0.5,bigru_attention,42
+919,ham,0,Hey you gave them your photo when you registered for driving ah? Tmr wanna meet at yck?,0.00040300237,0,0.5,bigru_attention,42
+921,ham,0,When u wana see it then,5.608665e-06,0,0.5,bigru_attention,42
+923,ham,0,It shall be fine. I have avalarr now. Will hollalater,2.5493326e-05,0,0.5,bigru_attention,42
+924,ham,0,She went to attend another two rounds today..but still did't reach home..,6.7666934e-07,0,0.5,bigru_attention,42
+927,ham,0,But I'm on a diet. And I ate 1 too many slices of pizza yesterday. Ugh I'm ALWAYS on a diet.,7.5598755e-06,0,0.5,bigru_attention,42
+929,ham,0,Oh all have to come ah?,3.351794e-05,0,0.5,bigru_attention,42
+931,ham,0,I'm really sorry i won't b able 2 do this friday.hope u can find an alternative.hope yr term's going ok:-),7.2509374e-06,0,0.5,bigru_attention,42
+938,ham,0,K:)k.are you in college?,1.2180067e-06,0,0.5,bigru_attention,42
+950,ham,0,Is that what time you want me to come?,2.923028e-06,0,0.5,bigru_attention,42
+960,ham,0,Where @,0.00010780647,0,0.5,bigru_attention,42
+967,ham,0,I am not sure about night menu. . . I know only about noon menu,1.5034261e-06,0,0.5,bigru_attention,42
+969,ham,0,Are you willing to go for aptitude class.,0.00023245912,0,0.5,bigru_attention,42
+974,ham,0,what is your account number?,0.00023391402,0,0.5,bigru_attention,42
+985,ham,0,Yo guess what I just dropped,3.992209e-06,0,0.5,bigru_attention,42
+986,ham,0,Carlos says he'll be at mu in &lt;#&gt; minutes,2.0350876e-07,0,0.5,bigru_attention,42
+991,ham,0,26th OF JULY,2.1263786e-05,0,0.5,bigru_attention,42
+993,ham,0,Up to ü... Ü wan come then come lor... But i din c any stripes skirt...,1.08463716e-07,0,0.5,bigru_attention,42
+994,ham,0,The Xmas story is peace.. The Xmas msg is love.. The Xmas miracle is jesus.. Hav a blessed month ahead &amp; wish U Merry Xmas...,8.6694445e-07,0,0.5,bigru_attention,42
+996,ham,0,Change again... It's e one next to escalator...,9.546999e-07,0,0.5,bigru_attention,42
+998,ham,0,Not a lot has happened here. Feels very quiet. Beth is at her aunts and charlie is working lots. Just me and helen in at the mo. How have you been?,3.8454964e-06,0,0.5,bigru_attention,42
+1001,ham,0,No..but heard abt tat..,5.560396e-07,0,0.5,bigru_attention,42
+1005,ham,0,Umma. Did she say anything,1.6555845e-05,0,0.5,bigru_attention,42
+1017,spam,1,FREE for 1st week! No1 Nokia tone 4 ur mob every week just txt NOKIA to 8007 Get txting and tell ur mates www.getzed.co.uk POBox 36504 W45WQ norm150p/tone 16+,0.99997723,1,0.5,bigru_attention,42
+1029,ham,0,"Lol you forgot it eh ? Yes, I'll bring it in babe",7.628159e-07,0,0.5,bigru_attention,42
+1039,ham,0,"Edison has rightly said, ""A fool can ask more questions than a wise man can answer"" Now you know why all of us are speechless during ViVa.. GM,GN,GE,GNT:-)",1.5238342e-05,0,0.5,bigru_attention,42
+1046,ham,0,"Come round, it's .",2.2634283e-06,0,0.5,bigru_attention,42
+1052,ham,0,Do u noe wat time e place dat sells 4d closes?,8.4880216e-05,0,0.5,bigru_attention,42
+1055,ham,0,HIYA COMIN 2 BRISTOL 1 ST WEEK IN APRIL. LES GOT OFF + RUDI ON NEW YRS EVE BUT I WAS SNORING.THEY WERE DRUNK! U BAK AT COLLEGE YET? MY WORK SENDS INK 2 BATH.,1.5233867e-05,0,0.5,bigru_attention,42
+1058,ham,0,Ard 515 like dat. Y?,5.698015e-06,0,0.5,bigru_attention,42
+1064,spam,1,We have new local dates in your area - Lots of new people registered in YOUR AREA. Reply DATE to start now! 18 only www.flirtparty.us REPLYS150,0.9995832,1,0.5,bigru_attention,42
+1090,ham,0,Goodmorning today i am late for &lt;DECIMAL&gt; min.,5.508124e-07,0,0.5,bigru_attention,42
+1096,ham,0,Ryder unsold.now gibbs.,2.5587025e-05,0,0.5,bigru_attention,42
+1102,ham,0,"Yeah go on then, bored and depressed sittin waitin for phone to ring... Hope the wind drops though, scary",1.4695614e-05,0,0.5,bigru_attention,42
+1108,ham,0,From someone not to smoke when every time I've smoked in the last two weeks is because of you calling or texting me that you wanted to smoke,4.6538676e-06,0,0.5,bigru_attention,42
+1113,ham,0,So that means you still think of teju,7.960379e-06,0,0.5,bigru_attention,42
+1126,spam,1,For taking part in our mobile survey yesterday! You can now have 500 texts 2 use however you wish. 2 get txts just send TXT to 80160 T&C www.txt43.com 1.50p,0.9999701,1,0.5,bigru_attention,42
+1128,ham,0,"Height of ""Oh shit....!!"" situation: A guy throws a luv letter on a gal but falls on her brothers head whos a gay,.;-):-D",5.6593486e-05,0,0.5,bigru_attention,42
+1130,ham,0,"So check your errors and if you had difficulties, do correction.",0.00025502907,0,0.5,bigru_attention,42
+1143,ham,0,Have you had a good day? Mine was really busy are you up to much tomorrow night?,0.00025506064,0,0.5,bigru_attention,42
+1147,ham,0,Babe ? I lost you ... :-(,7.191549e-07,0,0.5,bigru_attention,42
+1151,ham,0,(That said can you text him one more time?),0.00015206216,0,0.5,bigru_attention,42
+1154,spam,1,1000's of girls many local 2 u who r virgins 2 this & r ready 2 4fil ur every sexual need. Can u 4fil theirs? text CUTE to 69911(£1.50p. m),0.999796,1,0.5,bigru_attention,42
+1156,ham,0,"Sorry man, accidentally left my phone on silent last night and didn't check it til I got up",1.7308713e-06,0,0.5,bigru_attention,42
+1157,ham,0,Hey.. Something came up last min.. Think i wun be signing up tmr.. Hee,4.4188593e-07,0,0.5,bigru_attention,42
+1171,ham,0,"Yeah, we can probably swing by once my roommate finishes up with his girl",3.6112463e-06,0,0.5,bigru_attention,42
+1173,ham,0,Happy new years melody!,0.0002298339,0,0.5,bigru_attention,42
+1190,ham,0,In that case I guess I'll see you at campus lodge,2.2326956e-06,0,0.5,bigru_attention,42
+1200,ham,0,NEFT Transaction with reference number &lt;#&gt; for Rs. &lt;DECIMAL&gt; has been credited to the beneficiary account on &lt;#&gt; at &lt;TIME&gt; : &lt;#&gt;,3.9416864e-07,0,0.5,bigru_attention,42
+1213,ham,0,"Yo, the game almost over? Want to go to walmart soon",7.832301e-05,0,0.5,bigru_attention,42
+1221,spam,1,No. 1 Nokia Tone 4 ur mob every week! Just txt NOK to 87021. 1st Tone FREE ! so get txtin now and tell ur friends. 150p/tone. 16 reply HL 4info,0.99963284,1,0.5,bigru_attention,42
+1228,ham,0,So ü'll be submitting da project tmr rite?,3.062073e-05,0,0.5,bigru_attention,42
+1243,ham,0,Nobody can decide where to eat and dad wants Chinese,3.3400393e-05,0,0.5,bigru_attention,42
+1245,ham,0,Now? I'm going out 4 dinner soon..,3.9832907e-05,0,0.5,bigru_attention,42
+1267,ham,0,"Hey sorry I didntgive ya a a bellearlier hunny,just been in bedbut mite go 2 thepub l8tr if uwana mt up?loads a luv Jenxxx.",0.008021015,0,0.5,bigru_attention,42
+1271,ham,0,"Sorry chikku, my cell got some problem thts y i was nt able to reply u or msg u..",2.051663e-05,0,0.5,bigru_attention,42
+1285,ham,0,But if she.s drinkin i'm ok.,1.1328455e-06,0,0.5,bigru_attention,42
+1288,ham,0,"What do you do, my dog ? Must I always wait till the end of your day to have word from you ? Did you run out of time on your cell already?",8.8121145e-05,0,0.5,bigru_attention,42
+1289,ham,0,Happy new year to u too!,1.36193385e-05,0,0.5,bigru_attention,42
+1299,ham,0,Your daily text from me – a favour this time,0.029156039,0,0.5,bigru_attention,42
+1302,ham,0,I tot u reach liao. He said t-shirt.,3.0810716e-07,0,0.5,bigru_attention,42
+1305,ham,0,Your right! I'll make the appointment right now.,2.5656029e-05,0,0.5,bigru_attention,42
+1306,ham,0,Designation is software developer and may be she get chennai:),1.3899586e-05,0,0.5,bigru_attention,42
+1336,ham,0,"Sometimes we put walls around our hearts,not just to be safe from getting hurt.. But to find out who cares enough to break the walls &amp; get closer.. GOODNOON:)",6.082388e-06,0,0.5,bigru_attention,42
+1347,ham,0,Is it ok if I stay the night here? Xavier has a sleeping bag and I'm getting tired,6.465386e-06,0,0.5,bigru_attention,42
+1349,ham,0,"Nothing much, chillin at home. Any super bowl plan?",6.1349374e-07,0,0.5,bigru_attention,42
+1352,ham,0,Yo theres no class tmrw right?,9.899985e-06,0,0.5,bigru_attention,42
+1368,ham,0,"I don't know, same thing that's wrong everyso often, he panicks starts goin on bout not bein good enough ...",1.117662e-06,0,0.5,bigru_attention,42
+1371,ham,0,Hope you are feeling great. Pls fill me in. Abiola,5.397385e-07,0,0.5,bigru_attention,42
+1372,ham,0,I though we shd go out n have some fun so bar in town or something – sound ok?,4.0459836e-06,0,0.5,bigru_attention,42
+1373,ham,0,"1) Go to write msg 2) Put on Dictionary mode 3)Cover the screen with hand, 4)Press &lt;#&gt; . 5)Gently remove Ur hand.. Its interesting..:)",6.6868984e-06,0,0.5,bigru_attention,42
+1379,ham,0,"Ya tel, wats ur problem..",5.6022823e-06,0,0.5,bigru_attention,42
+1381,ham,0,i dnt wnt to tlk wid u,1.2373455e-06,0,0.5,bigru_attention,42
+1383,ham,0,Its ok my arm is feeling weak cuz i got a shot so we can go another time,6.559368e-07,0,0.5,bigru_attention,42
+1391,ham,0,"I wonder how you got online, my love ? Had you gone to the net cafe ? Did you get your phone recharged ? Were you on a friends net ? I think of you, boytoy",4.5121596e-06,0,0.5,bigru_attention,42
+1396,ham,0,Thats cool! I am a gentleman and will treat you with dignity and respect.,7.5502203e-06,0,0.5,bigru_attention,42
+1402,ham,0,Kaiez... Enjoy ur tuition... Gee... Thk e second option sounds beta... I'll go yan jiu den msg u...,2.6676383e-07,0,0.5,bigru_attention,42
+1406,ham,0,K..k..any special today?,3.3856674e-07,0,0.5,bigru_attention,42
+1414,spam,1,Dear U've been invited to XCHAT. This is our final attempt to contact u! Txt CHAT to 86688 150p/MsgrcvdHG/Suite342/2Lands/Row/W1J6HL LDN 18 yrs,0.99992025,1,0.5,bigru_attention,42
+1430,spam,1,For sale - arsenal dartboard. Good condition but no doubles or trebles!,0.00027306876,0,0.5,bigru_attention,42
+1434,ham,0,You intrepid duo you! Have a great time and see you both soon.,0.00012470591,0,0.5,bigru_attention,42
+1445,ham,0,Those ducking chinchillas,0.0002293479,0,0.5,bigru_attention,42
+1446,ham,0,I am in a marriage function,3.1504171e-06,0,0.5,bigru_attention,42
+1465,ham,0,Wat makes u thk i'll fall down. But actually i thk i'm quite prone 2 falls. Lucky my dad at home i ask him come n fetch me already.,1.1923002e-07,0,0.5,bigru_attention,42
+1466,spam,1,"YOU 07801543489 are guaranteed the latests Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word:COLLECT to No:83355! TC-LLC NY-USA 150p/Mt msgrcvd18+",0.9999442,1,0.5,bigru_attention,42
+1470,ham,0,"7 wonders in My WORLD 7th You 6th Ur style 5th Ur smile 4th Ur Personality 3rd Ur Nature 2nd Ur SMS and 1st ""Ur Lovely Friendship""... good morning dear",0.0007649569,0,0.5,bigru_attention,42
+1471,ham,0,Take some small dose tablet for fever,3.7637306e-05,0,0.5,bigru_attention,42
+1492,spam,1,"Your account has been credited with 500 FREE Text Messages. To activate, just txt the word: CREDIT to No: 80488 T&Cs www.80488.biz",0.99997044,1,0.5,bigru_attention,42
+1500,spam,1,"SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO",0.9268396,1,0.5,bigru_attention,42
+1502,spam,1,"HOT LIVE FANTASIES call now 08707509020 Just 20p per min NTT Ltd, PO Box 1327 Croydon CR9 5WB 0870 is a national rate call",0.99996173,1,0.5,bigru_attention,42
+1510,ham,0,When u love someone Dont make them to love u as much as u do. But Love them so much that they dont want to be loved by anyone except you... Gud nit.,6.951203e-07,0,0.5,bigru_attention,42
+1514,ham,0,Hows the champ just leaving glasgow!,8.346985e-05,0,0.5,bigru_attention,42
+1516,ham,0,I wonder if you'll get this text?,1.0001781e-05,0,0.5,bigru_attention,42
+1518,spam,1,Our brand new mobile music service is now live. The free music player will arrive shortly. Just install on your phone to browse content from the top artists.,0.9454762,1,0.5,bigru_attention,42
+1529,ham,0,Hey what happen de. Are you alright.,3.653494e-05,0,0.5,bigru_attention,42
+1538,ham,0,All sounds good. Fingers . Makes it difficult to type,3.231121e-06,0,0.5,bigru_attention,42
+1539,ham,0,Midnight at the earliest,3.5900957e-05,0,0.5,bigru_attention,42
+1540,ham,0,You're not sure that I'm not trying to make xavier smoke because I don't want to smoke after being told I smoke too much?,2.7885116e-07,0,0.5,bigru_attention,42
+1546,ham,0,"Good afternoon, my love ! Any job prospects ? Are you missing me ? What do you do ? Are you being lazy and bleak, hmmm ? Or happy and filled with my love ?",2.586748e-05,0,0.5,bigru_attention,42
+1564,ham,0,Get ready to put on your excellent sub face :),0.00020756143,0,0.5,bigru_attention,42
+1565,ham,0,Tmrw. Im finishing 9 doors,1.3261567e-06,0,0.5,bigru_attention,42
+1571,ham,0,No:-)i got rumour that you going to buy apartment in chennai:-),2.4872386e-06,0,0.5,bigru_attention,42
+1575,ham,0,My sis is catching e show in e afternoon so i'm not watching w her. So c u wan 2 watch today or tmr lor.,1.7104159e-06,0,0.5,bigru_attention,42
+1579,ham,0,How to Make a girl Happy? It's not at all difficult to make girls happy. U only need to be... 1. A friend 2. Companion 3. Lover 4. Chef . . . &lt;#&gt; . Good listener &lt;#&gt; . Organizer &lt;#&gt; . Good boyfriend &lt;#&gt; . Very clean &lt;#&gt; . Sympathetic &lt;#&gt; . Athletic &lt;#&gt; . Warm . . . &lt;#&gt; . Courageous &lt;#&gt; . Determined &lt;#&gt; . True &lt;#&gt; . Dependable &lt;#&gt; . Intelligent . . . &lt;#&gt; . Psychologist &lt;#&gt; . Pest exterminator &lt;#&gt; . Psychiatrist &lt;#&gt; . Healer . . &lt;#&gt; . Stylist &lt;#&gt; . Driver . . Aaniye pudunga venaam..,5.9651495e-07,0,0.5,bigru_attention,42
+1587,ham,0,There are no other charges after transfer charges and you can withdraw anyhow you like,0.003443318,0,0.5,bigru_attention,42
+1592,ham,0,That's my honeymoon outfit. :),9.2604535e-07,0,0.5,bigru_attention,42
+1600,ham,0,"Yeah probably, I still gotta check out with leo",1.0008977e-05,0,0.5,bigru_attention,42
+1602,ham,0,Carlos is taking his sweet time as usual so let me know when you and patty are done/want to smoke and I'll tell him to haul ass,0.00012386483,0,0.5,bigru_attention,42
+1603,ham,0,Ok pa. Nothing problem:-),4.1649287e-06,0,0.5,bigru_attention,42
+1606,ham,0,When you came to hostel.,1.793334e-05,0,0.5,bigru_attention,42
+1641,ham,0,"Alright, we're all set here, text the man",0.00014573384,0,0.5,bigru_attention,42
+1643,ham,0,Sleeping nt feeling well,2.1206415e-05,0,0.5,bigru_attention,42
+1649,ham,0,If u laugh really loud.. If u talk spontaneously.. If u dont care what others feel.. U are probably with your dear &amp; best friends.. GOODEVENING Dear..:),3.0440813e-07,0,0.5,bigru_attention,42
+1665,ham,0,Ü v ma fan...,2.7396933e-07,0,0.5,bigru_attention,42
+1666,ham,0,Dunno cos i was v late n when i reach they inside already... But we ate spageddies lor... It's e gals who r laughing at me lor...,2.8502947e-07,0,0.5,bigru_attention,42
+1672,ham,0,Glad to see your reply.,0.020475335,0,0.5,bigru_attention,42
+1674,spam,1,Monthly password for wap. mobsi.com is 391784. Use your wap phone not PC.,0.6031789,1,0.5,bigru_attention,42
+1678,ham,0,Lol where do u come up with these ideas?,9.1315105e-06,0,0.5,bigru_attention,42
+1706,ham,0,Yun ah.now ü wkg where?btw if ü go nus sc. Ü wana specialise in wad?,0.006620321,0,0.5,bigru_attention,42
+1718,spam,1,WOW! The Boys R Back. TAKE THAT 2007 UK Tour. Win VIP Tickets & pre-book with VIP Club. Txt CLUB to 81303. Trackmarque Ltd info@vipclub4u.,0.9982095,1,0.5,bigru_attention,42
+1720,ham,0,Then u better go sleep.. Dun disturb u liao.. U wake up then msg me lor..,7.891634e-08,0,0.5,bigru_attention,42
+1723,ham,0,Thought praps you meant another one. Goodo! I'll look tomorrow,0.00012401221,0,0.5,bigru_attention,42
+1726,ham,0,You know there is. I shall speak to you in &lt;#&gt; minutes then,3.9310999e-07,0,0.5,bigru_attention,42
+1741,spam,1,UR GOING 2 BAHAMAS! CallFREEFONE 08081560665 and speak to a live operator to claim either Bahamas cruise of£2000 CASH 18+only. To opt out txt X to 07786200117,0.9999819,1,0.5,bigru_attention,42
+1761,ham,0,Nt yet chikku..simple habba..hw abt u?,2.405538e-06,0,0.5,bigru_attention,42
+1765,spam,1,Hi 07734396839 IBH Customer Loyalty Offer: The NEW NOKIA6600 Mobile from ONLY £10 at TXTAUCTION!Txt word:START to No:81151 & get Yours Now!4T&,0.9999653,1,0.5,bigru_attention,42
+1769,ham,0,How. Its a little difficult but its a simple way to enter this place,1.690019e-05,0,0.5,bigru_attention,42
+1782,ham,0,";-( oh well, c u later",1.01396945e-05,0,0.5,bigru_attention,42
+1786,ham,0,I dun believe u. I thk u told him.,1.4913066e-07,0,0.5,bigru_attention,42
+1789,ham,0,Arun can u transfr me d amt,1.3845867e-06,0,0.5,bigru_attention,42
+1799,ham,0,That one week leave i put know that time. Why.,2.4123352e-07,0,0.5,bigru_attention,42
+1801,ham,0,excellent. I spent &lt;#&gt; years in the Air Force. Iraq and afghanistan. I am stable and honest. do you like traveling?,2.4737403e-06,0,0.5,bigru_attention,42
+1830,spam,1,"Hottest pics straight to your phone!! See me getting Wet and Wanting, just for you xx Text PICS to 89555 now! txt costs 150p textoperator g696ga 18 XxX",0.9999933,1,0.5,bigru_attention,42
+1837,ham,0,Are you wet right now?,2.6907337e-05,0,0.5,bigru_attention,42
+1862,ham,0,Aiyah then i wait lor. Then u entertain me. Hee...,1.0320703e-07,0,0.5,bigru_attention,42
+1874,spam,1,You have WON a guaranteed £1000 cash or a £2000 prize.To claim yr prize call our customer service representative on,0.9999957,1,0.5,bigru_attention,42
+1887,spam,1,Dear 0776xxxxxxx U've been invited to XCHAT. This is our final attempt to contact u! Txt CHAT to 86688 150p/MsgrcvdHG/Suite342/2Lands/Row/W1J6HL LDN 18yrs,0.99992764,1,0.5,bigru_attention,42
+1896,ham,0,"Uh, heads up we don't have THAT much left",2.8772886e-06,0,0.5,bigru_attention,42
+1950,ham,0,Wait 2 min..stand at bus stop,1.1504697e-05,0,0.5,bigru_attention,42
+1956,ham,0,"Aight I'll grab something to eat too, text me when you're back at mu",7.2725097e-06,0,0.5,bigru_attention,42
+1965,ham,0,"Honeybee Said: *I'm d Sweetest in d World* God Laughed &amp; Said: *Wait,U Havnt Met d Person Reading This Msg* MORAL: Even GOD Can Crack Jokes! GM+GN+GE+GN:)",0.00031635788,0,0.5,bigru_attention,42
+1971,ham,0,Nvm it's ok...,1.6785046e-06,0,0.5,bigru_attention,42
+1972,ham,0,Enjoy ur life. . Good night,3.0621766e-06,0,0.5,bigru_attention,42
+1976,ham,0,Delhi and chennai still silent.,2.8713825e-05,0,0.5,bigru_attention,42
+1985,spam,1,Urgent! Please call 09061743810 from landline. Your ABTA complimentary 4* Tenerife Holiday or #5000 cash await collection SAE T&Cs Box 326 CW25WX 150 ppm,0.9999927,1,0.5,bigru_attention,42
+1987,ham,0,S..antha num corrct dane,0.0010060079,0,0.5,bigru_attention,42
+1991,ham,0,HI DARLIN IVE JUST GOT BACK AND I HAD A REALLY NICE NIGHT AND THANKS SO MUCH FOR THE LIFT SEE U TOMORROW XXX,4.5121683e-06,0,0.5,bigru_attention,42
+1999,ham,0,"Well, I have to leave for my class babe ... You never came back to me ... :-( ... Hope you have a nice sleep, my love",3.55824e-07,0,0.5,bigru_attention,42
+2010,ham,0,"I can't keep going through this. It was never my intention to run you out, but if you choose to do that rather than keep the room clean so *I* don't have to say no to visitors, then maybe that's the best choice. Yes, I wanted you to be embarassed, so maybe you'd feel for once how I feel when i have a friend who wants to drop buy and i have to say no, as happened this morning. I've tried everything. I don't know what else to do.",4.0439405e-05,0,0.5,bigru_attention,42
+2015,ham,0,Ambrith..madurai..met u in arun dha marrge..remembr?,1.7245808e-06,0,0.5,bigru_attention,42
+2016,ham,0,Just re read it and I have no shame but tell me how he takes it and if he runs I will blame u 4 ever!! Not really 4 ever just a long time,2.081854e-06,0,0.5,bigru_attention,42
+2026,ham,0,"Yes obviously, but you are the eggs-pert and the potato head... Speak soon!",2.8180816e-06,0,0.5,bigru_attention,42
+2027,ham,0,"Nah man, my car is meant to be crammed full of people",7.475885e-06,0,0.5,bigru_attention,42
+2028,ham,0,No got new job at bar in airport on satsgettin 4.47per hour but means no lie in! keep in touch,4.718512e-06,0,0.5,bigru_attention,42
+2030,ham,0,Thanx but my birthday is over already.,2.2894296e-06,0,0.5,bigru_attention,42
+2040,ham,0,"Dont pack what you can buy at any store.like cereals. If you must pack food, pack gari or something 9ja that you will miss.",7.9336934e-07,0,0.5,bigru_attention,42
+2045,ham,0,I can send you a pic if you like :),1.6511052e-06,0,0.5,bigru_attention,42
+2048,ham,0,No de. But call me after some time. Ill tell you k,1.0804164e-06,0,0.5,bigru_attention,42
+2066,ham,0,Cos daddy arranging time c wat time fetch ü mah...,2.3514233e-06,0,0.5,bigru_attention,42
+2078,ham,0,Hey hun-onbus goin 2 meet him. He wants 2go out 4a meal but I donyt feel like it cuz have 2 get last bus home!But hes sweet latelyxxx,0.00083913526,0,0.5,bigru_attention,42
+2088,ham,0,"alright babe, justthought id sayhey! how u doin?nearly the endof me wk offdam nevamind!We will have 2Hook up sn if uwant m8? loveJen x.",7.825017e-06,0,0.5,bigru_attention,42
+2089,spam,1,Well done ENGLAND! Get the official poly ringtone or colour flag on yer mobile! text TONE or FLAG to 84199 NOW! Opt-out txt ENG STOP. Box39822 W111WX £1.50,0.9999541,1,0.5,bigru_attention,42
+2090,ham,0,"No i'm not. I can't give you everything you want and need. You actually could do better for yourself on yor own--you've got more money than i do. I can't get work, i can't get a man, i can't pay the rent, i can't even fill my fucking gas tank. yes, i'm stressed and depressed. I didn't even call home for thanksgiving cuz i'll have to tell them i,m up to nothing.",2.1787596e-06,0,0.5,bigru_attention,42
+2114,ham,0,"Yeah, don't go to bed, I'll be back before midnight",3.1342408e-06,0,0.5,bigru_attention,42
+2122,ham,0,In xam hall boy asked girl Tell me the starting term for dis answer I can den manage on my own After lot of hesitation n lookin around silently she said THE! intha ponnungale ipaditan;),2.7109683e-05,0,0.5,bigru_attention,42
+2141,ham,0,After the drug she will be able to eat.,7.786064e-06,0,0.5,bigru_attention,42
+2150,ham,0,Waaaat?? Lololo ok next time then!,7.943943e-05,0,0.5,bigru_attention,42
+2162,ham,0,Is she replying. Has boye changed his phone number,2.2856751e-05,0,0.5,bigru_attention,42
+2174,ham,0,"Hiya, had a good day? Have you spoken to since the weekend?",2.802874e-05,0,0.5,bigru_attention,42
+2193,ham,0,Congrats ! Treat pending.i am not on mail for 2 days.will mail once thru.Respect mother at home.check mails.,1.8442294e-06,0,0.5,bigru_attention,42
+2202,ham,0,"A boy was late 2 home. His father: ""POWER OF FRNDSHIP""",9.651869e-06,0,0.5,bigru_attention,42
+2218,ham,0,* Will have two more cartons off u and is very pleased with shelves,0.0062258583,0,0.5,bigru_attention,42
+2230,ham,0,haha but no money leh... Later got to go for tuition... Haha and looking for empty slots for driving lessons,1.2038361e-05,0,0.5,bigru_attention,42
+2231,ham,0,"Hey... Thk we juz go accordin to wat we discussed yest lor, except no kb on sun... Cos there's nt much lesson to go if we attend kb on sat...",3.0636113e-07,0,0.5,bigru_attention,42
+2232,ham,0,"K, wen ur free come to my home and also tel vikky i hav sent mail to him also.. Better come evening il be free today aftr 6pm..:-)",1.3355005e-06,0,0.5,bigru_attention,42
+2233,ham,0,Nothing just getting msgs by dis name wit different no's..,7.4401732e-06,0,0.5,bigru_attention,42
+2236,ham,0,"Si.como no?!listened2the plaid album-quite gd&the new air1 which is hilarious-also boughtbraindancea comp.ofstuff on aphexs ;abel,u hav2hear it!c u sn xxxx",0.058374144,0,0.5,bigru_attention,42
+2237,ham,0,Pls tell nelson that the bb's are no longer comin. The money i was expecting aint coming,4.6987847e-07,0,0.5,bigru_attention,42
+2245,ham,0,No management puzzeles.,3.7451482e-06,0,0.5,bigru_attention,42
+2253,ham,0,Den wat will e schedule b lk on sun?,6.4943146e-05,0,0.5,bigru_attention,42
+2258,ham,0,Here got lots of hair dresser fr china.,1.4066335e-06,0,0.5,bigru_attention,42
+2263,ham,0,It should take about &lt;#&gt; min,6.9774643e-07,0,0.5,bigru_attention,42
+2270,ham,0,Haha i think i did too,1.0015826e-07,0,0.5,bigru_attention,42
+2276,ham,0,Is that on the telly? No its Brdget Jones!,9.504796e-05,0,0.5,bigru_attention,42
+2278,ham,0,Hello! How r u? Im bored. Inever thought id get bored with the tv but I am. Tell me something exciting has happened there? Anything! =/,1.9600026e-05,0,0.5,bigru_attention,42
+2280,ham,0,"Sorry, I'll call later in meeting",2.680545e-06,0,0.5,bigru_attention,42
+2283,ham,0,Whom you waited for yesterday,9.2082264e-05,0,0.5,bigru_attention,42
+2291,ham,0,"HEY THERE BABE, HOW U DOIN? WOT U UP 2 2NITE LOVE ANNIE X.",1.6518328e-06,0,0.5,bigru_attention,42
+2292,ham,0,Remind me how to get there and I shall do so,9.631563e-07,0,0.5,bigru_attention,42
+2297,spam,1,<Forwarded from 21870000>Hi - this is your Mailbox Messaging SMS alert. You have 4 messages. You have 21 matches. Please call back on 09056242159 to retrieve your messages and matches,0.99983656,1,0.5,bigru_attention,42
+2302,ham,0,"&lt;#&gt; , that's all? Guess that's easy enough",1.0295719e-06,0,0.5,bigru_attention,42
+2316,ham,0,That's significant but dont worry.,3.8901356e-07,0,0.5,bigru_attention,42
+2319,ham,0,On the way to office da..,6.220514e-06,0,0.5,bigru_attention,42
+2328,spam,1,"URGENT! Your mobile number *************** WON a £2000 Bonus Caller prize on 10/06/03! This is the 2nd attempt to reach you! Call 09066368753 ASAP! Box 97N7QP, 150ppm",0.99998736,1,0.5,bigru_attention,42
+2330,ham,0,Am surfing online store. For offers do you want to buy any thing.,7.339649e-06,0,0.5,bigru_attention,42
+2347,ham,0,Its posible dnt live in &lt;#&gt; century cm frwd n thnk different,2.028528e-06,0,0.5,bigru_attention,42
+2353,ham,0,Thats cool. How was your day?,4.1897797e-06,0,0.5,bigru_attention,42
+2382,ham,0,"Best line said in Love: . ""I will wait till the day I can forget u Or The day u realize that u cannot forget me.""... Gn",4.7488618e-07,0,0.5,bigru_attention,42
+2392,ham,0,PICK UR FONE UP NOW U DUMB?,3.2037366e-05,0,0.5,bigru_attention,42
+2398,ham,0,Neshanth..tel me who r u?,3.0754604e-06,0,0.5,bigru_attention,42
+2402,spam,1,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),0.018245947,0,0.5,bigru_attention,42
+2406,ham,0,I'm meeting Darren...,7.438332e-07,0,0.5,bigru_attention,42
+2407,ham,0,"One of best dialogue in cute reltnship..!! ""Wen i Die, Dont Come Near My Body..!! Bcoz My Hands May Not Come 2 Wipe Ur Tears Off That Time..!Gud ni8",3.2053202e-07,0,0.5,bigru_attention,42
+2411,ham,0,Ok... Thanx... Gd nite 2 ü too...,1.2371751e-07,0,0.5,bigru_attention,42
+2414,ham,0,Lol please do. Actually send a pic of yourself right now. I wanna see. Pose with a comb and hair dryer or something.,1.4080241e-05,0,0.5,bigru_attention,42
+2420,spam,1,SMS SERVICES For your inclusive text credits pls gotto www.comuk.net login 3qxj9 unsubscribe with STOP no extra charge help 08702840625 comuk.220cm2 9AE,0.99988115,1,0.5,bigru_attention,42
+2425,ham,0,Oh k k:)but he is not a big hitter.anyway good,1.2380207e-06,0,0.5,bigru_attention,42
+2426,ham,0,Hey!!! I almost forgot ... Happy B-day babe ! I love ya!!,7.0356907e-07,0,0.5,bigru_attention,42
+2439,ham,0,I not busy juz dun wan 2 go so early.. Hee..,5.376609e-07,0,0.5,bigru_attention,42
+2443,ham,0,I donno if they are scorable,0.00067901146,0,0.5,bigru_attention,42
+2450,ham,0,Then she dun believe wat?,5.2228393e-06,0,0.5,bigru_attention,42
+2461,ham,0,i cant talk to you now.i will call when i can.dont keep calling.,3.185649e-07,0,0.5,bigru_attention,42
+2470,ham,0,* Am on my way,1.4265096e-06,0,0.5,bigru_attention,42
+2471,ham,0,Eat at old airport road... But now 630 oredi... Got a lot of pple...,1.3019358e-07,0,0.5,bigru_attention,42
+2472,ham,0,"sry can't talk on phone, with parents",8.389277e-05,0,0.5,bigru_attention,42
+2475,ham,0,"Princess, i like to make love &lt;#&gt; times per night. Hope thats not a problem!",6.1427414e-07,0,0.5,bigru_attention,42
+2476,ham,0,Mm i am on the way to railway,5.8779465e-06,0,0.5,bigru_attention,42
+2482,ham,0,K.:)do it at evening da:)urgent:),1.1319546e-06,0,0.5,bigru_attention,42
+2483,ham,0,Pansy! You've been living in a jungle for two years! Its my driving you should be more worried about!,0.00049895013,0,0.5,bigru_attention,42
+2488,ham,0,K ill drink.pa then what doing. I need srs model pls send it to my mail id pa.,4.9658036e-07,0,0.5,bigru_attention,42
+2492,ham,0,"Greetings me, ! Consider yourself excused.",2.1104638e-06,0,0.5,bigru_attention,42
+2503,ham,0,"Ola would get back to you maybe not today but I ve told him you can be his direct link in the US in getting cars he bids for online, you arrange shipping and you get a cut. Or U????? For a partnership where U????? Invest money for shipping and he takes care of the rest!U??Wud b self reliant soon dnt worry",0.0001482046,0,0.5,bigru_attention,42
+2504,ham,0,Fwiw the reason I'm only around when it's time to smoke is that because of gas I can only afford to be around when someone tells me to be and that apparently only happens when somebody wants to light up,1.0576717e-06,0,0.5,bigru_attention,42
+2542,ham,0,I dont. Can you send it to me. Plus how's mode.,3.2968214e-07,0,0.5,bigru_attention,42
+2553,ham,0,"Oh fine, I'll be by tonight",4.1913145e-06,0,0.5,bigru_attention,42
+2569,ham,0,Hey. For me there is no leave on friday. Wait i will ask my superior and tell you..,1.920814e-07,0,0.5,bigru_attention,42
+2576,ham,0,Now thats going to ruin your thesis!,0.007716993,0,0.5,bigru_attention,42
+2577,ham,0,In sch but neva mind u eat 1st lor..,7.631879e-06,0,0.5,bigru_attention,42
+2580,ham,0,I dunno until when... Lets go learn pilates...,1.9140793e-07,0,0.5,bigru_attention,42
+2588,ham,0,"Aight, see you in a bit",7.9770225e-06,0,0.5,bigru_attention,42
+2591,ham,0,Lol I have to take it. member how I said my aunt flow didn't visit for 6 months? It's cause I developed ovarian cysts. Bc is the only way to shrink them.,4.335898e-06,0,0.5,bigru_attention,42
+2603,ham,0,So when you gonna get rimac access,7.2846365e-06,0,0.5,bigru_attention,42
+2608,ham,0,:-) yeah! Lol. Luckily i didn't have a starring role like you!,1.9912035e-05,0,0.5,bigru_attention,42
+2624,ham,0,I'm coming home 4 dinner.,5.264204e-06,0,0.5,bigru_attention,42
+2627,ham,0,Unni thank you dear for the recharge..Rakhesh,1.7148834e-05,0,0.5,bigru_attention,42
+2633,ham,0,I WILL CAL YOU SIR. In meeting,1.2382675e-06,0,0.5,bigru_attention,42
+2640,ham,0,Why she wants to talk to me,0.00020205294,0,0.5,bigru_attention,42
+2641,ham,0,Pandy joined 4w technologies today.he got job..,9.304485e-06,0,0.5,bigru_attention,42
+2642,spam,1,"You are guaranteed the latest Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word: COLLECT to No: 83355! IBHltd LdnW15H 150p/Mtmsgrcvd18",0.9999491,1,0.5,bigru_attention,42
+2648,ham,0,"It,,s a taxt massage....tie-pos argh ok! Lool!",1.686371e-05,0,0.5,bigru_attention,42
+2656,ham,0,Great! I have to run now so ttyl!,6.6139386e-05,0,0.5,bigru_attention,42
+2662,ham,0,Do you know when dad will be back?,1.4915961e-05,0,0.5,bigru_attention,42
+2668,ham,0,Why de. You looking good only:-)..,5.659429e-06,0,0.5,bigru_attention,42
+2680,spam,1,"New Tones This week include: 1)McFly-All Ab.., 2) Sara Jorge-Shock.. 3) Will Smith-Switch.. To order follow instructions on next message",0.022343956,0,0.5,bigru_attention,42
+2682,ham,0,I'm on da bus going home...,3.6502578e-07,0,0.5,bigru_attention,42
+2689,ham,0,Yes I know the cheesy songs from frosty the snowman :),6.748636e-05,0,0.5,bigru_attention,42
+2691,spam,1,sports fans - get the latest sports news str* 2 ur mobile 1 wk FREE PLUS a FREE TONE Txt SPORT ON to 8007 www.getzed.co.uk 0870141701216+ norm 4txt/120p,0.9999896,1,0.5,bigru_attention,42
+2698,ham,0,Can you use foreign stamps for whatever you send them off for?,3.2733344e-05,0,0.5,bigru_attention,42
+2715,ham,0,I am thinking of going down to reg for pract lessons.. Flung my advance.. Haha wat time u going?,1.9871527e-07,0,0.5,bigru_attention,42
+2739,ham,0,"I sent you the prices and do you mean the &lt;#&gt; g,",1.5508806e-05,0,0.5,bigru_attention,42
+2744,ham,0,But my family not responding for anything. Now am in room not went to home for diwali but no one called me and why not coming. It makes me feel like died.,1.2624912e-06,0,0.5,bigru_attention,42
+2754,ham,0,"Derp. Which is worse, a dude who always wants to party or a dude who files a complaint about the three drug abusers he lives with",0.014253754,0,0.5,bigru_attention,42
+2759,ham,0,What time. I‘m out until prob 3 or so,2.7216383e-06,0,0.5,bigru_attention,42
+2780,ham,0,Well I might not come then...,6.444134e-08,0,0.5,bigru_attention,42
+2793,ham,0,Well there's still a bit left if you guys want to tonight,2.3211269e-06,0,0.5,bigru_attention,42
+2795,ham,0,"The affidavit says &lt;#&gt; E Twiggs St, division g, courtroom &lt;#&gt; , &lt;TIME&gt; AM. I'll double check and text you again tomorrow",1.7965015e-06,0,0.5,bigru_attention,42
+2819,ham,0,Thk some of em find wtc too far... Weiyi not goin... E rest i dunno yet... R ur goin 4 dinner den i might b able to join...,3.130663e-07,0,0.5,bigru_attention,42
+2820,ham,0,Don't forget who owns you and who's private property you are ... And be my good boy always .. *passionate kiss*,3.7376017e-06,0,0.5,bigru_attention,42
+2845,ham,0,Today iZ Yellow rose day. If u love my frndship give me 1 misscall &amp; send this to ur frndZ &amp; See how many miss calls u get. If u get 6missed U marry ur Lover.,4.4893377e-06,0,0.5,bigru_attention,42
+2868,ham,0,"Mum, i've sent you many many messages since i got here. I just want to know that you are actually getting them. Do enjoy the rest of your day.",3.8092443e-07,0,0.5,bigru_attention,42
+2872,ham,0,I actually did for the first time in a while. I went to bed not too long after i spoke with you. Woke up at 7. How was your night?,4.4786714e-07,0,0.5,bigru_attention,42
+2875,ham,0,Crucify is c not s. You should have told me earlier.,5.165971e-06,0,0.5,bigru_attention,42
+2878,ham,0,twenty past five he said will this train have been to durham already or not coz i am in a reserved seat,0.0010643633,0,0.5,bigru_attention,42
+2883,ham,0,Hi Harish's rent has been transfred to ur Acnt.,0.00010011555,0,0.5,bigru_attention,42
+2885,ham,0,Cbe is really good nowadays:)lot of shop and showrooms:)city is shaping good.,0.0003419272,0,0.5,bigru_attention,42
+2897,spam,1,"pdate_Now - Double mins and 1000 txts on Orange tariffs. Latest Motorola, SonyEricsson & Nokia & Bluetooth FREE! Call MobileUpd8 on 08000839402 or call2optout/!YHL",0.9999664,1,0.5,bigru_attention,42
+2900,ham,0,"Aight, I should be there by 8 at the latest, probably closer to 7. Are jay and tyler down or should we just do two trips?",3.045352e-06,0,0.5,bigru_attention,42
+2906,ham,0,"Ha. You don‘t know either. I did a a clever but simple thing with pears the other day, perfect for christmas.",1.2909403e-05,0,0.5,bigru_attention,42
+2908,ham,0,ALRITE,4.2899715e-05,0,0.5,bigru_attention,42
+2909,ham,0,Why must we sit around and wait for summer days to celebrate. Such a magical sight when the worlds dressed in white. Oooooh let there be snow.,4.15332e-05,0,0.5,bigru_attention,42
+2911,ham,0,How do you guys go to see movies on your side.,0.00022905113,0,0.5,bigru_attention,42
+2914,ham,0,Kindly send some one to our flat before &lt;DECIMAL&gt; today.,2.742035e-06,0,0.5,bigru_attention,42
+2915,spam,1,Sorry! U can not unsubscribe yet. THE MOB offer package has a min term of 54 weeks> pls resubmit request after expiry. Reply THEMOB HELP 4 more info,0.002163318,0,0.5,bigru_attention,42
+2928,ham,0,Ok... U enjoy ur shows...,1.785119e-07,0,0.5,bigru_attention,42
+2936,ham,0,"Yeah, we got one lined up for us",1.4404962e-06,0,0.5,bigru_attention,42
+2957,ham,0,Yes there were many sweets,0.0005632881,0,0.5,bigru_attention,42
+2961,ham,0,Sir send to group mail check it.,1.6560709e-05,0,0.5,bigru_attention,42
+2967,ham,0,"Are you being good, baby? :)",2.9908963e-06,0,0.5,bigru_attention,42
+2975,ham,0,"I'll text carlos and let you know, hang on",0.0003704519,0,0.5,bigru_attention,42
+2980,spam,1,"Xmas Offer! Latest Motorola, SonyEricsson & Nokia & FREE Bluetooth or DVD! Double Mins & 1000 Txt on Orange. Call MobileUpd8 on 08000839402 or call2optout/4QF2",0.999967,1,0.5,bigru_attention,42
+2981,ham,0,What u mean u almost done? Done wif sleeping? But i tot u going to take a nap.. Yup i send her liao so i'm picking her up at ard 4 smth lor..,8.2026895e-07,0,0.5,bigru_attention,42
+2983,ham,0,"Tonight? Yeah, I'd be down for that",2.1432232e-05,0,0.5,bigru_attention,42
+3001,ham,0,Id onluy matters when getting on from offcampus,0.00011025398,0,0.5,bigru_attention,42
+3007,ham,0,Also hi wesley how've you been,0.00017679403,0,0.5,bigru_attention,42
+3017,ham,0,"&lt;#&gt; is fast approaching. So, Wish u a very Happy New Year Happy Sankranti Happy republic day Happy Valentines Day Happy Shivratri Happy Ugadi Happy Fools day Happy May Day Happy Independence Day, Happy Friendship,Mother,Father,Teachers,Childrens Day, &amp; HAPPY BIRTHDAY 4 U. Happy Ganesh festival Happy Dasara Happy Diwali Happy Christmas &lt;#&gt; Good Mornings Afternoons, Evenings Nights. RememberI AM the first to WISHING U ALL THESE...your's Raj",3.745759e-06,0,0.5,bigru_attention,42
+3023,ham,0,How dare you change my ring,5.868011e-07,0,0.5,bigru_attention,42
+3028,ham,0,You still at the game?,4.857344e-06,0,0.5,bigru_attention,42
+3030,ham,0,What is your record for one night? :),0.0002956858,0,0.5,bigru_attention,42
+3035,ham,0,Get ready for &lt;#&gt; inches of pleasure...,2.9368942e-07,0,0.5,bigru_attention,42
+3042,ham,0,Aight what time you want me to come up?,3.7379014e-06,0,0.5,bigru_attention,42
+3044,ham,0,Your bill at 3 is £33.65 so thats not bad!,0.001235838,0,0.5,bigru_attention,42
+3048,ham,0,"Ok. Not much to do here though. H&M Friday, cant wait. Dunno wot the hell im gonna do for another 3 weeks! Become a slob- oh wait, already done that!",5.9401423e-06,0,0.5,bigru_attention,42
+3058,ham,0,Just woke up. Yeesh its late. But I didn't fall asleep til &lt;#&gt; am :/,5.2451634e-07,0,0.5,bigru_attention,42
+3082,ham,0,Have a great trip to India. And bring the light to everyone not just with the project but with everyone that is lucky to see you smile. Bye. Abiola,0.00044983462,0,0.5,bigru_attention,42
+3083,ham,0,"And very importantly, all we discuss is between u and i only.",2.1522635e-06,0,0.5,bigru_attention,42
+3086,ham,0,In da car park,4.8327297e-06,0,0.5,bigru_attention,42
+3104,ham,0,"U so lousy, run already come back then half dead... Hee...",1.4036142e-07,0,0.5,bigru_attention,42
+3111,spam,1,Good Luck! Draw takes place 28th Feb 06. Good Luck! For removal send STOP to 87239 customer services 08708034412,0.9999138,1,0.5,bigru_attention,42
+3117,ham,0,Uncle Abbey! Happy New Year. Abiola,9.540168e-06,0,0.5,bigru_attention,42
+3122,ham,0,Small problem in auction:)punj now asking tiwary,0.0007183392,0,0.5,bigru_attention,42
+3134,ham,0,So no messages. Had food?,1.620755e-06,0,0.5,bigru_attention,42
+3141,spam,1,sexy sexy cum and text me im wet and warm and ready for some porn! u up for some fun? THIS MSG IS FREE RECD MSGS 150P INC VAT 2 CANCEL TEXT STOP,0.9941776,1,0.5,bigru_attention,42
+3148,ham,0,Oh thats late! Well have a good night and i will give u a call tomorrow. Iam now going to go to sleep night night,1.3556271e-05,0,0.5,bigru_attention,42
+3152,ham,0,Yeah but which is worse for i,7.9832546e-07,0,0.5,bigru_attention,42
+3175,ham,0,It vl bcum more difficult..,1.0933751e-06,0,0.5,bigru_attention,42
+3180,ham,0,Does cinema plus drink appeal tomo? * Is a fr thriller by director i like on at mac at 8.30.,2.8878152e-05,0,0.5,bigru_attention,42
+3185,ham,0,Good morning pookie pie! Lol hope I didn't wake u up,3.9631337e-07,0,0.5,bigru_attention,42
+3193,ham,0,Is ur paper today in e morn or aft?,0.00012545184,0,0.5,bigru_attention,42
+3203,ham,0,Okay lor... Wah... like that def they wont let us go... Haha... What did they say in the terms and conditions?,5.082663e-07,0,0.5,bigru_attention,42
+3210,ham,0,Havent mus ask if u can 1st wat. Of meet 4 lunch den u n him meet can already lor. Or u wan 2 go ask da ge 1st then confirm w me asap?,7.994737e-06,0,0.5,bigru_attention,42
+3213,ham,0,We got a divorce. Lol. She.s here,3.72692e-07,0,0.5,bigru_attention,42
+3227,ham,0,"Rose for red,red for blood,blood for heart,heart for u. But u for me.... Send tis to all ur friends.. Including me.. If u like me.. If u get back, 1-u r poor in relation! 2-u need some 1 to support 3-u r frnd 2 many 4-some1 luvs u 5+- some1 is praying god to marry u.:-) try it....",0.0012383342,0,0.5,bigru_attention,42
+3230,spam,1,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send COLLECT to 83600 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1,0.9998789,1,0.5,bigru_attention,42
+3233,ham,0,Guess he wants alone time. We could just show up and watch when they do..,2.3317143e-06,0,0.5,bigru_attention,42
+3249,ham,0,Also track down any lighters you can find,6.0454236e-06,0,0.5,bigru_attention,42
+3254,ham,0,K:)k..its good:)when are you going?,3.796522e-07,0,0.5,bigru_attention,42
+3267,ham,0,tap & spile at seven. * Is that pub on gas st off broad st by canal. Ok?,0.00011149467,0,0.5,bigru_attention,42
+3269,ham,0,Which is why i never wanted to tell you any of this. Which is why i'm so short with you and on-edge as of late.,7.22488e-06,0,0.5,bigru_attention,42
+3270,ham,0,Raviyog Peripherals bhayandar east,0.0003622273,0,0.5,bigru_attention,42
+3273,ham,0,"MOON has come to color your dreams, STARS to make them musical and my SMS to give you warm and Peaceful Sleep. Good Night",0.017929642,0,0.5,bigru_attention,42
+3279,ham,0,What happened in interview?,9.619173e-06,0,0.5,bigru_attention,42
+3290,spam,1,Camera - You are awarded a SiPix Digital Camera! call 09061221066 fromm landline. Delivery within 28 days,0.99995446,1,0.5,bigru_attention,42
+3294,ham,0,A little. Meds say take once every 8 hours. It's only been 5 but pain is back. So I took another. Hope I don't die,4.3714368e-07,0,0.5,bigru_attention,42
+3298,spam,1,Todays Voda numbers ending 5226 are selected to receive a ?350 award. If you hava a match please call 08712300220 quoting claim code 1131 standard rates app,0.9999565,1,0.5,bigru_attention,42
+3299,spam,1,This message is free. Welcome to the new & improved Sex & Dogging club! To unsubscribe from this service reply STOP. msgs@150p 18 only,0.9996779,1,0.5,bigru_attention,42
+3301,ham,0,Just do what ever is easier for you,0.00040285202,0,0.5,bigru_attention,42
+3304,ham,0,"It'll be tough, but I'll do what I have to",3.0820167e-06,0,0.5,bigru_attention,42
+3308,ham,0,"Set a place for me in your heart and not in your mind, as the mind easily forgets but the heart will always remember. Wish you Happy Valentines Day!",0.00029050824,0,0.5,bigru_attention,42
+3309,ham,0,But i'm surprised she still can guess right lor...,3.0177344e-07,0,0.5,bigru_attention,42
+3317,ham,0,I know girls always safe and selfish know i got it pa. Thank you. good night.,7.389292e-07,0,0.5,bigru_attention,42
+3320,ham,0,Kay... Since we are out already,7.404325e-07,0,0.5,bigru_attention,42
+3321,ham,0,Eh sorry leh... I din c ur msg. Not sad already lar. Me watching tv now. U still in office?,3.5027773e-07,0,0.5,bigru_attention,42
+3322,ham,0,Yo im right by yo work,6.417961e-06,0,0.5,bigru_attention,42
+3332,ham,0,How much it will cost approx . Per month.,1.9874564e-05,0,0.5,bigru_attention,42
+3352,ham,0,At what time are you coming.,2.8005707e-06,0,0.5,bigru_attention,42
+3356,ham,0,Minimum walk is 3miles a day.,7.305309e-05,0,0.5,bigru_attention,42
+3365,ham,0,"Yo my trip got postponed, you still stocked up?",1.3524699e-05,0,0.5,bigru_attention,42
+3367,ham,0,I am waiting for your call sir.,6.8787274e-05,0,0.5,bigru_attention,42
+3372,ham,0,Tomorrow i am not going to theatre. . . So i can come wherever u call me. . . Tell me where and when to come tomorrow,7.847325e-08,0,0.5,bigru_attention,42
+3379,ham,0,Hows that watch resizing,3.9374867e-05,0,0.5,bigru_attention,42
+3384,ham,0,K... Must book a not huh? so going for yoga basic on sunday?,2.0965638e-06,0,0.5,bigru_attention,42
+3391,spam,1,Please CALL 08712402972 immediately as there is an urgent message waiting for you,0.99970067,1,0.5,bigru_attention,42
+3397,spam,1,URGENT! Your Mobile number has been awarded with a £2000 Bonus Caller Prize. Call 09058095201 from land line. Valid 12hrs only,0.99999,1,0.5,bigru_attention,42
+3398,ham,0,Heehee that was so funny tho,9.614615e-06,0,0.5,bigru_attention,42
+3411,ham,0,Joy's father is John. Then John is the ____ of Joy's father. If u ans ths you hav &lt;#&gt; IQ. Tis s IAS question try to answer.,1.8239049e-06,0,0.5,bigru_attention,42
+3418,ham,0,But i haf enuff space got like 4 mb...,3.4695674e-07,0,0.5,bigru_attention,42
+3422,spam,1,Welcome! Please reply with your AGE and GENDER to begin. e.g 24M,0.990611,1,0.5,bigru_attention,42
+3423,spam,1,Freemsg: 1-month unlimited free calls! Activate SmartCall Txt: CALL to No: 68866. Subscriptn3gbp/wk unlimited calls Help: 08448714184 Stop?txt stop landlineonly,0.99997306,1,0.5,bigru_attention,42
+3438,ham,0,Then what about further plan?,0.00017469902,0,0.5,bigru_attention,42
+3445,ham,0,Yes but I don't care cause I know its there!,5.182712e-07,0,0.5,bigru_attention,42
+3447,ham,0,"Mon okie lor... Haha, best is cheap n gd food la, ex oso okie... Depends on whether wana eat western or chinese food... Den which u prefer...",2.0703159e-07,0,0.5,bigru_attention,42
+3457,ham,0,Ok. I.ll do you right later.,2.6967217e-07,0,0.5,bigru_attention,42
+3459,ham,0,Have your lunch and come quickly and open the door:),0.00030256927,0,0.5,bigru_attention,42
+3466,ham,0,"Haha figures, well I found the piece and priscilla's bowl",4.9738596e-06,0,0.5,bigru_attention,42
+3484,ham,0,"Hello, my love! How goes that day ? I wish your well and fine babe and hope that you find some job prospects. I miss you, boytoy ... *a teasing kiss*",2.6616385e-06,0,0.5,bigru_attention,42
+3498,ham,0,"Oh, the grand is having a bit of a party but it doesn't mention any cover charge so it's probably first come first served",9.350615e-06,0,0.5,bigru_attention,42
+3503,ham,0,I will come to ur home now,2.057953e-06,0,0.5,bigru_attention,42
+3507,ham,0,Nite...,4.823581e-07,0,0.5,bigru_attention,42
+3512,ham,0,I'm serious. You are in the money base,9.971591e-06,0,0.5,bigru_attention,42
+3517,ham,0,"Well, I was about to give up cos they all said no they didn‘t do one nighters. I persevered and found one but it is very cheap so i apologise in advance. It is just somewhere to sleep isnt it?",3.639215e-06,0,0.5,bigru_attention,42
+3519,ham,0,Are you willing to go for apps class.,0.00048910314,0,0.5,bigru_attention,42
+3521,ham,0,No it will reach by 9 only. She telling she will be there. I dont know,2.0640312e-07,0,0.5,bigru_attention,42
+3527,ham,0,"HEY BABE! FAR 2 SPUN-OUT 2 SPK AT DA MO... DEAD 2 DA WRLD. BEEN SLEEPING ON DA SOFA ALL DAY, HAD A COOL NYTHO, TX 4 FONIN HON, CALL 2MWEN IM BK FRMCLOUD 9! J X",0.0041915863,0,0.5,bigru_attention,42
+3529,spam,1,"You are a £1000 winner or Guaranteed Caller Prize, this is our Final attempt to contact you! To Claim Call 09071517866 Now! 150ppmPOBox10183BhamB64XE",0.9999962,1,0.5,bigru_attention,42
+3536,ham,0,I'm at home. Please call,3.268775e-06,0,0.5,bigru_attention,42
+3543,ham,0,Ü come lt 25 n pass to me lar,5.4103184e-06,0,0.5,bigru_attention,42
+3544,ham,0,I'm e person who's doing e sms survey...,4.201607e-06,0,0.5,bigru_attention,42
+3546,ham,0,Thank You meet you monday,9.512104e-06,0,0.5,bigru_attention,42
+3548,spam,1,"Rock yr chik. Get 100's of filthy films &XXX pics on yr phone now. rply FILTH to 69669. Saristar Ltd, E14 9YT 08701752560. 450p per 5 days. Stop2 cancel",0.9833974,1,0.5,bigru_attention,42
+3558,ham,0,I had it already..sabarish asked me to go..,5.584267e-07,0,0.5,bigru_attention,42
+3564,spam,1,"Auction round 4. The highest bid is now £54. Next maximum bid is £71. To bid, send BIDS e. g. 10 (to bid £10) to 83383. Good luck.",0.982768,1,0.5,bigru_attention,42
+3569,ham,0,Sent me de webadres for geting salary slip,0.030930733,0,0.5,bigru_attention,42
+3570,ham,0,She's fine. Sends her greetings,1.8204732e-05,0,0.5,bigru_attention,42
+3573,ham,0,"Yup, leaving right now, be back soon",5.8030155e-06,0,0.5,bigru_attention,42
+3576,ham,0,And do you have any one that can teach me how to ship cars.,5.6647263e-05,0,0.5,bigru_attention,42
+3579,ham,0,They said ü dun haf passport or smth like dat.. Or ü juz send to my email account..,1.4846434e-05,0,0.5,bigru_attention,42
+3591,ham,0,I am in escape theatre now. . Going to watch KAVALAN in a few minutes,8.092849e-06,0,0.5,bigru_attention,42
+3596,ham,0,Huh but i cant go 2 ur house empty handed right?,7.191374e-05,0,0.5,bigru_attention,42
+3603,ham,0,Cps is causing the outages to conserve energy.,3.1211582e-06,0,0.5,bigru_attention,42
+3605,ham,0,Hey morning what you come to ask:-) pa...,7.78368e-06,0,0.5,bigru_attention,42
+3606,ham,0,Jordan got voted out last nite!,8.0729e-06,0,0.5,bigru_attention,42
+3607,ham,0,"That means you got an A in epi, she.s fine. She.s here now.",1.5829024e-06,0,0.5,bigru_attention,42
+3613,ham,0,"K, my roommate also wants a dubsack and another friend may also want some so plan on bringing extra, I'll tell you when they know for sure",1.3383168e-05,0,0.5,bigru_attention,42
+3621,ham,0,I meant as an apology from me for texting you to get me drugs at &lt;#&gt; at night,1.8445036e-06,0,0.5,bigru_attention,42
+3624,ham,0,"Damn, poor zac doesn't stand a chance",3.1914416e-05,0,0.5,bigru_attention,42
+3626,ham,0,I want to tel u one thing u should not mistake me k THIS IS THE MESSAGE THAT YOU SENT:),1.82458e-06,0,0.5,bigru_attention,42
+3639,spam,1,"Customer service announcement. We recently tried to make a delivery to you but were unable to do so, please call 07090298926 to re-schedule. Ref:9307622",0.9998697,1,0.5,bigru_attention,42
+3656,ham,0,Senthil group company Apnt 5pm.,3.1809268e-06,0,0.5,bigru_attention,42
+3666,ham,0,Ha... U jus ate honey ar? So sweet...,2.9262532e-07,0,0.5,bigru_attention,42
+3677,ham,0,Hey r ü still online? I've finished the formatting...,6.954578e-07,0,0.5,bigru_attention,42
+3679,spam,1,Promotion Number: 8714714 - UR awarded a City Break and could WIN a £200 Summer Shopping spree every WK. Txt STORE to 88039 . SkilGme. TsCs087147403231Winawk!Age16 £1.50perWKsub,0.99988544,1,0.5,bigru_attention,42
+3692,ham,0,"Sir, i am waiting for your call, once free please call me.",0.00022099668,0,0.5,bigru_attention,42
+3700,ham,0,How i noe... Did ü specify da domain as nusstu... Ü still in sch...,1.13633234e-07,0,0.5,bigru_attention,42
+3703,ham,0,Hey loverboy! I love you !! I had to tell ... I look at your picture and ache to feel you between my legs ... Fuck I want you ... I need you ... I crave you .,3.0469394e-07,0,0.5,bigru_attention,42
+3707,ham,0,Reading gud habit.. Nan bari hudgi yorge pataistha ertini kano:-),4.1599713e-05,0,0.5,bigru_attention,42
+3716,ham,0,"I am late,so call you tomorrow morning.take care sweet dreams....u and me...ummifying...bye.",1.0557614e-07,0,0.5,bigru_attention,42
+3722,ham,0,Blank is Blank. But wat is blank? Lol,3.7349864e-06,0,0.5,bigru_attention,42
+3727,ham,0,No chikku nt yet.. Ya i'm free,7.832176e-06,0,0.5,bigru_attention,42
+3737,ham,0,Hows the street where the end of library walk is?,1.8426786e-05,0,0.5,bigru_attention,42
+3738,ham,0,"Plz note: if anyone calling from a mobile Co. &amp; asks u to type # &lt;#&gt; or # &lt;#&gt; . Do not do so. Disconnect the call,coz it iz an attempt of 'terrorist' to make use of the sim card no. Itz confirmd by nokia n motorola n has been verified by CNN IBN.",0.00011044296,0,0.5,bigru_attention,42
+3744,ham,0,"Nah, Wednesday. When should I bring the mini cheetos bag over?",9.845638e-07,0,0.5,bigru_attention,42
+3750,spam,1,Dear Voucher Holder 2 claim your 1st class airport lounge passes when using Your holiday voucher call 08704439680. When booking quote 1st class x 2,0.9999068,1,0.5,bigru_attention,42
+3766,spam,1,"Someone U know has asked our dating service 2 contact you! Cant guess who? CALL 09058095107 NOW all will be revealed. POBox 7, S3XY 150p",0.9999901,1,0.5,bigru_attention,42
+3767,ham,0,Yes.mum lookin strong:),1.3411761e-05,0,0.5,bigru_attention,42
+3774,ham,0,I came hostel. I m going to sleep. Plz call me up before class. Hrishi.,7.316345e-07,0,0.5,bigru_attention,42
+3781,ham,0,Then ur physics get a-?,3.8401722e-05,0,0.5,bigru_attention,42
+3804,ham,0,Yup song bro. No creative. Neva test quality. He said check review online.,3.450745e-07,0,0.5,bigru_attention,42
+3809,ham,0,Mm you ask him to come its enough :-),4.842635e-06,0,0.5,bigru_attention,42
+3819,spam,1,74355 XMAS iscoming & ur awarded either £500 CD gift vouchers & free entry 2 r £100 weekly draw txt MUSIC to 87066 TnC,0.9999502,1,0.5,bigru_attention,42
+3824,ham,0,"Please protect yourself from e-threats. SIB never asks for sensitive information like Passwords,ATM/SMS PIN thru email. Never share your password with anybody.",0.12573145,0,0.5,bigru_attention,42
+3832,ham,0,Let's pool our money together and buy a bunch of lotto tickets. If we win I get &lt;#&gt; % u get &lt;#&gt; %. Deal?,9.5677464e-08,0,0.5,bigru_attention,42
+3835,ham,0,Watching tv lor. Nice one then i like lor.,1.209545e-06,0,0.5,bigru_attention,42
+3837,ham,0,Then ü come n pick me at 530 ar?,5.200813e-07,0,0.5,bigru_attention,42
+3843,ham,0,"chile, please! It's only a &lt;DECIMAL&gt; hour drive for me. I come down all the time and will be subletting feb-april for audition season.",2.4343208e-06,0,0.5,bigru_attention,42
+3847,ham,0,Pls go there today &lt;#&gt; . I dont want any excuses,1.2086923e-07,0,0.5,bigru_attention,42
+3849,ham,0,Can you plz tell me the ans. BSLVYL sent via fullonsms.com,1.5847234e-05,0,0.5,bigru_attention,42
+3862,spam,1,Free Msg: Ringtone!From: http://tms. widelive.com/index. wml?id=1b6a5ecef91ff9*37819&first=true18:0430-JUL-05,0.999902,1,0.5,bigru_attention,42
+3866,ham,0,"THATS ALRITE GIRL, U KNOW GAIL IS NEVA WRONG!!TAKE CARE SWEET AND DONT WORRY.C U L8TR HUN!LOVE Yaxxx",1.0042154e-05,0,0.5,bigru_attention,42
+3867,ham,0,"Theoretically yeah, he could be able to come",4.8660186e-06,0,0.5,bigru_attention,42
+3871,ham,0,Oh ok wait 4 me there... My lect havent finish,1.8762022e-07,0,0.5,bigru_attention,42
+3873,ham,0,I am joining today formally.Pls keep praying.will talk later.,1.2540459e-06,0,0.5,bigru_attention,42
+3902,ham,0,That depends. How would you like to be treated? :),3.0866744e-05,0,0.5,bigru_attention,42
+3906,spam,1,Do you want a new video handset? 750 anytime any network mins? Half Price Line Rental? Camcorder? Reply or call 08000930705 for delivery tomorrow,0.99995136,1,0.5,bigru_attention,42
+3909,ham,0,Sounds like a plan! Cardiff is still here and still cold! I'm sitting on the radiator!,8.189462e-06,0,0.5,bigru_attention,42
+3911,ham,0,She.s good. She was wondering if you wont say hi but she.s smiling now. So how are you coping with the long distance,1.3605072e-05,0,0.5,bigru_attention,42
+3923,ham,0,"Oh really? perform, write a paper, go to a movie AND be home by midnight, huh?",0.000571146,0,0.5,bigru_attention,42
+3930,ham,0,Yes. Nigh you cant aha.,1.5293328e-06,0,0.5,bigru_attention,42
+3947,ham,0,How u doin baby girl ?? hope u are okay every time I call ure phone is off! I miss u get in touch,1.4504435e-06,0,0.5,bigru_attention,42
+3949,ham,0,I like to think there's always the possibility of being in a pub later.,1.241762e-06,0,0.5,bigru_attention,42
+3956,ham,0,I knew it... U slept v late yest? Wake up so late...,7.281965e-08,0,0.5,bigru_attention,42
+3964,ham,0,If you ask her or she say any please message.,4.351281e-05,0,0.5,bigru_attention,42
+3967,ham,0,I was just callin to say hi. Take care bruv!,4.649352e-06,0,0.5,bigru_attention,42
+3973,ham,0,WOT U UP 2 J?,8.243011e-06,0,0.5,bigru_attention,42
+3984,ham,0,Nationwide auto centre (or something like that) on Newport road. I liked them there,1.6485721e-05,0,0.5,bigru_attention,42
+3991,spam,1,(Bank of Granite issues Strong-Buy) EXPLOSIVE PICK FOR OUR MEMBERS *****UP OVER 300% *********** Nasdaq Symbol CDGT That is a $5.00 per..,0.93787235,1,0.5,bigru_attention,42
+4019,ham,0,GRAN ONLYFOUND OUT AFEW DAYS AGO.CUSOON HONI,0.0003597845,0,0.5,bigru_attention,42
+4027,ham,0,Oh ok.. Wat's ur email?,1.2135357e-06,0,0.5,bigru_attention,42
+4035,ham,0,Wot u up 2? Thout u were gonna call me!! Txt bak luv K,0.000367362,0,0.5,bigru_attention,42
+4036,spam,1,YOU ARE CHOSEN TO RECEIVE A £350 AWARD! Pls call claim number 09066364311 to collect your award which you are selected to receive as a valued mobile customer.,0.9998846,1,0.5,bigru_attention,42
+4047,spam,1,Win a £1000 cash prize or a prize worth £5000,0.9999813,1,0.5,bigru_attention,42
+4051,ham,0,Ok ok take care. I can understand.,2.722407e-07,0,0.5,bigru_attention,42
+4064,ham,0,How are you. Its been ages. How's abj,9.871217e-05,0,0.5,bigru_attention,42
+4065,ham,0,Prof: you have passed in all the papers in this sem congrats . . . . Student: Enna kalaachutaarama..!! Prof:???? Gud mrng!,5.24914e-05,0,0.5,bigru_attention,42
+4068,spam,1,"You are being contacted by our Dating Service by someone you know! To find out who it is, call from your mobile or landline 09064017305 PoBox75LDNS7",0.9999846,1,0.5,bigru_attention,42
+4072,ham,0,I've reached home n i bathe liao... U can call me now...,5.8464607e-08,0,0.5,bigru_attention,42
+4075,ham,0,A lot of this sickness thing going round. Take it easy. Hope u feel better soon. Lol,1.1335327e-06,0,0.5,bigru_attention,42
+4092,ham,0,"Hey doc pls I want to get nice t shirt for my hubby nice fiting ones my budget is &lt;#&gt; k help pls I will load d card abi hw,keep me posted luv. 2 mj",4.3993614e-07,0,0.5,bigru_attention,42
+4094,ham,0,"Life is nothing wen v get everything. But ""life is everything wen v miss something "". Real value of people wil be realized only in their absence.... gud mrng",3.6297905e-07,0,0.5,bigru_attention,42
+4105,ham,0,Do u hav any frnd by name ashwini in ur college?,5.9225087e-05,0,0.5,bigru_attention,42
+4106,ham,0,Jus finish my lunch on my way home lor... I tot u dun wan 2 stay in sch today...,1.3326718e-07,0,0.5,bigru_attention,42
+4111,ham,0,"Yo, you gonna still be in stock tomorrow/today? I'm trying to get a dubsack",0.0005454992,0,0.5,bigru_attention,42
+4127,spam,1,"SPJanuary Male Sale! Hot Gay chat now cheaper, call 08709222922. National rate from 1.5p/min cheap to 7.8p/min peak! To stop texts call 08712460324 (10p/min)",0.99997365,1,0.5,bigru_attention,42
+4134,spam,1,FreeMsg Today's the day if you are ready! I'm horny & live in your town. I love sex fun & games! Netcollex Ltd 08700621170150p per msg reply Stop to end,0.82499135,1,0.5,bigru_attention,42
+4147,ham,0,I cant wait for cornwall. Hope tonight isnt too bad as well but its rock night shite. Anyway im going for a kip now have a good night. Speak to you soon.,1.3221852e-06,0,0.5,bigru_attention,42
+4148,ham,0,Pls help me tell sura that i'm expecting a battery from hont. And that if should pls send me a message about how to download movies. Thanks,4.140367e-06,0,0.5,bigru_attention,42
+4153,ham,0,What's nannys address?,7.828376e-06,0,0.5,bigru_attention,42
+4156,spam,1,Want a new Video Phone? 750 anytime any network mins? Half price line rental free text for 3 months? Reply or call 08000930705 for free delivery,0.9999664,1,0.5,bigru_attention,42
+4157,ham,0,"Yo, call me when you get the chance, a friend of mine wanted me to ask you about a big order",6.1750274e-05,0,0.5,bigru_attention,42
+4158,ham,0,This single single answers are we fighting? Plus i said am broke and you didnt reply,1.9784215e-05,0,0.5,bigru_attention,42
+4166,spam,1,"Dear Voucher Holder, To claim this weeks offer, at your PC please go to http://www.wtlp.co.uk/text. Ts&Cs apply.",0.98302585,1,0.5,bigru_attention,42
+4197,ham,0,"Sorry, it's a lot of friend-of-a-friend stuff, I'm just now about to talk to the actual guy who wants to buy",0.020604163,0,0.5,bigru_attention,42
+4214,ham,0,I attended but nothing is there.,1.1701956e-06,0,0.5,bigru_attention,42
+4218,ham,0,Will be office around 4 pm. Now i am going hospital.,8.093281e-06,0,0.5,bigru_attention,42
+4221,ham,0,U free on sat rite? U wan 2 watch infernal affairs wif me n darren n mayb xy?,3.9682086e-06,0,0.5,bigru_attention,42
+4223,ham,0,Yo you around? A friend of mine's lookin to pick up later tonight,6.998734e-05,0,0.5,bigru_attention,42
+4224,ham,0,Stupid auto correct on my phone,2.4191844e-05,0,0.5,bigru_attention,42
+4227,ham,0,"Ok thats cool. Its , just off either raglan rd or edward rd. Behind the cricket ground. Gimme ring when ur closeby see you tuesday.",9.59474e-06,0,0.5,bigru_attention,42
+4229,ham,0,Have you started in skye,0.00028643542,0,0.5,bigru_attention,42
+4239,ham,0,Lol wtf random. Btw is that your lunch break,8.952587e-06,0,0.5,bigru_attention,42
+4246,ham,0,Is toshiba portege m100 gd?,1.9476864e-05,0,0.5,bigru_attention,42
+4252,ham,0,Omg Joanna is freaking me out. She's looked thru all my friends to find photos of me. And then she's asking about stuff on my MySpace which I haven't even logged on in like a year. :/,1.8963816e-06,0,0.5,bigru_attention,42
+4264,ham,0,"Den only weekdays got special price... Haiz... Cant eat liao... Cut nails oso muz wait until i finish drivin wat, lunch still muz eat wat...",1.8030049e-07,0,0.5,bigru_attention,42
+4265,ham,0,She just broke down a list of reasons why nobody's in town and I can't tell if she's being sarcastic or just faggy,6.81963e-06,0,0.5,bigru_attention,42
+4270,ham,0,Beauty sleep can help ur pimples too.,7.0832357e-07,0,0.5,bigru_attention,42
+4271,ham,0,Great. Hope you are using your connections from mode men also cos you can never know why old friends can lead you to today,7.24143e-05,0,0.5,bigru_attention,42
+4287,ham,0,Congrats. That's great. I wanted to tell you not to tell me your score cos it might make me relax. But its motivating me so thanks for sharing,1.5613668e-06,0,0.5,bigru_attention,42
+4292,ham,0,Call me when u're done...,3.7521696e-07,0,0.5,bigru_attention,42
+4297,spam,1,Please CALL 08712402578 immediately as there is an urgent message waiting for you,0.99970067,1,0.5,bigru_attention,42
+4298,spam,1,thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???,4.318318e-05,0,0.5,bigru_attention,42
+4310,ham,0,He dint tell anything. He is angry on me that why you told to abi.,3.0832603e-06,0,0.5,bigru_attention,42
+4313,ham,0,I keep ten rs in my shelf:) buy two egg.,3.1420727e-06,0,0.5,bigru_attention,42
+4315,ham,0,Is ur changes 2 da report big? Cos i've already made changes 2 da previous report.,0.00011915985,0,0.5,bigru_attention,42
+4350,ham,0,Ü bot notes oredi... Cos i juz rem i got...,4.8007543e-08,0,0.5,bigru_attention,42
+4360,ham,0,Ü only send me the contents page...,4.6883505e-07,0,0.5,bigru_attention,42
+4364,ham,0,"Evry Emotion dsn't hav Words.Evry Wish dsn't hav Prayrs.. If u Smile,D World is wit u.Othrwise even d Drop of Tear dsn't lik 2 Stay wit u.So b happy.. Good morning, keep smiling:-)",6.518342e-07,0,0.5,bigru_attention,42
+4369,ham,0,1 I don't have her number and 2 its gonna be a massive pain in the ass and i'd rather not get involved if that's possible,5.2788422e-05,0,0.5,bigru_attention,42
+4385,ham,0,Thanks honey but still haven't heard anything I will leave it a bit longer so not 2 crowd him and will try later - great advice thanks hope cardiff is still there!,2.495131e-06,0,0.5,bigru_attention,42
+4386,spam,1,Do you want a New Nokia 3510i Colour Phone Delivered Tomorrow? With 200 FREE minutes to any mobile + 100 FREE text + FREE camcorder Reply or Call 8000930705,0.9999728,1,0.5,bigru_attention,42
+4393,ham,0,what are your new years plans?,0.00029442806,0,0.5,bigru_attention,42
+4396,ham,0,"Only just got this message, not ignoring you. Yes, i was. Shopping that is",2.9669485e-07,0,0.5,bigru_attention,42
+4398,ham,0,When did dad get back.,4.609027e-07,0,0.5,bigru_attention,42
+4416,ham,0,"Yeah I should be able to, I'll text you when I'm ready to meet up",7.581578e-06,0,0.5,bigru_attention,42
+4423,ham,0,MMM ... Fuck .... Merry Christmas to me,7.928718e-08,0,0.5,bigru_attention,42
+4434,ham,0,Can u look 4 me in da lib i got stuff havent finish yet.,1.331818e-07,0,0.5,bigru_attention,42
+4451,ham,0,"Awesome, be there in a minute",1.9716988e-06,0,0.5,bigru_attention,42
+4459,ham,0,Die... I accidentally deleted e msg i suppose 2 put in e sim archive. Haiz... I so sad...,1.2894495e-07,0,0.5,bigru_attention,42
+4462,ham,0,"Thanks again for your reply today. When is ur visa coming in. And r u still buying the gucci and bags. My sister things are not easy, uncle john also has his own bills so i really need to think about how to make my own money. Later sha.",1.338082e-05,0,0.5,bigru_attention,42
+4463,ham,0,"Sorry I flaked last night, shit's seriously goin down with my roommate, what you up to tonight?",9.060787e-06,0,0.5,bigru_attention,42
+4472,ham,0,Wa... U so efficient... Gee... Thanx...,7.53811e-08,0,0.5,bigru_attention,42
+4474,ham,0,S but not able to sleep.,2.5094367e-05,0,0.5,bigru_attention,42
+4482,ham,0,No..its ful of song lyrics..,9.4307075e-07,0,0.5,bigru_attention,42
+4510,ham,0,Ü takin linear algebra today?,1.3930956e-05,0,0.5,bigru_attention,42
+4515,ham,0,"Sure, whenever you show the fuck up &gt;:(",1.536839e-06,0,0.5,bigru_attention,42
+4534,spam,1,Gr8 new service - live sex video chat on your mob - see the sexiest dirtiest girls live on ur phone - 4 details text horny to 89070 to cancel send STOP to 89070,0.9999707,1,0.5,bigru_attention,42
+4535,ham,0,I have no money 4 steve mate! !,6.543025e-05,0,0.5,bigru_attention,42
+4568,ham,0,But you were together so you should be thinkin about him,0.00013071431,0,0.5,bigru_attention,42
+4576,ham,0,Not directly behind... Abt 4 rows behind ü...,3.9124146e-07,0,0.5,bigru_attention,42
+4588,ham,0,"I'll see if I can swing by in a bit, got some things to take care of here firsg",1.3704188e-06,0,0.5,bigru_attention,42
+4594,ham,0,It's ok i wun b angry. Msg u aft i come home tonight.,7.9899723e-07,0,0.5,bigru_attention,42
+4596,ham,0,Yo sorry was in the shower sup,8.179894e-07,0,0.5,bigru_attention,42
+4603,ham,0,"Hey j! r u feeling any better, hopeSo hunny. i amnow feelin ill & ithink i may have tonsolitusaswell! damn iam layin in bedreal bored. lotsof luv me xxxx",5.8703786e-06,0,0.5,bigru_attention,42
+4631,ham,0,Everybody had fun this evening. Miss you.,1.765082e-05,0,0.5,bigru_attention,42
+4640,ham,0,Of course. I guess god's just got me on hold right now.,3.8832786e-07,0,0.5,bigru_attention,42
+4647,spam,1,We tried to contact you re your reply to our offer of a Video Phone 750 anytime any network mins Half Price Line Rental Camcorder Reply or call 08000930705,0.9998808,1,0.5,bigru_attention,42
+4648,ham,0,God created gap btwn ur fingers so dat sum1 vry special will fill those gaps by holding ur hands.. Now plz dont ask y he created so much gap between legs !!!,0.00342113,0,0.5,bigru_attention,42
+4663,ham,0,Ladies first and genus second k .,4.779066e-06,0,0.5,bigru_attention,42
+4664,ham,0,No. Yes please. Been swimming?,0.00012665548,0,0.5,bigru_attention,42
+4674,ham,0,I forgot 2 ask ü all smth.. There's a card on da present lei... How? Ü all want 2 write smth or sign on it?,7.788876e-07,0,0.5,bigru_attention,42
+4678,ham,0,Wewa is 130. Iriver 255. All 128 mb.,1.8248375e-06,0,0.5,bigru_attention,42
+4708,ham,0,Wif my family booking tour package.,3.7103535e-05,0,0.5,bigru_attention,42
+4709,ham,0,"Did you say bold, then torch later. Or one torch and 2bold?",2.0857867e-06,0,0.5,bigru_attention,42
+4711,ham,0,Ya i knw u vl giv..its ok thanks kano..anyway enjoy wit ur family wit 1st salary..:-);-),5.9042287e-07,0,0.5,bigru_attention,42
+4716,ham,0,S:)8 min to go for lunch:),0.0003858364,0,0.5,bigru_attention,42
+4718,ham,0,"K will do, addie &amp; I are doing some art so I'll be here when you get home",4.0082287e-07,0,0.5,bigru_attention,42
+4720,ham,0,"Aiyo... Her lesson so early... I'm still sleepin, haha... Okie, u go home liao den confirm w me lor...",8.064184e-08,0,0.5,bigru_attention,42
+4723,ham,0,"I'm home, my love ... If your still awake ... *loving kiss*",2.8671542e-07,0,0.5,bigru_attention,42
+4724,ham,0,HELLO PEACH! MY CAKE TASTS LUSH!,0.00036882883,0,0.5,bigru_attention,42
+4725,spam,1,"FREE GAME. Get Rayman Golf 4 FREE from the O2 Games Arcade. 1st get UR games settings. Reply POST, then save & activ8. Press 0 key for Arcade. Termsapply",0.90051645,1,0.5,bigru_attention,42
+4739,ham,0,I bought the test yesterday. Its something that lets you know the exact day u ovulate.when will get 2u in about 2 to 3wks. But pls pls dont fret. I know u r worried. Pls relax. Also is there anything in ur past history u need to tell me?,7.419034e-07,0,0.5,bigru_attention,42
+4740,ham,0,We have pizza if u want,1.8450014e-06,0,0.5,bigru_attention,42
+4745,ham,0,Thinking of u ;) x,1.1323444e-06,0,0.5,bigru_attention,42
+4763,ham,0,Me too! Have a lovely night xxx,3.1861808e-05,0,0.5,bigru_attention,42
+4767,ham,0,Whens your radio show?,0.00015935984,0,0.5,bigru_attention,42
+4772,ham,0,Hi..i got the money da:),2.798729e-07,0,0.5,bigru_attention,42
+4778,ham,0,Sorry completely forgot * will pop em round this week if your still here?,1.3348025e-05,0,0.5,bigru_attention,42
+4779,ham,0,U R THE MOST BEAUTIFUL GIRL IVE EVER SEEN. U R MY BABY COME AND C ME IN THE COMMON ROOM,2.9634987e-07,0,0.5,bigru_attention,42
+4780,ham,0,O we cant see if we can join denis and mina? Or does denis want alone time,1.275785e-05,0,0.5,bigru_attention,42
+4785,ham,0,Indeed and by the way it was either or - not both !,5.00806e-05,0,0.5,bigru_attention,42
+4798,spam,1,Santa calling! Would your little ones like a call from Santa Xmas Eve? Call 09077818151 to book you time. Calls1.50ppm last 3mins 30s T&C www.santacalling.com,0.99985623,1,0.5,bigru_attention,42
+4809,ham,0,What's up my own oga. Left my phone at home and just saw ur messages. Hope you are good. Have a great weekend.,7.7881634e-07,0,0.5,bigru_attention,42
+4819,ham,0,How's ur paper?,1.769253e-05,0,0.5,bigru_attention,42
+4843,ham,0,"Awesome, that gonna be soon or later tonight?",1.0824523e-06,0,0.5,bigru_attention,42
+4847,ham,0,Pls help me tell Ashley that i cant find her number oh,5.302991e-07,0,0.5,bigru_attention,42
+4854,ham,0,I'm fine. Hope you are also,4.1338567e-06,0,0.5,bigru_attention,42
+4861,ham,0,"Response is one of d powerful weapon 2 occupy a place in others 'HEART'... So, always give response 2 who cares 4 U""... Gud night..swt dreams..take care",4.597885e-07,0,0.5,bigru_attention,42
+4863,spam,1,**FREE MESSAGE**Thanks for using the Auction Subscription Service. 18 . 150p/MSGRCVD 2 Skip an Auction txt OUT. 2 Unsubscribe txt STOP CustomerCare 08718726270,0.9999403,1,0.5,bigru_attention,42
+4883,ham,0,As usual u can call me ard 10 smth.,6.458882e-07,0,0.5,bigru_attention,42
+4899,ham,0,Oh for fuck's sake she's in like tallahassee,1.164525e-05,0,0.5,bigru_attention,42
+4902,ham,0,Taka lor. Wat time u wan 2 come n look 4 us?,5.4365873e-06,0,0.5,bigru_attention,42
+4903,spam,1,* FREE* POLYPHONIC RINGTONE Text SUPER to 87131 to get your FREE POLY TONE of the week now! 16 SN PoBox202 NR31 7ZS subscription 450pw,0.99993813,1,0.5,bigru_attention,42
+4917,ham,0,"Just dropped em off, omw back now",8.143668e-06,0,0.5,bigru_attention,42
+4919,ham,0,Sitting in mu waiting for everyone to get out of my suite so I can take a shower,7.4742234e-06,0,0.5,bigru_attention,42
+4933,ham,0,Match started.india &lt;#&gt; for 2,5.694809e-07,0,0.5,bigru_attention,42
+4949,spam,1,"Hi this is Amy, we will be sending you a free phone number in a couple of days, which will give you an access to all the adult parties...",1.3139107e-05,0,0.5,bigru_attention,42
+4950,ham,0,I am in bus on the way to calicut,7.8700083e-07,0,0.5,bigru_attention,42
+4954,ham,0,I lost 4 pounds since my doc visit last week woot woot! Now I'm gonna celebrate by stuffing my face!,6.868418e-06,0,0.5,bigru_attention,42
+4958,ham,0,I'm vivek:)i got call from your number.,1.2575583e-05,0,0.5,bigru_attention,42
+4961,ham,0,I want &lt;#&gt; rs da:)do you have it?,2.3295308e-07,0,0.5,bigru_attention,42
+4964,ham,0,I want to see your pretty pussy...,2.0377884e-06,0,0.5,bigru_attention,42
+4971,ham,0,We are supposed to meet to discuss abt our trip... Thought xuhui told you? In the afternoon. Thought we can go for lesson after that,1.437558e-06,0,0.5,bigru_attention,42
+4975,ham,0,Aiyo u so poor thing... Then u dun wan 2 eat? U bathe already?,2.7244067e-07,0,0.5,bigru_attention,42
+5003,ham,0,You still around? Looking to pick up later,1.2343599e-05,0,0.5,bigru_attention,42
+5005,ham,0,There's someone here that has a year &lt;#&gt; toyota camry like mr olayiwola's own. Mileage is &lt;#&gt; k.its clean but i need to know how much will it sell for. If i can raise the dough for it how soon after landing will it sell. Holla back.,6.548074e-07,0,0.5,bigru_attention,42
+5006,ham,0,Guess which pub im in? Im as happy as a pig in clover or whatever the saying is!,1.1322944e-05,0,0.5,bigru_attention,42
+5014,ham,0,"Uncle G, just checking up on you. Do have a rewarding month",0.00013118032,0,0.5,bigru_attention,42
+5016,ham,0,I think the other two still need to get cash but we can def be ready by 9,1.0487015e-06,0,0.5,bigru_attention,42
+5020,ham,0,Great! How is the office today?,3.5222987e-05,0,0.5,bigru_attention,42
+5025,ham,0,Where you. What happen,2.5388712e-05,0,0.5,bigru_attention,42
+5038,ham,0,(You didn't hear it from me),9.7359174e-05,0,0.5,bigru_attention,42
+5040,ham,0,Pls clarify back if an open return ticket that i have can be preponed for me to go back to kerala.,2.0280586e-05,0,0.5,bigru_attention,42
+5051,ham,0,I will vote for wherever my heart guides me,3.094531e-06,0,0.5,bigru_attention,42
+5054,ham,0,Lmao you know me so well...,2.6383853e-07,0,0.5,bigru_attention,42
+5057,ham,0,Goodnight da thangam I really miss u dear.,4.2251793e-07,0,0.5,bigru_attention,42
+5059,ham,0,"Geeeee ... Your internet is really bad today, eh ?",1.2628172e-05,0,0.5,bigru_attention,42
+5062,ham,0,"Sorry, I'll call you later. I am in meeting sir.",3.3303937e-07,0,0.5,bigru_attention,42
+5063,ham,0,Havent stuck at orchard in my dad's car. Going 4 dinner now. U leh? So r they free tonight?,2.7102367e-06,0,0.5,bigru_attention,42
+5076,spam,1,"This is the 2nd attempt to contract U, you have won this weeks top prize of either £1000 cash or £200 prize. Just call 09066361921",0.9998814,1,0.5,bigru_attention,42
+5084,ham,0,Hey happy birthday...,2.941923e-07,0,0.5,bigru_attention,42
+5089,ham,0,What type of stuff do you sing?,1.9478497e-05,0,0.5,bigru_attention,42
+5094,ham,0,"Hi Shanil,Rakhesh here.thanks,i have exchanged the uncut diamond stuff.leaving back. Excellent service by Dino and Prem.",0.001220265,0,0.5,bigru_attention,42
+5096,ham,0,But i'm really really broke oh. No amount is too small even &lt;#&gt;,2.0541694e-07,0,0.5,bigru_attention,42
+5098,spam,1,"TheMob>Hit the link to get a premium Pink Panther game, the new no. 1 from Sugababes, a crazy Zebra animation or a badass Hoody wallpaper-all 4 FREE!",0.5729663,1,0.5,bigru_attention,42
+5130,ham,0,Any way where are you and what doing.,2.5611562e-05,0,0.5,bigru_attention,42
+5140,ham,0,Yeah I imagine he would be really gentle. Unlike the other docs who treat their patients like turkeys.,0.00013272719,0,0.5,bigru_attention,42
+5142,ham,0,Now that you have started dont stop. Just pray for more good ideas and anything i see that can help you guys i.ll forward you a link.,1.3977254e-05,0,0.5,bigru_attention,42
+5154,ham,0,"Like &lt;#&gt; , same question",3.153214e-07,0,0.5,bigru_attention,42
+5161,ham,0,Lol no. I just need to cash in my nitros. Hurry come on before I crash out!,3.8390473e-07,0,0.5,bigru_attention,42
+5167,ham,0,Oh did you charge camera,3.8911403e-06,0,0.5,bigru_attention,42
+5183,ham,0,"Fuuuuck I need to stop sleepin, sup",0.00017340138,0,0.5,bigru_attention,42
+5192,ham,0,Oh oh... Den muz change plan liao... Go back have to yan jiu again...,1.8679698e-07,0,0.5,bigru_attention,42
+5197,ham,0,I like cheap! But i‘m happy to splash out on the wine if it makes you feel better..,7.034725e-07,0,0.5,bigru_attention,42
+5198,ham,0,She.s fine. I have had difficulties with her phone. It works with mine. Can you pls send her another friend request.,2.3389612e-06,0,0.5,bigru_attention,42
+5207,ham,0,"Babe, I'm answering you, can't you see me ? Maybe you'd better reboot YM ... I got the photo ... It's great !",1.7928303e-07,0,0.5,bigru_attention,42
+5208,ham,0,Hi.what you think about match?,9.163343e-05,0,0.5,bigru_attention,42
+5213,ham,0,3 pa but not selected.,2.3602244e-05,0,0.5,bigru_attention,42
+5238,ham,0,Yeah I can still give you a ride,4.979528e-07,0,0.5,bigru_attention,42
+5248,ham,0,U come n search tat vid..not finishd..,7.558539e-07,0,0.5,bigru_attention,42
+5275,ham,0,Oh yeah clearly it's my fault,4.469474e-06,0,0.5,bigru_attention,42
+5302,ham,0,About &lt;#&gt; bucks. The banks fees are fixed. Better to call the bank and find out.,1.9805413e-05,0,0.5,bigru_attention,42
+5326,ham,0,What makes you most happy?,7.169368e-06,0,0.5,bigru_attention,42
+5334,ham,0,"Garbage bags, eggs, jam, bread, hannaford wheat chex",0.0001170387,0,0.5,bigru_attention,42
+5339,ham,0,You'd like that wouldn't you? Jerk!,0.00020812982,0,0.5,bigru_attention,42
+5352,ham,0,Good morning princess! Have a great day!,0.00016776724,0,0.5,bigru_attention,42
+5353,ham,0,Guai... Ü shd haf seen him when he's naughty... Ü so free today? Can go jogging...,2.3418622e-07,0,0.5,bigru_attention,42
+5359,ham,0,This is ur face test ( 1 2 3 4 5 6 7 8 9 &lt;#&gt; ) select any number i will tell ur face astrology.... am waiting. quick reply...,4.9703317e-06,0,0.5,bigru_attention,42
+5368,spam,1,IMPORTANT MESSAGE. This is a final contact attempt. You have important messages waiting out our customer claims dept. Expires 13/4/04. Call 08717507382 NOW!,0.99986434,1,0.5,bigru_attention,42
+5370,spam,1,dating:i have had two of these. Only started after i sent a text to talk sport radio last week. Any connection do you think or coincidence?,1.4835991e-05,0,0.5,bigru_attention,42
+5372,ham,0,"Ok., is any problem to u frm him? Wats matter?",2.8482154e-06,0,0.5,bigru_attention,42
+5378,spam,1,"Free entry to the gr8prizes wkly comp 4 a chance to win the latest Nokia 8800, PSP or £250 cash every wk.TXT GREAT to 80878 http//www.gr8prizes.com 08715705022",0.99999297,1,0.5,bigru_attention,42
+5392,ham,0,Ooooooh I forgot to tell u I can get on yoville on my phone,2.9810215e-07,0,0.5,bigru_attention,42
+5405,ham,0,So how many days since then?,3.8908065e-06,0,0.5,bigru_attention,42
+5407,ham,0,Yup he msg me: is tat yijue? Then i tot it's my group mate cos we meeting today mah... I'm askin if ü leaving earlier or wat mah cos mayb ü haf to walk v far...,4.886038e-07,0,0.5,bigru_attention,42
+5416,ham,0,My slave! I want you to take 2 or 3 pictures of yourself today in bright light on your cell phone! Bright light!,1.4404453e-05,0,0.5,bigru_attention,42
+5421,ham,0,"Hi elaine, is today's meeting confirmed?",1.3993153e-05,0,0.5,bigru_attention,42
+5441,ham,0,"By the way, make sure u get train to worc foregate street not shrub hill. Have fun night x",5.739097e-06,0,0.5,bigru_attention,42
+5446,ham,0,I am back. Good journey! Let me know if you need any of the receipts. Shall i tell you like the pendent?,5.7093064e-07,0,0.5,bigru_attention,42
+5449,spam,1,"Latest News! Police station toilet stolen, cops have nothing to go on!",0.0014378163,0,0.5,bigru_attention,42
+5453,ham,0,Except theres a chick with huge boobs.,6.261931e-05,0,0.5,bigru_attention,42
+5456,spam,1,For the most sparkling shopping breaks from 45 per person; call 0121 2025050 or visit www.shortbreaks.org.uk,0.9997049,1,0.5,bigru_attention,42
+5459,ham,0,If you hear a loud scream in about &lt;#&gt; minutes its cause my Gyno will be shoving things up me that don't belong :/,2.0546391e-05,0,0.5,bigru_attention,42
+5462,spam,1,Txt: CALL to No: 86888 & claim your reward of 3 hours talk time to use from your phone now! Subscribe6GBP/mnth inc 3hrs 16 stop?txtStop www.gamb.tv,0.99996746,1,0.5,bigru_attention,42
+5465,ham,0,Shall I bring us a bottle of wine to keep us amused? Only joking! I‘ll bring one anyway,4.558991e-06,0,0.5,bigru_attention,42
+5479,ham,0,Really do hope the work doesnt get stressful. Have a gr8 day.,9.800198e-06,0,0.5,bigru_attention,42
+5489,ham,0,Oh thanks a lot..i already bought 2 eggs ..,1.7758492e-06,0,0.5,bigru_attention,42
+5496,ham,0,Yes... I trust u to buy new stuff ASAP so I can try it out,2.4617523e-06,0,0.5,bigru_attention,42
+5502,ham,0,Apo all other are mokka players only,2.7520413e-05,0,0.5,bigru_attention,42
+5509,ham,0,Lol they were mad at first but then they woke up and gave in.,1.6606876e-06,0,0.5,bigru_attention,42
+5519,ham,0,Can you pls send me that company name. In saibaba colany,7.936812e-06,0,0.5,bigru_attention,42
+5525,ham,0,I want to tell you how bad I feel that basically the only times I text you lately are when I need drugs,5.1490565e-06,0,0.5,bigru_attention,42
+5530,ham,0,I think that tantrum's finished so yeah I'll be by at some point,1.8605733e-06,0,0.5,bigru_attention,42
+5538,ham,0,I can't believe how attached I am to seeing you every day. I know you will do the best you can to get to me babe. I will go to teach my class at your midnight,1.8002953e-06,0,0.5,bigru_attention,42
+5542,ham,0,Armand says get your ass over to epsilon,0.000112439666,0,0.5,bigru_attention,42
+5550,ham,0,"Cool, what time you think you can get here?",2.4982355e-06,0,0.5,bigru_attention,42
+5555,ham,0,Yeh. Indians was nice. Tho it did kane me off a bit he he. We shud go out 4 a drink sometime soon. Mite hav 2 go 2 da works 4 a laugh soon. Love Pete x x,1.3796707e-05,0,0.5,bigru_attention,42

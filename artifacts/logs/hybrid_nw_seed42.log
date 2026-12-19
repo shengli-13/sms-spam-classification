@@ -1,0 +1,20 @@
+[2026-12-19T14:58:34] model=hybrid seed=42
+device=cuda params=1,055,619 class_weights=[1.0, 1.0]
+train=3609 val=774 test=774
+epoch=01 train_loss=0.2513 val_loss=0.0970 val_f1@0.5=0.8989 val_f1@tuned=0.9050 thr=0.400 val_auc=0.9749 lr=1.00e-03
+epoch=02 train_loss=0.0962 val_loss=0.0848 val_f1@0.5=0.9101 val_f1@tuned=0.9305 thr=0.140 val_auc=0.9810 lr=1.00e-03
+epoch=03 train_loss=0.0684 val_loss=0.0720 val_f1@0.5=0.9247 val_f1@tuned=0.9312 thr=0.445 val_auc=0.9829 lr=1.00e-03
+epoch=04 train_loss=0.0636 val_loss=0.0792 val_f1@0.5=0.9101 val_f1@tuned=0.9348 thr=0.705 val_auc=0.9823 lr=1.00e-03
+epoch=05 train_loss=0.0491 val_loss=0.0647 val_f1@0.5=0.9198 val_f1@tuned=0.9326 thr=0.295 val_auc=0.9876 lr=1.00e-03
+epoch=06 train_loss=0.0351 val_loss=0.0685 val_f1@0.5=0.9255 val_f1@tuned=0.9348 thr=0.695 val_auc=0.9903 lr=1.00e-03
+epoch=07 train_loss=0.0339 val_loss=0.0609 val_f1@0.5=0.9215 val_f1@tuned=0.9282 thr=0.910 val_auc=0.9931 lr=5.00e-04
+epoch=08 train_loss=0.0156 val_loss=0.0704 val_f1@0.5=0.9312 val_f1@tuned=0.9457 thr=0.685 val_auc=0.9921 lr=5.00e-04
+epoch=09 train_loss=0.0182 val_loss=0.0739 val_f1@0.5=0.9319 val_f1@tuned=0.9405 thr=0.885 val_auc=0.9906 lr=5.00e-04
+epoch=10 train_loss=0.0082 val_loss=0.0979 val_f1@0.5=0.9282 val_f1@tuned=0.9462 thr=0.265 val_auc=0.9891 lr=5.00e-04
+epoch=11 train_loss=0.0105 val_loss=0.0927 val_f1@0.5=0.9348 val_f1@tuned=0.9399 thr=0.605 val_auc=0.9883 lr=5.00e-04
+epoch=12 train_loss=0.0079 val_loss=0.0893 val_f1@0.5=0.9462 val_f1@tuned=0.9462 thr=0.500 val_auc=0.9897 lr=5.00e-04
+epoch=13 train_loss=0.0077 val_loss=0.1187 val_f1@0.5=0.9348 val_f1@tuned=0.9412 thr=0.240 val_auc=0.9848 lr=2.50e-04
+epoch=14 train_loss=0.0076 val_loss=0.0988 val_f1@0.5=0.9412 val_f1@tuned=0.9412 thr=0.500 val_auc=0.9876 lr=2.50e-04
+epoch=15 train_loss=0.0048 val_loss=0.0919 val_f1@0.5=0.9362 val_f1@tuned=0.9462 thr=0.725 val_auc=0.9893 lr=2.50e-04
+epoch=16 train_loss=0.0034 val_loss=0.1101 val_f1@0.5=0.9462 val_f1@tuned=0.9462 thr=0.500 val_auc=0.9885 lr=1.25e-04
+Early stopping at epoch 16; best epoch 10

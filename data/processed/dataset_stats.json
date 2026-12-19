@@ -1,0 +1,267 @@
+{
+  "source": {
+    "name": "SMS Spam Collection v.1",
+    "url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+    "raw_file": "data/raw/SMSSpamCollection",
+    "raw_rows": 5572,
+    "readme_claimed_rows": 5574,
+    "note": "The UCI README states 5,574 messages; the downloaded corpus has 5,572 labelled rows. Reports use the actual row count from the local file.",
+    "downloaded": "2026-12-19",
+    "raw_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+    "zip_sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3",
+    "zip_sha256_expected": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3"
+  },
+  "raw_label_counts": {
+    "ham": 4825,
+    "spam": 747
+  },
+  "duplicates": {
+    "raw_unique_dedup_keys": 5157,
+    "removed": 415,
+    "conflicting_label_groups": 0,
+    "rule": "case-insensitive exact match after NFKC + whitespace collapse"
+  },
+  "deduplicated_rows": 5157,
+  "deduplicated_label_counts": {
+    "ham": 4515,
+    "spam": 642
+  },
+  "split": {
+    "strategy": "stratified 70/15/15, random_state=42, no exact duplicates across splits",
+    "counts": {
+      "train": {
+        "rows": 3609,
+        "ham": 3160,
+        "spam": 449,
+        "spam_ratio": 0.1244
+      },
+      "val": {
+        "rows": 774,
+        "ham": 677,
+        "spam": 97,
+        "spam_ratio": 0.1253
+      },
+      "test": {
+        "rows": 774,
+        "ham": 678,
+        "spam": 96,
+        "spam_ratio": 0.124
+      }
+    }
+  },
+  "tokenization": {
+    "rules": "NFKC -> lower -> URL/email placeholders -> word/punctuation tokens -> long digit runs to <num>; max_len=80",
+    "max_len": 80,
+    "min_freq": 2,
+    "vocab_size": 3103,
+    "all": {
+      "count": 5157,
+      "mean": 19.662,
+      "std": 14.434,
+      "min": 1,
+      "p50": 15.0,
+      "p90": 38.0,
+      "p95": 42.0,
+      "p99": 66.4399999999996,
+      "max": 222,
+      "coverage_at_max_len": 0.9948,
+      "truncated_count": 27
+    },
+    "spam": {
+      "count": 642,
+      "mean": 31.913,
+      "std": 8.739,
+      "min": 2,
+      "p50": 33.0,
+      "p90": 42.0,
+      "p95": 44.0,
+      "p99": 49.0,
+      "max": 56,
+      "coverage_at_max_len": 1.0,
+      "truncated_count": 0
+    },
+    "ham": {
+      "count": 4515,
+      "mean": 17.92,
+      "std": 14.238,
+      "min": 1,
+      "p50": 14.0,
+      "p90": 35.0,
+      "p95": 41.0,
+      "p99": 70.85999999999967,
+      "max": 222,
+      "coverage_at_max_len": 0.994,
+      "truncated_count": 27
+    }
+  },
+  "top_tokens": {
+    "spam": [
+      {
+        "token": ".",
+        "count": 1109
+      },
+      {
+        "token": "<num>",
+        "count": 872
+      },
+      {
+        "token": "to",
+        "count": 584
+      },
+      {
+        "token": "!",
+        "count": 444
+      },
+      {
+        "token": "a",
+        "count": 338
+      },
+      {
+        "token": ",",
+        "count": 321
+      },
+      {
+        "token": "call",
+        "count": 315
+      },
+      {
+        "token": "2",
+        "count": 301
+      },
+      {
+        "token": "/",
+        "count": 264
+      },
+      {
+        "token": "£",
+        "count": 263
+      },
+      {
+        "token": "you",
+        "count": 253
+      },
+      {
+        "token": "your",
+        "count": 237
+      },
+      {
+        "token": "-",
+        "count": 197
+      },
+      {
+        "token": "free",
+        "count": 192
+      },
+      {
+        "token": "for",
+        "count": 182
+      },
+      {
+        "token": "the",
+        "count": 181
+      },
+      {
+        "token": "1",
+        "count": 175
+      },
+      {
+        "token": "now",
+        "count": 166
+      },
+      {
+        "token": "or",
+        "count": 159
+      },
+      {
+        "token": "?",
+        "count": 158
+      }
+    ],
+    "ham": [
+      {
+        "token": ".",
+        "count": 8824
+      },
+      {
+        "token": "i",
+        "count": 2213
+      },
+      {
+        "token": "you",
+        "count": 1799
+      },
+      {
+        "token": "to",
+        "count": 1481
+      },
+      {
+        "token": ",",
+        "count": 1395
+      },
+      {
+        "token": "?",
+        "count": 1331
+      },
+      {
+        "token": "the",
+        "count": 1066
+      },
+      {
+        "token": "a",
+        "count": 978
+      },
+      {
+        "token": "u",
+        "count": 925
+      },
+      {
+        "token": "and",
+        "count": 826
+      },
+      {
+        "token": "!",
+        "count": 802
+      },
+      {
+        "token": "in",
+        "count": 763
+      },
+      {
+        "token": "me",
+        "count": 732
+      },
+      {
+        "token": "my",
+        "count": 680
+      },
+      {
+        "token": ";",
+        "count": 679
+      },
+      {
+        "token": "&",
+        "count": 658
+      },
+      {
+        "token": "is",
+        "count": 655
+      },
+      {
+        "token": "it",
+        "count": 572
+      },
+      {
+        "token": ":",
+        "count": 488
+      },
+      {
+        "token": "that",
+        "count": 488
+      }
+    ]
+  },
+  "labels": {
+    "0": "ham",
+    "1": "spam"
+  }
+}

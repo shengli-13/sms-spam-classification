@@ -1,0 +1,151 @@
+{
+  "model": "distilbert-base-uncased",
+  "tag": "distilbert",
+  "seed": 42,
+  "device": "cuda",
+  "params": 66955010,
+  "config": {
+    "epochs_max": 4,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_length": 160,
+    "patience": 2,
+    "class_weight": "none",
+    "early_stop_metric": "validation F1 at tuned threshold",
+    "schedule": "linear warmup + cosine decay"
+  },
+  "best_epoch": 2,
+  "num_epochs_run": 4,
+  "threshold": 0.8099999999999999,
+  "selection": "best validation epoch; threshold chosen on validation only; test evaluated once with that threshold",
+  "val": {
+    "threshold": 0.8099999999999999,
+    "metrics_05": {
+      "threshold": 0.5,
+      "accuracy": 0.9832041343669251,
+      "precision": 0.9285714285714286,
+      "recall": 0.9381443298969072,
+      "f1": 0.9333333333333333,
+      "specificity": 0.9896602658788775,
+      "balanced_accuracy": 0.9639022978878924,
+      "roc_auc": 0.9908023572766451,
+      "pr_auc": 0.9712217503275425,
+      "tn": 670,
+      "fp": 7,
+      "fn": 6,
+      "tp": 91,
+      "n": 774,
+      "n_positive": 97
+    },
+    "metrics_tuned": {
+      "threshold": 0.8099999999999999,
+      "accuracy": 0.9896640826873385,
+      "precision": 0.978494623655914,
+      "recall": 0.9381443298969072,
+      "f1": 0.9578947368421052,
+      "specificity": 0.9970457902511078,
+      "balanced_accuracy": 0.9675950600740075,
+      "roc_auc": 0.9908023572766451,
+      "pr_auc": 0.9712217503275425,
+      "tn": 675,
+      "fp": 2,
+      "fn": 6,
+      "tp": 91,
+      "n": 774,
+      "n_positive": 97
+    }
+  },
+  "test": {
+    "metrics_05": {
+      "threshold": 0.5,
+      "accuracy": 0.9948320413436692,
+      "precision": 0.9791666666666666,
+      "recall": 0.9791666666666666,
+      "f1": 0.9791666666666666,
+      "specificity": 0.9970501474926253,
+      "balanced_accuracy": 0.988108407079646,
+      "roc_auc": 0.9987094395280236,
+      "pr_auc": 0.9945253479728191,
+      "tn": 676,
+      "fp": 2,
+      "fn": 2,
+      "tp": 94,
+      "n": 774,
+      "n_positive": 96
+    },
+    "metrics_tuned": {
+      "threshold": 0.8099999999999999,
+      "accuracy": 0.9948320413436692,
+      "precision": 0.9893617021276596,
+      "recall": 0.96875,
+      "f1": 0.9789473684210527,
+      "specificity": 0.9985250737463127,
+      "balanced_accuracy": 0.9836375368731564,
+      "roc_auc": 0.9987094395280236,
+      "pr_auc": 0.9945253479728191,
+      "tn": 677,
+      "fp": 1,
+      "fn": 3,
+      "tp": 93,
+      "n": 774,
+      "n_positive": 96
+    },
+    "bootstrap_ci": {
+      "f1_bootstrap_mean": 0.9788938828825364,
+      "f1_ci_low": 0.9550536491547728,
+      "f1_ci_high": 0.995437813046889,
+      "n_boot": 2000
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2185742757468951,
+      "val_loss": 0.06650891361543933,
+      "val_f1_05": 0.9405405405405406,
+      "val_f1_tuned": 0.9456521739130435,
+      "val_roc_auc": 0.9950813930469475,
+      "val_pr_auc": 0.9761387322284732,
+      "threshold": 0.5299999999999999,
+      "lr": 1.865381445569676e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.03234762895959937,
+      "val_loss": 0.061249045061924585,
+      "val_f1_05": 0.9333333333333333,
+      "val_f1_tuned": 0.9578947368421052,
+      "val_roc_auc": 0.9908023572766451,
+      "val_pr_auc": 0.9712217503275425,
+      "threshold": 0.8099999999999999,
+      "lr": 1.1728034879694185e-05
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.017652281818381903,
+      "val_loss": 0.06104508738420923,
+      "val_f1_05": 0.9430051813471503,
+      "val_f1_tuned": 0.9578947368421052,
+      "val_roc_auc": 0.9917008025095554,
+      "val_pr_auc": 0.971427231110143,
+      "threshold": 0.83,
+      "lr": 3.5688394825250193e-06
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.012077476618458984,
+      "val_loss": 0.06060481277048992,
+      "val_f1_05": 0.9479166666666666,
+      "val_f1_tuned": 0.9578947368421052,
+      "val_roc_auc": 0.9922946900363946,
+      "val_pr_auc": 0.9723407422230199,
+      "threshold": 0.835,
+      "lr": 0.0
+    }
+  ],
+  "train_seconds": 177.9,
+  "checkpoint": "artifacts\\checkpoints\\distilbert_seed42.pt",
+  "model_dir": "artifacts\\hf_models\\distilbert-base-uncased"
+}

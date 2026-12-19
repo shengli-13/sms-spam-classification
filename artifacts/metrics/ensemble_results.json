@@ -1,0 +1,142 @@
+{
+  "tag": "ensemble",
+  "seed": 42,
+  "protocol": "SVC scores calibrated on validation; fusion weight and threshold selected on validation; test evaluated once",
+  "config": {
+    "components": {
+      "svc": {
+        "path": "artifacts/checkpoints/best_baseline.joblib",
+        "calibration_coef": 4.544161937997306,
+        "calibration_intercept": -0.4447953701278489
+      },
+      "distilbert": {
+        "path": "artifacts/checkpoints/distilbert_seed42.pt",
+        "model_dir": "artifacts/hf_models/distilbert-base-uncased",
+        "max_length": 160
+      }
+    },
+    "fusion": {
+      "weight_svc": 0.65,
+      "weight_distilbert": 0.35,
+      "threshold": 0.4799999999999999,
+      "selection": "validation F1, then PR-AUC, then threshold closest to 0.5"
+    },
+    "tag": "ensemble"
+  },
+  "components": {
+    "svc": {
+      "val": {
+        "threshold": 0.5,
+        "accuracy": 0.9870801033591732,
+        "precision": 0.9887640449438202,
+        "recall": 0.9072164948453608,
+        "f1": 0.946236559139785,
+        "specificity": 0.9985228951255539,
+        "balanced_accuracy": 0.9528696949854574,
+        "roc_auc": 0.9971219296776257,
+        "pr_auc": 0.9867284941030035,
+        "tn": 676,
+        "fp": 1,
+        "fn": 9,
+        "tp": 88,
+        "n": 774,
+        "n_positive": 97
+      },
+      "test": {
+        "threshold": 0.5,
+        "accuracy": 0.9935400516795866,
+        "precision": 1.0,
+        "recall": 0.9479166666666666,
+        "f1": 0.9732620320855615,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.9739583333333333,
+        "roc_auc": 0.9999846361848574,
+        "pr_auc": 0.9998926116838486,
+        "tn": 678,
+        "fp": 0,
+        "fn": 5,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 96
+      }
+    },
+    "distilbert": {
+      "val": {
+        "threshold": 0.5,
+        "accuracy": 0.9832041343669251,
+        "precision": 0.9285714285714286,
+        "recall": 0.9381443298969072,
+        "f1": 0.9333333333333333,
+        "specificity": 0.9896602658788775,
+        "balanced_accuracy": 0.9639022978878924,
+        "roc_auc": 0.9908023572766451,
+        "pr_auc": 0.9712217503275425,
+        "tn": 670,
+        "fp": 7,
+        "fn": 6,
+        "tp": 91,
+        "n": 774,
+        "n_positive": 97
+      },
+      "test": {
+        "threshold": 0.5,
+        "accuracy": 0.9948320413436692,
+        "precision": 0.9791666666666666,
+        "recall": 0.9791666666666666,
+        "f1": 0.9791666666666666,
+        "specificity": 0.9970501474926253,
+        "balanced_accuracy": 0.988108407079646,
+        "roc_auc": 0.9987094395280236,
+        "pr_auc": 0.9945253479728191,
+        "tn": 676,
+        "fp": 2,
+        "fn": 2,
+        "tp": 94,
+        "n": 774,
+        "n_positive": 96
+      }
+    }
+  },
+  "val": {
+    "threshold": 0.4799999999999999,
+    "accuracy": 0.9935400516795866,
+    "precision": 1.0,
+    "recall": 0.9484536082474226,
+    "f1": 0.9735449735449735,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.9742268041237113,
+    "roc_auc": 0.9964975863801794,
+    "pr_auc": 0.9844615868979308,
+    "tn": 677,
+    "fp": 0,
+    "fn": 5,
+    "tp": 92,
+    "n": 774,
+    "n_positive": 97
+  },
+  "test": {
+    "metrics": {
+      "threshold": 0.4799999999999999,
+      "accuracy": 0.9974160206718347,
+      "precision": 1.0,
+      "recall": 0.9791666666666666,
+      "f1": 0.9894736842105263,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.9895833333333333,
+      "roc_auc": 0.9999692723697149,
+      "pr_auc": 0.9997841047394042,
+      "tn": 678,
+      "fp": 0,
+      "fn": 2,
+      "tp": 94,
+      "n": 774,
+      "n_positive": 96
+    },
+    "bootstrap_ci": {
+      "f1_bootstrap_mean": 0.9894149166856485,
+      "f1_ci_low": 0.972371853898097,
+      "f1_ci_high": 1.0,
+      "n_boot": 2000
+    }
+  }
+}
