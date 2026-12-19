@@ -10,14 +10,21 @@ import json
 import math
 import os
 import sys
-from pathlib import Path
+
+# The dataset contains non-ASCII characters such as "£" and the report UI is
+# Chinese; avoid code-page encoding failures on Windows terminals.
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except (AttributeError, ValueError):
+    pass
 
 import env_setup  # noqa: F401
 import joblib
 import torch
 
 from config import ROOT, ensure_dirs
-from data_utils import load_split
+
 
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
