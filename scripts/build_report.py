@@ -1007,7 +1007,8 @@ def appendix(report: Report) -> None:
             "│  ├─ evaluate_ensemble.py   # 验证集融合与测试评估",
             "│  ├─ predict.py             # 推理 Demo",
             "│  ├─ compile_results.py     # 汇总 results.json",
-            "│  └─ make_figures.py        # 生成图表",
+            "│  ├─ make_figures.py        # 生成图表",
+            "│  ├─ make_demo_video.py     # 生成演示视频",
             "├─ artifacts/",
             "│  ├─ checkpoints/           # 基线、神经模型和 DistilBERT 检查点",
             "│  ├─ metrics/               # 每次实验的 JSON 指标",
@@ -1015,7 +1016,8 @@ def appendix(report: Report) -> None:
             "│  ├─ figures/               # 报告图表",
             "│  └─ logs/                  # 训练日志",
             "├─ report/                   # Word / PDF 报告",
-            "├─ scripts/                  # 下载、报告生成等脚本",
+            "├─ demo/                     # 22 秒演示视频与说明",
+            "├─ scripts/                  # 下载、报告生成、演示视频等脚本",
             "├─ results.json              # 汇总结果",
             "├─ requirements.txt",
             "└─ README.md",
@@ -1083,6 +1085,21 @@ def appendix(report: Report) -> None:
         "本报告中的全部数值均来自本机真实训练与评估产物；所有模型均在本机训练，未使用在线 API 进行预测。"
         "PyTorch、scikit-learn 和 Hugging Face Transformers 为公开库，模型网络、数据处理、训练/评估/融合和报告代码为本项目自主实现；"
         "数据集来自 UCI SMS Spam Collection[1,2]。"
+    )
+    report.heading("附录 D  演示视频", level=1)
+    report.p(
+        "为便于展示，项目基于真实推理输出和测试集指标生成了一个 22 秒、1920×1080、H.264 的无声音演示视频："
+        "demo/demo.mp4。视频依次展示题目与模型概览、两条真实短信的推理结果、最终融合模型的核心指标和仓库信息。"
+        "基础题不强制要求视频，因此该视频作为可选补充材料；其生成脚本为 scripts/make_demo_video.py，可直接复现。"
+    )
+    poster = FIGURES / "fig10_demo_poster.png"
+    if poster.exists():
+        report.figure("fig10_demo_poster.png", "图 D-1  演示视频画面（最终模型指标）", width_cm=15.0)
+    else:
+        report.p("（演示视频画面未随本报告生成，可运行 scripts/make_demo_video.py 后重新生成。）", indent=False)
+    report.p(
+        "视频中的垃圾短信示例 p(spam)=0.9982，正常短信示例 p(spam)=0.0053，均为 src/predict.py 的真实输出；"
+        "画面中的 F1、准确率、精确率和召回率来自测试集 774 条样本的一次最终评估。"
     )
 
 

@@ -41,6 +41,7 @@ foreach ($seed in 43, 44) {
 Invoke-Step "Evaluate validation-selected fusion" @("src/evaluate_ensemble.py")
 Invoke-Step "Compile results.json" @("src/compile_results.py")
 Invoke-Step "Generate figures" @("src/make_figures.py")
+Invoke-Step "Generate optional demo video" @("scripts/make_demo_video.py")
 Invoke-Step "Build Word report" @("scripts/build_report.py")
 
 Write-Host "`nPipeline completed. Report: report/学号_姓名_垃圾短信识别.docx" -ForegroundColor Green

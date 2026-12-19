@@ -5,6 +5,7 @@
 - 代码仓库：<https://github.com/shengli-13/sms-spam-classification>
 - 实验报告：`report/学号_姓名_垃圾短信识别.docx` / `.pdf`（提交前请把封面学号和姓名替换为本人信息，并按“学号+姓名+选题题目”重命名文件）
 - 模型权重发布：[`v1.0-model`](https://github.com/shengli-13/sms-spam-classification/releases/tag/v1.0-model)（含 `distilbert_seed42.pt`；基座 DistilBERT 由脚本下载）
+- 演示视频：`demo/demo.mp4`（22 秒，H.264，内容为真实推理输出与测试集指标）
 
 > 全部模型均在本机训练，未使用在线推理 API。数据、训练日志、预测明细、图表和 JSON 结果均保留在仓库中。
 
@@ -85,7 +86,8 @@ sms-spam-classification/
 │  ├─ download_distilbert.py
 │  ├─ download_checkpoint.py
 │  ├─ run_all.ps1
-│  └─ build_report.py
+│  ├─ build_report.py
+│  └─ make_demo_video.py
 ├─ artifacts/
 │  ├─ checkpoints/            # 基线/神经模型检查点（DistilBERT 见 Release）
 │  ├─ metrics/                # 所有模型指标 JSON、experiment config
@@ -95,6 +97,9 @@ sms-spam-classification/
 ├─ report/
 │  ├─ 学号_姓名_垃圾短信识别.docx
 │  └─ 学号_姓名_垃圾短信识别.pdf
+├─ demo/
+│  ├─ demo.mp4                # 22 秒无声音演示（真实推理输出与指标）
+│  └─ README.md
 ├─ results.json               # 汇总结果
 ├─ requirements.txt
 └─ README.md
